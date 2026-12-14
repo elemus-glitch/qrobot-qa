@@ -1,0 +1,9 @@
+{
+  "_attn_implementation_autoset": true,
+  "counting_layer": "count_lstm",
+  "max_width": 8,
+  "model_name": "microsoft/deberta-v3-large",
+  "model_type": "extractor",
+  "transformers_version": "4.54.0",
+  "use_moe": false
+}

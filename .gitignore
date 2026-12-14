@@ -1,0 +1,40 @@
+# Python Bytecode & Caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs y procesos en ejecución (produccion/migracion_langgraph/logs/)
+logs/
+*.log
+*.pid
+
+# Pesos pesados de modelos (produccion/models/gliner2-large-v1/)
+# Se conservan los JSON de configuración y tokenizadores si deseas versionarlos,
+# o puedes ignorar toda la carpeta models/ si los descargas en el deploy.
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.model
+
+# Archivos temporales y del árbol
+delProyecto.txt
+LEVANTAMIENTO_CHATBOT.md
+
+# Variables de entorno y secretos (por seguridad para Postgres/APIs)
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales (en caso de crear uno local)
+venv/
+.venv/
+env/
+
+# IDEs y Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

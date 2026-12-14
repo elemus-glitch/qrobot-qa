@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: asistente_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-asistente_qro}
+      POSTGRES_USER: ${POSTGRES_USER:-uia_dev2}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro,Z
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-uia_dev2} -d ${POSTGRES_DB:-asistente_qro}" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - asistente_network
+
+  pgbouncer:
+    image: edoburu/pgbouncer:latest
+    container_name: asistente_pgbouncer
+    environment:
+      DATABASE_URL: "postgres://uia_dev2:${POSTGRES_PASSWORD:-changeme}@asistente_postgres:5432/asistente_qro"
+      POOL_MODE: transaction
+      MAX_CLIENT_CONN: 200
+      DEFAULT_POOL_SIZE: 25
+      MAX_DB_CONNECTIONS: 30
+      ADMIN_USERS: uia_dev2
+    ports:
+      - "6432:5432"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "localhost", "-p", "5432"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - asistente_network
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  asistente_network:
+    driver: bridge

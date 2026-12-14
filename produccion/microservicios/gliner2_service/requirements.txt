@@ -1,0 +1,5 @@
+gliner2
+fastapi
+uvicorn[standard]
+pydantic
+torch

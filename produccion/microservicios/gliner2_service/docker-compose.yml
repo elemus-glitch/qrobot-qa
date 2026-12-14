@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  gliner2:
+    build: .
+    container_name: gliner2_service
+    ports:
+      - "8300:8300"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ../../models/gliner2-large-v1:/app/models/gliner2-large-v1:ro,Z
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8300/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
