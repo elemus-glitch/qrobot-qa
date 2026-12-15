@@ -1,0 +1,107 @@
+{
+  "tramite_id": "veh-multas-infracciones",
+  "titulo_tramite": "Consulta y Pago de Multas e Infracciones Vehiculares",
+  "info_general": {
+    "descripcion": "Servicio para consultar y pagar multas/infracciones (tránsito, fotomultas, verificación, estacionamiento) disponible en web, app y presencial.",
+    "plazo": "Pago dentro 15 días: 50% descuento. Después: monto completo + recargos.",
+    "fundamento_legal": "Reglamento Tránsito Querétaro, Ley Hacienda Estado"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "recaudanet@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas",
+    "portal_ayuda": "https://www.recaudanet.gob.mx/derechosGEQ/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Acudir oficina recaudadora",
+        "Solicitar consulta multas/infracciones",
+        "Proporcionar placa vehículo",
+        "Realizar pago efectivo/tarjeta",
+        "Recibir comprobante oficial"
+      ],
+      "requisitos": [
+        "Placa vehículo",
+        "Identificación oficial (recomendada)",
+        "Medio pago"
+      ],
+      "ubicaciones": [],
+      "enlaces": [
+        {
+          "titulo": "Directorio Oficinas",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        },
+        {
+          "titulo": "Portal Pagos",
+          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
+        }
+      ],
+      "observaciones": "Horario oficinas L-V 08:00-15:30. Pago presencial NO requiere cita."
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "MULTAS TRÁNSITO: Ingresar https://www.recaudanet.gob.mx/derechosGEQ/ → Multas Tránsito",
+        "FOTOMULTAS: https://www.recaudanet.gob.mx/derechosGEQ/ → Fotomultas/Radar",
+        "VERIFICACIÓN: https://www.recaudanet.gob.mx/derechosGEQ/ → Multas VVQ",
+        "Ingresar placa vehículo",
+        "Consultar detalle infracciones",
+        "Generar línea captura pago",
+        "Pagar tarjeta línea O bancos/tiendas conveniencia",
+        "Descargar comprobante pago"
+      ],
+      "requisitos": [
+        "Placa vehículo",
+        "Correo electrónico",
+        "Medio pago electrónico (tarjeta) O efectivo tiendas"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal RECAUDANET Multas",
+          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
+        },
+        {
+          "titulo": "Imprimir Recibos",
+          "url": "http://www.recaudanet.gob.mx:82/imRecNet/"
+        }
+      ],
+      "observaciones": "Pago línea: inmediato. Tiendas/bancos: 24-48horas reflejar sistema. Conservar línea captura y comprobante."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Ingresar AppQro",
+        "Ir Mis vehículos → Multas",
+        "Seleccionar tipo: Tránsito / Fotomultas / Verificación",
+        "Ver detalle infracciones pendientes",
+        "Seleccionar multa a pagar",
+        "Ingresar datos tarjeta crédito/débito",
+        "Confirmar pago",
+        "Descargar comprobante desde historial"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro",
+        "Tarjeta crédito/débito válida"
+      ],
+      "enlaces": [],
+      "observaciones": "Vincular vehículo para acceso completo. Pago tarjeta procesado inmediatamente."
+    }
+  },
+  "casos_especiales": {
+    "adeudos_anteriores": {
+      "requisitos_adicionales": null,
+      "observaciones": "Multas incumplimiento verificación: 20-30 UMAs. Descuentos adicionales enero-marzo vinculando AppQro."
+    }
+  }
+}

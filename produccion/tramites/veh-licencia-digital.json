@@ -1,0 +1,61 @@
+{
+  "tramite_id": "veh-licencia-digital",
+  "titulo_tramite": "Licencia de Conducir Digital - Configuración AppQro",
+  "info_general": {
+    "descripcion": "Activación de la licencia de conducir digital en AppQro, un complemento válido para revisiones viales en Querétaro que muestra foto, vigencia y puntos.",
+    "plazo": "Disponible inmediatamente después de registrar la licencia en la app.",
+    "fundamento_legal": "Reforma Ley Tránsito Querétaro 2024"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "appqro@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 16 horas",
+    "portal_ayuda": null
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "ubicaciones": [],
+      "enlaces": [],
+      "observaciones": "La activación de la licencia digital es una función exclusiva de la AppQro, no se realiza en oficinas."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "Esta función es exclusiva de la AppQro y no está disponible en portales web."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato, después de registrar la licencia.",
+      "pasos": [
+        "Descargar AppQro y crear una cuenta validando la identidad digital.",
+        "Ir a la sección 'Licencia' en el menú principal.",
+        "Registrar la licencia ingresando el número de licencia, fecha de nacimiento y datos personales.",
+        "El sistema validará la información contra la base de datos del IQT.",
+        "Una vez validada, la licencia digital aparecerá en la app lista para usarse.",
+        "Mostrar a las autoridades viales cuando la soliciten."
+      ],
+      "requisitos": [
+        "Tener una licencia de conducir física de Querétaro vigente.",
+        "Número de licencia.",
+        "Identidad digital validada en AppQro.",
+        "Que los datos personales coincidan con el padrón del IQT."
+      ],
+      "enlaces": [],
+      "observaciones": "La licencia digital NO sustituye a la física, es un complemento. Su validez legal está confirmada SOLO en Querétaro; se recomienda portar la licencia física en viajes foráneos. La app muestra la licencia aunque esté vencida, pero circular con una licencia vencida es una infracción."
+    }
+  },
+  "casos_especiales": {}
+}

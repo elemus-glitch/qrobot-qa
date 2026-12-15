@@ -1,0 +1,146 @@
+{
+  "tramite_id": "veh-alta-usado",
+  "titulo_tramite": "Alta de Vehículo Usado en el Padrón Vehicular Estatal",
+  "info_general": {
+    "descripcion": "Inscripción de vehículos usados (nacionales o importados) en el Padrón Vehicular Estatal para obtener placas y tarjeta de circulación, requiriendo factura endosada y baja de origen.",
+    "plazo": "15 días hábiles",
+    "fundamento_legal": "Ley de Hacienda del Estado de Querétaro, Arts. 11-42 y 156-161. Código Fiscal del Estado."
+  },
+  "costo": {
+    "auto": 3508,
+    "moto": 978,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": "800 237 2233",
+    "email": "recaudanet@queretaro.gob.mx",
+    "horario": "Atención telefónica: Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas.",
+    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día. Aproximadamente 1-2 horas si la documentación está completa y correcta.",
+      "pasos": [
+        "1. Agendar Cita (OPCIONAL): Usar portal https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o AppQro. Ingresar datos completos del vehículo y seleccionar oficina/horario.",
+        "2. Reunir Documentación: Verificar especialmente que la factura esté correctamente endosada. Preparar originales y copias de todos los documentos.",
+        "3. Presentarse con Cita: Llegar puntualmente con comprobante impreso. Acudir solo para agilizar el proceso.",
+        "4. Entregar Documentos: En ventanilla, entregar factura endosada, identificación, comprobante domicilio, placas anteriores y tarjeta de circulación del estado de origen.",
+        "5. Pago de Derechos: Realizar el pago de $3,508 (autos) o $9780 (motos) en las cajas de la oficina.",
+        "6. Recibir Placas Nuevas: Obtener placas de Querétaro, nueva tarjeta de circulación, engomado y recibo oficial."
+      ],
+      "requisitos": [
+        "Factura Original Debidamente ENDOSADA. El endoso debe incluir: nombre completo del vendedor, firma, fecha y nombre completo del comprador. Si es a crédito: carta factura vigente. Alternativas: acta testimonial notarial o resolución judicial.",
+        "Identificación oficial vigente del nuevo propietario (INE/IFE, Licencia Querétaro, Pasaporte, Cédula Profesional, INAPAM). Para personas morales: acta constitutiva, poder notarial, identificación representante y constancia fiscal.",
+        "Comprobante de domicilio en Querétaro máximo 3 meses (CFE, CEAQ, gas, teléfono, TV paga, estado cuenta bancario, CFDI arrendamiento, predial 12 meses, constancia fiscal SAT, licencia funcionamiento).",
+        "PLACAS Y TARJETA DE CIRCULACIÓN del estado de origen. Si el propietario anterior ya dio de baja: presentar constancia de baja original. Si hay robo/extravío: constancia de no infracción o denuncia para eximir multa de 15 UMA.",
+        "CURP.",
+        "Estar al corriente en obligaciones fiscales: sin adeudos de tenencia, refrendo ni infracciones."
+      ],
+      "ubicaciones": [
+        {
+          "nombre": "Auditorio Josefa Ortiz de Domínguez",
+          "direccion": "Av. Constituyentes esquina Sierra de Zimapán s/n Colonia Villas del Sol, Querétaro",
+          "horario": "Lunes a Viernes: 8 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "Plaza Citadina",
+          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "CAM El Marqués",
+          "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+        },
+        {
+          "nombre": "Oficinas Regionales en 18 Municipios",
+          "direccion": "Consultar directorio oficial para ubicaciones específicas",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        }
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal para Agendar Cita",
+          "url": "https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/"
+        },
+        {
+          "titulo": "Información Oficial del Trámite (Usados)",
+          "url": "https://asistenciaspf.queretaro.gob.mx/pdf/Tramite_Alta_VU.pdf"
+        },
+        {
+          "titulo": "Ficha detallada del trámite",
+          "url": "https://asistenciaspf.queretaro.gob.mx/tramite-alta-vehiculos-usado.html"
+        },
+        {
+          "titulo": "Consulta de Adeudos",
+          "url": "https://tenencia.queretaro.gob.mx/"
+        }
+      ],
+      "observaciones": "El ENDOSO CORRECTO es CRÍTICO. Es la causa #1 de rechazo. Verificar que esté completo, legible y firmado antes de la cita. No se registran vehículos declarados como siniestro o pérdida total."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "La web NO permite dar de alta un vehículo usado. Solo sirve para: 1) Agendar cita obligatoria, 2) Consultar adeudos previos, 3) Pagar tenencia/refrendo DESPUÉS del alta. No se pueden subir documentos, validar endoso ni entregar placas en línea."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Solo para agendar cita. Trámite completo es presencial.",
+      "pasos": [
+        "Descargar AppQro (Google Play o App Store, buscar 'APP QRO')",
+        "Registrarse o iniciar sesión",
+        "Ir a Servicios Digitales → Cita Vehicular",
+        "Seleccionar 'Alta de Vehículo Usado'",
+        "Ingresar datos del vehículo (VIN, marca, modelo) y personales",
+        "Elegir oficina, fecha y horario",
+        "Confirmar y guardar comprobante digital",
+        "Presentarse presencialmente en la fecha agendada"
+      ],
+      "requisitos": [
+        "App instalada en dispositivo móvil",
+        "Cuenta registrada en AppQro",
+        "Conexión a internet",
+        "Datos del vehículo: VIN, marca, modelo, año"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Descargar AppQro Android",
+          "url": "https://play.google.com/store/apps/details?id=appqro.queretaro.gob.mx"
+        },
+        {
+          "titulo": "Descargar AppQro iOS",
+          "url": "Buscar 'APP QRO' en App Store"
+        },
+        {
+          "titulo": "Soporte AppQro",
+          "url": "appqro@queretaro.gob.mx"
+        }
+      ],
+      "observaciones": "AppQro solo agenda la cita. El alta SIEMPRE es presencial. Si hay fallas técnicas, usar portal web o contactar soporte."
+    }
+  },
+  "casos_especiales": {
+    "persona_moral": null,
+    "tramite_por_terceros": {
+      "requisitos_adicionales": "Carta poder SIMPLE vigencia máx 15 días. Para familiares hasta 4to grado: documento que acredite parentesco. Para personas morales: poder notarial ratificado.",
+      "observaciones": "La carta poder debe especificar: datos del vehículo (VIN), nombre completo de otorgante y receptor, firmas de ambos, copias de identificaciones."
+    },
+    "vehiculo_importado": {
+      "requisitos_adicionales": "Pedimento aduanal ORIGINAL de legal estancia en México. Factura de importación o documento equivalente de la aduana.",
+      "observaciones": "Verificar cumplimiento de regulaciones de importación vigentes y restricciones por año modelo."
+    },
+    "vehiculo_arrendamiento": {
+      "requisitos_adicionales": "Contrato de arrendamiento ORIGINAL y VIGENTE, firmado por ambas partes, especificando datos del vehículo (marca, modelo, VIN).",
+      "observaciones": "El alta se realiza a nombre del arrendatario. Verificar vigencia del contrato al momento del trámite."
+    },
+    "placas_discapacidad": {
+      "requisitos_adicionales": "Constancia de discapacidad PERMANENTE del DIF Estatal Querétaro. Debe estar vigente y especificar carácter permanente.",
+      "observaciones": "Máximo DOS juegos de placas especiales por persona. Aplica 50% descuento en impuestos sobre adquisición."
+    }
+  }
+}

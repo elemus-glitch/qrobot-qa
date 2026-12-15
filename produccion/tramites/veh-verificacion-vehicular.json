@@ -1,0 +1,135 @@
+{
+  "tramite_id": "veh-verificacion-vehicular",
+  "titulo_tramite": "Verificación Vehicular: Calendario, Citas, Tarifas y Pagos",
+  "info_general": {
+    "descripcion": "Programa obligatorio de verificación vehicular anticontaminante para vehículos en Querétaro, incluye calendario, citas, tarifas y pago de multas.",
+    "plazo": "Nuevos/usados: 30 días desde alta. Resto: según calendario (Ene-Dic 2025).",
+    "fundamento_legal": "Ley Ambiental Estado Querétaro, NOM-041-SEMARNAT"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "sedesu@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 16",
+    "portal_ayuda": "https://sedesu.queretaro.gob.mx/verificacion/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Verificar calendario terminación placa en https://queretaro.gob.mx/en/web/sedesu/calendario",
+        "Agendar cita verificentro autorizado",
+        "Acudir con tarjeta circulación, tenencia/refrendo vigente",
+        "Realizar verificación física",
+        "Pagar tarifa correspondiente",
+        "Recibir calcomanía/constancia"
+      ],
+      "requisitos": [
+        "Tarjeta circulación vigente",
+        "Tenencia/refrendo pagado año curso",
+        "Vehículo condiciones mecánicas adecuadas",
+        "Cita agendada (según verificentro)"
+      ],
+      "ubicaciones": [],
+      "enlaces": [
+        {
+          "titulo": "Portal SEDESU Verificación",
+          "url": "https://queretaro.gob.mx/en/web/sedesu"
+        },
+        {
+          "titulo": "Directorio Verificentros",
+          "url": "https://queretaro.gob.mx/en/web/sedesu/directorio_cvv"
+        },
+        {
+          "titulo": "Calendario de Verificación",
+          "url": "https://queretaro.gob.mx/en/web/sedesu/calendario"
+        }
+      ],
+      "observaciones": "Calendario de verificacion por terminación de placa (1er/2º semestre): [5-6] ENE-FEB / JUL-AGO; [7-8] FEB-MAR / AGO-SEP; [3-4] MAR-ABR / SEP-OCT; [1-2] ABR-MAY / OCT-NOV; [9-0] MAY-JUN / NOV-DIC."
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Consultar calendario: https://queretaro.gob.mx/en/web/sedesu/calendario",
+        "Consultar tarifas vigentes portal SEDESU",
+        "Pagar multas: https://www.recaudanet.gob.mx/derechosGEQ/ → Multas VVQ",
+        "Ingresar placa/datos vehículo",
+        "Generar línea captura",
+        "Pagar línea/tarjeta",
+        "Descargar comprobante"
+      ],
+      "requisitos": [
+        "Placa vehículo",
+        "Últimos 3 dígitos tarjeta circulación",
+        "Medio pago electrónico"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Calendario Verificación",
+          "url": "https://queretaro.gob.mx/en/web/sedesu/calendario"
+        },
+        {
+          "titulo": "Pago Multas RECAUDANET",
+          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
+        }
+      ],
+      "observaciones": "Pago multas: tarjeta línea o tiendas conveniencia. Descuentos enero-marzo vinculando AppQro."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Ingresar AppQro",
+        "Ir Mis vehículos (vehículo vinculado)",
+        "Seleccionar Multas → Verificaciones",
+        "Ver detalle multas verificación",
+        "Pagar desde app tarjeta",
+        "Descargar comprobante"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro",
+        "Tarjeta crédito/débito"
+      ],
+      "enlaces": [],
+      "observaciones": "Vincular vehículo para descuentos multas. Verificar calendario antes agendar."
+    }
+  },
+  "casos_especiales": {
+    "calendario_verificacion_terminacion_placas": [
+      { "color": "Amarillo", "terminacion": [5, 6], "primer_semestre": ["ENE", "FEB"], "segundo_semestre": ["JUL", "AGO"] },
+      { "color": "Rosa",     "terminacion": [7, 8], "primer_semestre": ["FEB", "MAR"], "segundo_semestre": ["AGO", "SEP"] },
+      { "color": "Rojo",     "terminacion": [3, 4], "primer_semestre": ["MAR", "ABR"], "segundo_semestre": ["SEP", "OCT"] },
+      { "color": "Verde",    "terminacion": [1, 2], "primer_semestre": ["ABR", "MAY"], "segundo_semestre": ["OCT", "NOV"] },
+      { "color": "Azul",     "terminacion": [9, 0], "primer_semestre": ["MAY", "JUN"], "segundo_semestre": ["NOV", "DIC"] }
+    ],
+    "adeudos_anteriores": {
+      "requisitos_adicionales": "Multa 20-30 UMAs verificación extemporánea. Descuentos enero-marzo vinculando AppQro.",
+      "observaciones": "Pagar antes realizar verificación. No verificar: infracciones adicionales."
+    },
+    "certificado_y_holograma_exento": {
+      "requisitos_adicionales": "Vehículos híbridos (Categoría I o II) y eléctricos pueden solicitar el Holograma Exento mediante pre-registro. Se requiere factura de origen y tarjeta de circulación digitalizadas y adjuntadas en la solicitud.",
+      "observaciones": "La aprobación del pre-registro está sujeta a revisión por parte de SEDESU. Puede consultar si su vehículo aplica en el listado oficial y seguir la guía de trámite en los siguientes enlaces.",
+      "enlaces": [
+        {
+          "titulo": "Listado de vehículos exentos",
+          "url": "https://verificacionvehicular.sedema.cdmx.gob.mx/Listado/Exentos"
+        },
+        {
+          "titulo": "Portal holograma exento SEDESU",
+          "url": "https://www.queretaro.gob.mx/en/web/sedesu/hologramas-ext"
+        },
+        {
+          "titulo": "Guía Certificado y Holograma Exento (SEDESU Querétaro)",
+          "url": "https://www.queretaro.gob.mx/documents/291166/872884/Guia-certificado-holograma-exento.pdf/d1cb93f7-f774-fc53-e137-21969a3a4f0b?t=1727288928920"
+        }
+      ]
+    }
+  }
+}

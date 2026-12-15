@@ -1,0 +1,64 @@
+{
+  "tramite_id": "veh-gestion-vehiculos-appqro",
+  "titulo_tramite": "Gestión de Vehículos en AppQro: Vincular y Desvincular",
+  "info_general": {
+    "descripcion": "Proceso para vincular vehículos en AppQro para obtener beneficios (descuentos, seguro) o desvincularlos al venderlos o darlos de baja.",
+    "plazo": "Vincular: antes pagar tenencia/refrendo obtener descuento 99%. Desvincular: inmediatamente después venta/traspaso.",
+    "fundamento_legal": "Programa Apoyo Tenencia 2025 Querétaro Avanza Seguro"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "appqro@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 16 soporte técnico",
+    "portal_ayuda": null
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "ubicaciones": [],
+      "enlaces": [],
+      "observaciones": "La vinculación y desvinculación de vehículos se realiza EXCLUSIVAMENTE a través de la AppQro. No está disponible en oficinas."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "Esta es una función exclusiva de la AppQro. Los portales web no permiten vincular o desvincular vehículos."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "La vinculación es inmediata si los datos son correctos. La validación de identidad inicial puede tomar 24-48 horas.",
+      "pasos": [
+        "VINCULAR: 1)Descargar AppQro, 2)Crear cuenta/validar identidad digital, 3)Ir Mis vehículos → Iniciar registro, 4)Ingresar: placa, últimos 3 dígitos tarjeta circulación, RFC propietario, 5)Sistema valida datos padrón, 6)Confirmar vinculación, 7)Vehículo aparece Mis vehículos con beneficios activos",
+        "DESVINCULAR: 1)Ir Mis vehículos → Vehículo desvincular, 2)Ver más → Configuración → Desvincular, 3)Seleccionar motivo (venta, traspaso, baja, otro), 4)Confirmar desvinculación, 5)Vehículo removido lista"
+      ],
+      "requisitos": [
+        "VINCULAR: Vehículo inscrito Padrón Vehicular Querétaro, placa, últimos 3 dígitos tarjeta circulación, RFC propietario, identidad digital validada AppQro, ser propietario registrado padrón",
+        "DESVINCULAR: Vehículo previamente vinculado, acceso cuenta AppQro"
+      ],
+      "enlaces": [],
+      "observaciones": "CRÍTICO: Se debe vincular ANTES de pagar la tenencia para obtener el descuento del 99%. Una vez pagado SIN vincular, es imposible aplicar el beneficio retroactivamente. La desvinculación en la app NO elimina las responsabilidades fiscales del padrón vehicular. Si el sistema no valida los datos: 1)Verificar que placa/tarjeta sean correctos, 2)Confirmar que los datos coinciden con el padrón, 3)Contactar soporte appqro@queretaro.gob.mx con fotos de los documentos."
+    }
+  },
+  "casos_especiales": {
+    "tramite_por_terceros": {
+      "requisitos_adicionales": "Desvincular INMEDIATAMENTE después de la venta. El nuevo propietario debe realizar su propia vinculación en su propia cuenta de AppQro.",
+      "observaciones": "La desvinculación de la app NO sustituye el trámite de baja o cambio de propietario. El vendedor DEBE realizar la baja oficial del vehículo para evitar la 'responsabilidad solidaria' de futuros adeudos."
+    },
+    "vehiculo_arrendamiento": {
+      "requisitos_adicionales": null,
+      "observaciones": "Vehículos en arrendamiento financiero (leasing) NO califican para el Programa Apoyo Tenencia (descuento/seguro), pero SÍ pueden vincularse a la AppQro para consultas y pagos normales."
+    }
+  }
+}

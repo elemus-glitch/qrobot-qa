@@ -31,3 +31,9 @@ joblib>=1.3.0        # Serialización del modelo (incluido en scikit-learn, expl
 
 # === Testing ===
 locust>=2.23.0       # Load Testing
+
+# === OCI SDK (Generative AI / Object Storage) ===
+oci>=2.193.0
+
+# === PDF opcional para retrieval bucket-only ===
+pypdf>=4.0.0

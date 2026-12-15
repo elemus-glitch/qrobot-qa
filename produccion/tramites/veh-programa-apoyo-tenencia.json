@@ -1,0 +1,104 @@
+{
+  "tramite_id": "veh-programa-apoyo-tenencia",
+  "titulo_tramite": "Programa Apoyo Tenencia 2025 - Querétaro Avanza Seguro",
+  "info_general": {
+    "descripcion": "Programa estatal de descuento de hasta 99% en el Impuesto sobre Tenencia 2025 para vehículos con valor depreciado menor a $800,000 MXN. Requiere vinculación previa en AppQro.",
+    "plazo": "Enero-marzo 2025 (máximo beneficio). Resto del año: descuento menor o nulo.",
+    "fundamento_legal": "Programa Querétaro Avanza Seguro 2025, Ley Ingresos Estado 2025"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "appqro@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20 horas",
+    "portal_ayuda": "https://www.queretaro.gob.mx/en/tenencia_2025"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día.",
+      "pasos": [
+        "Vincular vehículo AppQro ANTES acudir (CRÍTICO)",
+        "Acudir oficina recaudadora",
+        "Solicitar pago tenencia/refrendo",
+        "Sistema aplica descuento 99% automáticamente si cumple requisitos",
+        "Realizar pago monto con descuento",
+        "Recibir comprobante"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro ANTES pagar",
+        "Valor depreciado menor a $800,000 MXN",
+        "Uso particular (NO leasing, NO servicio público)",
+        "Al corriente obligaciones fiscales",
+        "Pagar enero-marzo máximo beneficio"
+      ],
+      "ubicaciones": [],
+      "enlaces": [],
+      "observaciones": "Ahorro de hasta 99% en tenencia si el costo comercial del vehículo es menor a $800k."
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato.",
+      "pasos": [
+        "Vincular vehículo AppQro (paso previo obligatorio)",
+        "Ingresar https://tenencia.queretaro.gob.mx/",
+        "Consultar adeudos ingresando placa + últimos 3 dígitos",
+        "Sistema muestra monto CON descuento 99% ya aplicado",
+        "Generar línea captura",
+        "Pagar tarjeta línea o bancos/tiendas",
+        "Descargar comprobante"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro previo",
+        "Valor menor a $800k",
+        "Uso particular"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Tenencia",
+          "url": "https://tenencia.queretaro.gob.mx/"
+        },
+        {
+          "titulo": "Info Programa",
+          "url": "https://www.queretaro.gob.mx/en/tenencia_2025"
+        }
+      ],
+      "observaciones": "Si el portal muestra el monto completo SIN descuento, significa que el vehículo NO está vinculado o NO cumple los requisitos. Se debe verificar la vinculación en AppQro ANTES de pagar."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato.",
+      "pasos": [
+        "Vincular vehículo AppQro (si no vinculado)",
+        "Ir Mis vehículos → Seleccionar vehículo",
+        "Ver adeudos tenencia (descuento 99% ya aplicado)",
+        "Presionar Pagar",
+        "Ingresar tarjeta crédito/débito",
+        "Confirmar pago",
+        "Descargar comprobante"
+      ],
+      "requisitos": [
+        "Vehículo vinculado",
+        "Valor ≤$800k",
+        "Tarjeta válida"
+      ],
+      "enlaces": [],
+      "observaciones": "Se puede vincular en el mismo momento de pagar si se olvidó, pero es RECOMENDABLE vincular con anticipación."
+    }
+  },
+  "casos_especiales": {
+    "vehiculos_mayor_800k": {
+      "requisitos_adicionales": null,
+      "observaciones": "Vehículos >$800,000: pagan la diferencia del impuesto causado menos el beneficio aplicado al tope de $800k."
+    },
+    "vehiculo_arrendamiento": {
+      "requisitos_adicionales": null,
+      "observaciones": "Vehículos en arrendamiento financiero (leasing) NO califican para el programa. Solo aplica a propiedad directa de personas físicas o morales sin fines de lucro."
+    }
+  }
+}

@@ -195,7 +195,19 @@ async def run_pipeline(user_id: str, query: str) -> dict:
         "api_results": None,
         "api_error": None,
         "api_latency_ms": 0,
+        "api_query_type": None,
+        "intent": None,
+        "categoria": None,
+        "aspectos_interes": [],
+        "extracted_entities": {},
+        "target_json": None,
+        "confidence": 0.0,
+        "ambiguous": False,
+        "candidate_tramites": [],
+        "session_context": None,
+        "tramite_anterior": None,
         "qdrant_contexts": [],
+        "qdrant_metadata": None,
         "llm_prompt": "",
         "response_final": "",
         "tokens_generados": 0,
@@ -219,7 +231,9 @@ async def run_pipeline(user_id: str, query: str) -> dict:
                 "scenario": final_state.get("retrieval_scenario"),
                 "intent": final_state.get("intent"),
                 "target_json": final_state.get("target_json"),
-                "num_contexts": len(final_state.get("qdrant_contexts", []))
+                "num_contexts": len(final_state.get("qdrant_contexts", [])),
+                "rag_backend": (final_state.get("qdrant_metadata") or {}).get("backend_used", settings.RAG_BACKEND),
+                "retrieval": final_state.get("qdrant_metadata"),
             }
         }
         

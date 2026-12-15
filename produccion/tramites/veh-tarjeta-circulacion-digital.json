@@ -1,0 +1,66 @@
+{
+  "tramite_id": "veh-tarjeta-circulacion-digital",
+  "titulo_tramite": "Tarjeta de Circulación Digital en AppQro",
+  "info_general": {
+    "descripcion": "Versión digital de la tarjeta de circulación disponible en AppQro, válida legalmente para revisiones viales en Querétaro. Muestra datos del vehículo, propietario y vigencia.",
+    "plazo": "Disponible inmediatamente después de vincular el vehículo en AppQro.",
+    "fundamento_legal": "Reforma Ley Tránsito Querétaro 2024 - validez documentos digitales"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "appqro@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 16 horas",
+    "portal_ayuda": null
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "ubicaciones": [],
+      "enlaces": [],
+      "observaciones": "La tarjeta de circulación digital es una función exclusiva de la AppQro, no está disponible en oficinas."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "Esta es una función exclusiva de la AppQro, no está disponible en portales web."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato, después de vincular el vehículo.",
+      "pasos": [
+        "Descargar/instalar AppQro",
+        "Vincular vehículo (proceso estándar: placa, últimos 3 dígitos tarjeta, RFC)",
+        "Ir Mis vehículos → Seleccionar vehículo",
+        "Buscar opción 'Tarjeta circulación' O 'Ver documentos'",
+        "Visualizar tarjeta digital con datos completos",
+        "Mostrar autoridades viales cuando soliciten"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro",
+        "Identidad digital validada",
+        "Vehículo con refrendo vigente (recomendado)",
+        "Smartphone carga batería revisiones"
+      ],
+      "enlaces": [],
+      "observaciones": "IMPORTANTE: Aunque es válida en Querétaro, es RECOMENDABLE llevar la tarjeta física en viajes a otros estados, ya que podrían no reconocer documentos digitales. Si el celular se queda sin batería durante una revisión puede generar un problema."
+    }
+  },
+  "casos_especiales": {
+    "vehiculo_sin_refrendo": {
+      "requisitos_adicionales": null,
+      "observaciones": "La tarjeta digital se muestra aunque el refrendo esté vencido, pero circular sin refrendo vigente constituye una infracción. Se debe pagar el refrendo antes de usarla para circular."
+    }
+  }
+}

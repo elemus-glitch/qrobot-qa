@@ -5,10 +5,15 @@ Todas las URLs, credenciales y parámetros configurables.
 """
 import os
 from dataclasses import dataclass
+from pathlib import Path
+
 from dotenv import load_dotenv
 
 # Carga variables de .env si existe (ignorado si no hay archivo)
 load_dotenv()
+
+# Ruta por defecto a los JSON canónicos dentro del repo (produccion/tramites)
+_DEFAULT_TRAMITES_DIR = str(Path(__file__).resolve().parents[2] / "tramites")
 
 
 @dataclass
@@ -28,7 +33,7 @@ class Settings:
     
     # GLiNER2 (Clasificación y Extracción de Entidades - FASE 0-3)
     GLINER2_URL: str = os.getenv("GLINER2_URL", "http://localhost:8300")
-    GLINER2_TIMEOUT: int = 5  # segundos
+    GLINER2_TIMEOUT: int = int(os.getenv("GLINER2_TIMEOUT", "30"))  # segundos
     
     # Mistral/Qwen 7B (Clasificación - FASE 2)
     CLASSIFIER_URL: str = os.getenv("CLASSIFIER_URL", "http://localhost:8580/v1")
@@ -43,12 +48,40 @@ class Settings:
     
     
     # === Datos Canónicos ===
-    TRAMITES_DIR: str = os.getenv(
-        "TRAMITES_DIR",
-        "/data/ai-projects/uia_dev/migracion/data/tramites"
+    TRAMITES_DIR: str = os.getenv("TRAMITES_DIR", _DEFAULT_TRAMITES_DIR)
+
+    # === RAG backend (OCI Vector Store / Object Storage / local / legacy) ===
+    # legacy: sin contexto (comportamiento histórico)
+    # local: retrieval TF-IDF sobre produccion/tramites (fallback inmediato)
+    # oci_vector_store: búsqueda semántica contra OCI Generative AI Vector Store
+    # oci_object_storage: descarga/ranking de documentos desde bucket OCI
+    RAG_BACKEND: str = os.getenv("RAG_BACKEND", "local").lower()
+    RAG_TOP_K: int = int(os.getenv("RAG_TOP_K", "5"))
+    RAG_MAX_CONTEXT_CHARS: int = int(os.getenv("RAG_MAX_CONTEXT_CHARS", "6000"))
+    RAG_FALLBACK_LOCAL: bool = os.getenv("RAG_FALLBACK_LOCAL", "true").lower() in ("1", "true", "yes")
+
+    # === OCI Generative AI Vector Store ===
+    OCI_VECTOR_STORE_ENABLED: bool = os.getenv("OCI_VECTOR_STORE_ENABLED", "false").lower() in ("1", "true", "yes")
+    OCI_VECTOR_STORE_ID: str = os.getenv("OCI_VECTOR_STORE_ID", "")
+    OCI_VECTOR_STORE_ENDPOINT: str = os.getenv(
+        "OCI_VECTOR_STORE_ENDPOINT",
+        "https://inference.generativeai.us-phoenix-1.oci.oraclecloud.com/20231130/openai/v1",
     )
-    
-    # === Qdrant (FASE 6 - Opcional) ===
+    OCI_VECTOR_STORE_TOP_K: int = int(os.getenv("OCI_VECTOR_STORE_TOP_K", "10"))
+    OCI_VECTOR_STORE_TIMEOUT: int = int(os.getenv("OCI_VECTOR_STORE_TIMEOUT", "30"))
+    OCI_VECTOR_STORE_USE_FILTERS: bool = os.getenv("OCI_VECTOR_STORE_USE_FILTERS", "false").lower() in ("1", "true", "yes")
+
+    # === OCI Object Storage ===
+    OCI_OBJECT_STORAGE_ENABLED: bool = os.getenv("OCI_OBJECT_STORAGE_ENABLED", "false").lower() in ("1", "true", "yes")
+    OCI_OBJECT_STORAGE_NAMESPACE: str = os.getenv("OCI_OBJECT_STORAGE_NAMESPACE", "")
+    OCI_OBJECT_STORAGE_BUCKET: str = os.getenv("OCI_OBJECT_STORAGE_BUCKET", "")
+    OCI_OBJECT_STORAGE_PREFIX: str = os.getenv("OCI_OBJECT_STORAGE_PREFIX", "")
+    OCI_OBJECT_STORAGE_REGION: str = os.getenv("OCI_OBJECT_STORAGE_REGION", "us-phoenix-1")
+    OCI_OBJECT_STORAGE_CACHE_DIR: str = os.getenv("OCI_OBJECT_STORAGE_CACHE_DIR", "")
+    OCI_OBJECT_STORAGE_REFRESH_SECONDS: int = int(os.getenv("OCI_OBJECT_STORAGE_REFRESH_SECONDS", "300"))
+    OCI_OBJECT_STORAGE_MAX_OBJECT_BYTES: int = int(os.getenv("OCI_OBJECT_STORAGE_MAX_OBJECT_BYTES", "20971520"))
+
+    # === Qdrant (legacy, ya no requerido por el backend OCI/local) ===
     QDRANT_URL: str = os.getenv("QDRANT_URL", "http://localhost:6333")
     QDRANT_COLLECTION: str = "vehicular_contexts"
     

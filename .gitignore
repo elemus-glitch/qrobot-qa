@@ -22,6 +22,7 @@ logs/
 # Archivos temporales y del árbol
 delProyecto.txt
 LEVANTAMIENTO_CHATBOT.md
+RAG_OCI_VECTOR_STORE_BUCKET.md
 
 # Variables de entorno y secretos (por seguridad para Postgres/APIs)
 .env
@@ -38,3 +39,7 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Repos extra:
+
+produccion-original

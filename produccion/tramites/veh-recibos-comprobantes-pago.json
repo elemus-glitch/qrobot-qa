@@ -1,0 +1,102 @@
+{
+  "tramite_id": "veh-recibos-comprobantes-pago",
+  "titulo_tramite": "Consulta y Descarga de Recibos/Comprobantes de Pago",
+  "info_general": {
+    "descripcion": "Servicio para consultar, descargar y reimprimir recibos/comprobantes de pagos vehiculares (tenencia, refrendo, multas) en web, app o presencial.",
+    "plazo": "Inmediato (en línea) o 24 - 48h (tiendas). Historial de 5 años accesible.",
+    "fundamento_legal": "Código Fiscal Querétaro - conservación comprobantes fiscales"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "recaudanet@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas",
+    "portal_ayuda": "https://www.recaudanet.gob.mx/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día.",
+      "pasos": [
+        "Acudir oficina recaudadora",
+        "Solicitar reimpresión recibo especificando: fecha pago, concepto (tenencia/multa), placa vehículo",
+        "Personal busca sistema",
+        "Reimprimir comprobante sin costo"
+      ],
+      "requisitos": [
+        "Placa vehículo",
+        "Fecha aproximada pago",
+        "Identificación oficial (recomendada)"
+      ],
+      "ubicaciones": [],
+      "enlaces": [
+        {
+          "titulo": "Directorio Oficinas",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        }
+      ],
+      "observaciones": "Reimpresión gratuita. Horario oficinas L-V 08:00-15:30."
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato (pagos en línea) o 24-48 horas (pagos en tiendas).",
+      "pasos": [
+        "OPCIÓN 1 - Portal Imprimir Recibos: Acceder http://www.recaudanet.gob.mx:82/imRecNet/, Seleccionar 'Derechos Estado Querétaro', Ingresar datos: placa, fecha pago, folio (opcional), Buscar pago, Descargar/imprimir PDF",
+        "OPCIÓN 2 - Portal Tenencia: Ingresar https://tenencia.queretaro.gob.mx/, Ingresar placa + últimos 3 dígitos tarjeta, Ir 'Historial pagos' O 'Mis pagos', Seleccionar pago descargar, Descargar PDF comprobante",
+        "OPCIÓN 3 - Facturación CFDI: Portal RECAUDANET → Facturación electrónica, Ingresar RFC + datos fiscales, Generar CFDI, Descargar XML + PDF"
+      ],
+      "requisitos": [
+        "Placa vehículo",
+        "Últimos 3 dígitos tarjeta circulación (según portal)",
+        "Fecha aproximada pago",
+        "RFC (si factura electrónica CFDI)"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Reimprimir Recibos",
+          "url": "http://www.recaudanet.gob.mx:82/imRecNet/"
+        },
+        {
+          "titulo": "Portal Tenencia/Refrendo",
+          "url": "https://tenencia.queretaro.gob.mx/"
+        },
+        {
+          "titulo": "Portal RECAUDANET General",
+          "url": "https://www.recaudanet.gob.mx/"
+        }
+      ],
+      "observaciones": "Recibos disponibles inmediatamente después pago procesado. Pagos tiendas/bancos: esperar 24-48horas reflejar sistema. Conservar PDFs respaldo."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Inmediato (pagos en línea) o 24-48 horas (pagos en tiendas).",
+      "pasos": [
+        "Ingresar AppQro",
+        "Ir Mis vehículos → Seleccionar vehículo",
+        "Buscar sección 'Pagos' O 'Historial'",
+        "Ver lista completa pagos realizados (tenencia, refrendo, multas)",
+        "Seleccionar pago específico",
+        "Descargar comprobante PDF",
+        "Compartir email/WhatsApp/Drive"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro",
+        "Cuenta activa",
+        "Pagos realizados portal/app/presencial reflejados"
+      ],
+      "enlaces": [],
+      "observaciones": "Historial incluye pagos realizados cualquier canal (app, web, presencial) siempre que vehículo esté vinculado. Pagos hechos antes de vincular el vehículo podrían NO aparecer en la app (consultar portal web)."
+    }
+  },
+  "casos_especiales": {
+    "adeudos_anteriores": {
+      "requisitos_adicionales": "Si un pago NO aparece después 48horas: 1)Verificar línea captura correcta placa asociada, 2)Contactar soporte con: comprobante pago bancario/tienda, placa, fecha, monto, 3)Personal corrige manualmente sistema.",
+      "observaciones": "Pagos en efectivo en tiendas pueden tardar hasta 48 horas en reflejarse. Pagos con tarjeta en línea son inmediatos."
+    }
+  }
+}

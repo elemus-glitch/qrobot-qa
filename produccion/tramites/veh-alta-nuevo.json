@@ -1,0 +1,153 @@
+{
+  "tramite_id": "veh-alta-nuevo",
+  "titulo_tramite": "Alta de Vehículo Nuevo en el Padrón Vehicular Estatal",
+  "info_general": {
+    "descripcion": "Inscripción de vehículos nuevos (nacionales o importados) en el Padrón Vehicular Estatal para obtener placas, tarjeta de circulación y engomado por primera vez.",
+    "plazo": "15 días hábiles",
+    "fundamento_legal": "Ley de Hacienda del Estado de Querétaro vigente, Arts. 11-42 y 156-161. Código Fiscal del Estado de Querétaro."
+  },
+  "costo": {
+    "auto": 3508,
+    "moto": 978,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": "800 237 2233",
+    "email": "recaudanet@queretaro.gob.mx",
+    "horario": "Atención telefónica: Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas",
+    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día de la cita. El trámite completo toma aproximadamente 1-2 horas en oficina.",
+      "pasos": [
+        "1. Agendar Cita (OPCIONAL): Acceder al portal https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o usar la AppQro. Ingresar datos personales completos, CURP, datos del vehículo (VIN, marca, modelo, año). Seleccionar oficina y horario disponible. Imprimir o guardar el comprobante de cita.",
+        "2. Reunir Documentación: Reunir todos los documentos requeridos en original y copia. Verificar que la factura esté vigente y correcta, identificación oficial vigente, comprobante de domicilio reciente (máximo 3 meses), CURP.",
+        "3. Presentarse Puntualmente: Llegar a la oficina seleccionada con 10-15 minutos de anticipación. Llevar el comprobante de cita impreso. Preferiblemente acudir sin acompañantes por cuestiones de espacio.",
+        "4. Entrega de Documentos: En la ventanilla asignada, entregar todos los documentos para validación. El personal revisará que cumplan con los requisitos establecidos.",
+        "5. Realizar Pago: Una vez validados los documentos, proceder a las cajas de pago para cubrir los derechos correspondientes. Aceptan efectivo, tarjeta de débito y tarjeta de crédito.",
+        "6. Recepción de Placas: Recibir el juego de placas metálicas (2 piezas), la tarjeta de circulación, el engomado del año vigente y el recibo oficial de pago. Verificar que todos los datos sean correctos antes de retirarse."
+      ],
+      "requisitos": [
+        "Comprobante fiscal digital (Factura electrónica CFDI original). Si es vehículo importado, presentar pedimento aduanal. Si fue adquirido a crédito, presentar factura original más carta factura vigente emitida por la agencia automotriz.",
+        "Identificación oficial vigente: Para Personas Físicas: Credencial para Votar INE/IFE, Licencia de Conducir de Querétaro, Pasaporte mexicano vigente, Cédula Profesional, o tarjeta INAPAM. Para Personas Morales: Acta constitutiva, poder notarial del representante legal, identificación oficial del representante y constancia de situación fiscal (RFC).",
+        "Comprobante de domicilio en Querétaro con antigüedad máxima de 3 meses: Recibo de luz CFE, agua CEAQ, gas natural, teléfono fijo, televisión de paga, estado de cuenta bancario, CFDI de arrendamiento, recibo predial (válido hasta 12 meses), constancia de situación fiscal del SAT con domicilio, o licencia de funcionamiento. EXCEPCIÓN: Si el vehículo ya está registrado en el Padrón Vehicular y no hay cambio de domicilio, NO es requerido.",
+        "CURP (Clave Única de Registro de Población). Puede estar contenida en la identificación oficial presentada.",
+        "Estar al corriente en todas las obligaciones fiscales estatales. No tener adeudos de infracciones, refrendos previos pendientes o tenencias atrasadas en el estado."
+      ],
+      "ubicaciones": [
+        {
+          "nombre": "Auditorio Josefa Ortiz de Domínguez",
+          "direccion": "Av. Constituyentes esquina Sierra de Zimapán s/n Colonia Villas del Sol, Querétaro",
+          "horario": "Lunes a Viernes: 8 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "Plaza Citadina",
+          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "CAM El Marqués",
+          "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+        },
+        {
+          "nombre": "Oficinas Regionales en 18 Municipios",
+          "direccion": "Consultar directorio oficial para ubicaciones específicas",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        }
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Oficial para Agendar Cita",
+          "url": "https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/"
+        },
+        {
+          "titulo": "Información Detallada del Trámite - Alta de Vehículo Nuevo",
+          "url": "https://asistenciaspf.queretaro.gob.mx/pdf/Tramite_Alta_VN.pdf"
+        },
+        {
+          "titulo": "Preguntas Frecuentes (FAQ) sobre Altas Vehiculares",
+          "url": "https://asistenciaspf.queretaro.gob.mx/PF_Altas.html"
+        },
+        {
+          "titulo": "Ficha Completa del Trámite en Portal de Trámites",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Tramite_AltaVn.html"
+        },
+        {
+          "titulo": "Directorio de Oficinas Recaudadoras",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        }
+      ],
+      "observaciones": "La cita solo es un paso opcional para no hacer fila. El trámite es estrictamente personal o puede realizarse a través de un tercero con carta poder simple vigente (máximo 15 días). Todos los documentos deben presentarse en ORIGINAL Y COPIA. El incremento de costos en 2025 fue del 19.23% respecto a 2024 debido al ajuste del valor UMA."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "La plataforma web NO permite dar de alta un vehículo nuevo de manera completa. Su función es ÚNICAMENTE de APOYO para: 1) Agendar la cita obligatoria para el trámite presencial, 2) Consultar adeudos de vehículos ya registrados, y 3) Realizar pagos de tenencia/refrendo de años posteriores. NO es posible subir documentos, realizar el pago del alta inicial, ni recibir placas o tarjeta de circulación por esta vía. El trámite completo es 100% PRESENCIAL después de agendar la cita."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "La AppQro solo facilita el agendamiento de citas. El trámite se completa presencialmente.",
+      "pasos": [
+        "Descargar e instalar AppQro desde Google Play Store (Android) o App Store (iOS). Buscar 'APP QRO'.",
+        "Registrarse o iniciar sesión con tu cuenta.",
+        "Ir a la sección 'Servicios Digitales' en el menú principal.",
+        "Seleccionar 'Cita Vehicular'.",
+        "Elegir el tipo de trámite 'Alta de Vehículo Nuevo'.",
+        "Llenar el formulario con datos personales, CURP, y datos del vehículo (VIN, marca, modelo).",
+        "Seleccionar oficina, fecha y horario disponible.",
+        "Confirmar la cita y guardar el comprobante digital.",
+        "Presentarse en la oficina en la fecha agendada para completar el trámite de manera presencial."
+      ],
+      "requisitos": [
+        "Tener descargada e instalada la aplicación AppQro en tu dispositivo móvil",
+        "Contar con una cuenta registrada en AppQro",
+        "Conexión a internet estable",
+        "Conocer los datos del vehículo: VIN (Número de Identificación Vehicular), marca, modelo y año"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Descargar AppQro para Android",
+          "url": "https://play.google.com/store/apps/details?id=appqro.queretaro.gob.mx"
+        },
+        {
+          "titulo": "Descargar AppQro para iOS",
+          "url": "Buscar 'APP QRO' en la App Store de Apple"
+        },
+        {
+          "titulo": "Soporte Técnico de AppQro",
+          "url": "appqro@queretaro.gob.mx"
+        }
+      ],
+      "observaciones": "La AppQro es una herramienta de conveniencia EXCLUSIVAMENTE para agendar la cita y para gestión post-alta (vinculación, pagos posteriores). Se han reportado casos de inestabilidad en la aplicación; si falla, contactar soporte técnico o usar el portal web. EL ALTA DEL VEHÍCULO SIEMPRE SE FINALIZA DE FORMA 100% PRESENCIAL en la oficina seleccionada."
+    }
+  },
+  "casos_especiales": {
+    "persona_moral": {
+      "requisitos_adicionales": "Acta constitutiva de la empresa, poder notarial vigente del representante legal, identificación oficial vigente del representante (INE/Pasaporte), y constancia de situación fiscal actualizada del SAT que incluya el RFC de la persona moral.",
+      "observaciones": "El representante legal debe acreditar su personalidad jurídica mediante el poder notarial. Si el poder no es general, debe especificar facultades para realizar trámites vehiculares."
+    },
+    "tramite_por_terceros": {
+      "requisitos_adicionales": "Carta poder SIMPLE con vigencia NO MAYOR a 15 días naturales contados desde su elaboración. Debe incluir: copia de la identificación oficial de quien otorga el poder (propietario), copia de la identificación oficial de quien recibe el poder (tercero), firmas de ambas partes.",
+      "observaciones": "La carta poder debe especificar claramente que se otorgan facultades para realizar el alta del vehículo específico (incluir VIN). No requiere certificación notarial, basta con carta simple."
+    },
+    "vehiculo_importado": {
+      "requisitos_adicionales": "Pedimento aduanal ORIGINAL que acredite la legal estancia del vehículo en el país. Factura de importación o documento equivalente emitido por la aduana correspondiente.",
+      "observaciones": "El vehículo debe cumplir con todas las regulaciones de importación vigentes en México. Verificar que el año modelo del vehículo cumpla con las restricciones de importación establecidas."
+    },
+    "vehiculo_arrendamiento": {
+      "requisitos_adicionales": "Contrato de arrendamiento original y vigente, debidamente firmado por ambas partes (arrendador y arrendatario). El contrato debe especificar claramente los datos del vehículo (marca, modelo, VIN).",
+      "observaciones": "El alta se realiza a nombre del arrendatario. El contrato debe tener vigencia al momento del trámite."
+    },
+    "placas_discapacidad": {
+      "requisitos_adicionales": "Constancia de discapacidad PERMANENTE emitida por el Sistema DIF Estatal de Querétaro. La constancia debe estar vigente y especificar que la discapacidad es de carácter permanente.",
+      "observaciones": "Se autoriza un MÁXIMO de DOS juegos de placas por persona con discapacidad permanente. Además del beneficio de placas especiales, aplica 50% de descuento en impuestos sobre adquisición de vehículos."
+    }
+  }
+}

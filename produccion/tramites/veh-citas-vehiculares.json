@@ -1,0 +1,99 @@
+{
+  "tramite_id": "veh-citas-vehiculares",
+  "titulo_tramite": "Agendamiento de Citas para Trámites Vehiculares",
+  "info_general": {
+    "descripcion": "Agendamiento obligatorio vía web o app para trámites de alta, baja y cambio de propietario, diseñado para evitar filas y organizar la documentación.",
+    "plazo": "Agendar mínimo 24horas anticipación, máximo 30 días adelante",
+    "fundamento_legal": "Lineamientos operativos Secretaría de Finanzas"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": "800 237 2233",
+    "email": "asistenciaspf@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20, Sábado 9 - 14",
+    "portal_ayuda": null
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "ubicaciones": [],
+      "enlaces": [],
+      "observaciones": "Citas NO se agendan presencialmente, solo web/app"
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": "5-10 minutos",
+      "pasos": [
+        "Acceder https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/",
+        "Seleccionar trámite: Alta Nuevo/Usado, Baja o Cambio Propietario",
+        "Ingresar datos personales: nombre, CURP, correo, teléfono",
+        "Ingresar datos vehículo: VIN 17 dígitos, marca, modelo, año",
+        "Seleccionar oficina preferencia",
+        "Elegir fecha/horario calendario",
+        "Confirmar y guardar/imprimir comprobante folio",
+        "Presentarse puntualmente con documentación"
+      ],
+      "requisitos": [
+        "Datos solicitante: nombre, CURP, correo, teléfono",
+        "Datos vehículo: VIN 17 dígitos, marca, modelo, año",
+        "Conexión internet",
+        "Navegador actualizado"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Oficial Citas",
+          "url": "https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/"
+        },
+        {
+          "titulo": "Directorio Oficinas",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        }
+      ],
+      "observaciones": "Para alta, baja, cambio propietario. Reprogramar/cancelar desde mismo portal. Llegar 10-15min antes, comprobante impreso/digital."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "5-10 minutos",
+      "pasos": [
+        "Descargar AppQro (Play Store/App Store)",
+        "Registrarse/iniciar sesión",
+        "Ir Servicios Digitales → Cita Vehicular",
+        "Elegir tipo: Alta Nuevo/Usado, Baja, Cambio",
+        "Llenar formulario datos personales/vehículo",
+        "Seleccionar oficina, fecha, horario",
+        "Confirmar y guardar comprobante digital",
+        "Presentarse fecha agendada"
+      ],
+      "requisitos": [
+        "App instalada",
+        "Cuenta AppQro",
+        "Conexión internet",
+        "Datos vehículo: VIN, marca, modelo"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Android",
+          "url": "https://play.google.com/store/apps/details?id=appqro.queretaro.gob.mx"
+        },
+        {
+          "titulo": "iOS",
+          "url": "Buscar 'APP QRO' App Store"
+        },
+        {
+          "titulo": "Soporte",
+          "url": "appqro@queretaro.gob.mx"
+        }
+      ],
+      "observaciones": "Si inestabilidad app, usar portal web. Validar datos correctos antes confirmar."
+    }
+  },
+  "casos_especiales": {}
+}

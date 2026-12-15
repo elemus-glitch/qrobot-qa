@@ -1,0 +1,109 @@
+{
+  "tramite_id": "veh-reposicion-placas",
+  "titulo_tramite": "Reposición de Placas Vehiculares",
+  "info_general": {
+    "descripcion": "Trámite para obtener un nuevo juego de placas por robo, extravío, desgaste o daño, mediante un proceso híbrido que se inicia en línea y finaliza presencialmente.",
+    "plazo": "Realizar inmediatamente después de detectar el robo o extravío para evitar el uso indebido de las placas.",
+    "fundamento_legal": "Ley Hacienda Estado Querétaro Arts. 156-161"
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "asistenciaspf@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas",
+    "portal_ayuda": "https://placas.queretaro.gob.mx/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día que se acude a la oficina con la documentación completa.",
+      "pasos": [
+        "Verificar documentación según caso (daño/desgaste)",
+        "Acudir oficina recaudadora",
+        "Presentar documentos requeridos",
+        "Realizar pago correspondiente",
+        "Recibir nuevas placas/tarjeta circulación"
+      ],
+      "requisitos": [
+        "Identificación oficial vigente propietario",
+        "Tarjeta circulación vigente",
+        "ROBO/EXTRAVÍO: Denuncia ante autoridad O constancia no infracción (30 días vigencia) para eximir multa 15 UMAs",
+        "DESGASTE/DAÑO: Presentar placas dañadas físicamente",
+        "Estar al corriente obligaciones (tenencia, refrendo, infracciones)"
+      ],
+      "ubicaciones": [],
+      "enlaces": [
+        {
+          "titulo": "Directorio Oficinas",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        },
+        {
+          "titulo": "Portal Reposición",
+          "url": "https://placas.queretaro.gob.mx/"
+        }
+      ],
+      "observaciones": "El costo es variable. Para robo/extravío, si NO se presenta denuncia o constancia de no infracción, se aplica una multa automática de 15 UMAs ($1,698). Para placas por desgaste, no hay multa, solo se cubre el costo de la reposición."
+    },
+    "web": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Ingresar https://placas.queretaro.gob.mx/",
+        "Completar datos solicitados (placa, caso, datos propietario)",
+        "Generar solicitud/línea captura",
+        "Pagar línea bancos/tiendas conveniencia",
+        "Acudir oficina recaudadora finalizar (recibir placas físicas)"
+      ],
+      "requisitos": [
+        "Placa actual",
+        "Últimos 3 dígitos tarjeta circulación",
+        "Correo electrónico",
+        "Medio pago electrónico"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Reposición Placas",
+          "url": "https://placas.queretaro.gob.mx/"
+        }
+      ],
+      "observaciones": "El portal web sirve para preparar la solicitud y permite el pago anticipado para agilizar el proceso. La entrega de las placas físicas SIEMPRE es presencial."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": null,
+      "pasos": [
+        "Ingresar AppQro",
+        "Ir Mis vehículos → Ver más",
+        "Seleccionar Reposición placa",
+        "Iniciar proceso, completar datos",
+        "Pagar desde app O generar línea captura",
+        "Acudir oficina recibir placas"
+      ],
+      "requisitos": [
+        "Vehículo vinculado AppQro",
+        "Tarjeta crédito/débito (pago app)"
+      ],
+      "enlaces": [],
+      "observaciones": "La AppQro facilita la solicitud y el pago del trámite, pero la entrega de las nuevas placas SIEMPRE debe realizarse de forma presencial en una oficina recaudadora."
+    }
+  },
+  "casos_especiales": {
+    "robo_vehiculo": {
+      "requisitos_adicionales": "Presentar denuncia ante la autoridad competente O constancia de no infracción emitida por la SSC con vigencia de 30 días. Esto exime el pago de la multa de 15 UMAs ($1,698).",
+      "observaciones": "Es crucial reportar el robo o extravío inmediatamente para evitar el uso indebido del vehículo o las placas. Sin la denuncia o la constancia, el pago de la multa es obligatorio."
+    },
+    "desgaste_o_dano": {
+    "requisitos_adicionales": "Si las placas actuales fueron emitidas en 2022 o años posteriores y la reposición es por desgaste o daño físico, el trámite es completamente gratuito. Se deben presentar las placas deterioradas y la tarjeta de circulación vigente.",
+    "observaciones": "El beneficio aplica únicamente a placas 2022 en adelante y no requiere pago de derechos ni multa. La reposición se realiza el mismo día con entrega inmediata."
+  },
+  "robo_o_extravio": {
+    "requisitos_adicionales": "Debe presentarse denuncia ante la Fiscalía General del Estado o constancia de no infracción emitida por la Secretaría de Seguridad Ciudadana (vigencia 30 días). Esto exime la multa de 15 UMAs (~$1,698).",
+    "observaciones": "En caso de extravío o robo, se recomienda reportar inmediatamente ante la SSC o SSPM para evitar mal uso de las placas. Posteriormente, acudir a la oficina recaudadora con la denuncia o constancia, comprobante de domicilio, identificación oficial y factura del vehículo para tramitar nuevas placas. Si no se presenta la constancia o denuncia, aplica multa y baja obligatoria de las placas anteriores."
+  }
+  }
+}

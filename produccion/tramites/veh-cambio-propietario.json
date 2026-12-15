@@ -1,0 +1,144 @@
+{
+  "tramite_id": "veh-cambio-propietario",
+  "titulo_tramite": "Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estatal",
+  "info_general": {
+    "descripcion": "Actualización de la propiedad legal de un vehículo usado ya inscrito en Querétaro, obteniendo nueva tarjeta de circulación y deslindando responsabilidades fiscales del vendedor.",
+    "plazo": "15 días hábiles",
+    "fundamento_legal": "Ley de Hacienda del Estado de Querétaro Art. 13 (responsabilidad solidaria), Arts. 11-42, 156-161. Código Fiscal del Estado."
+  },
+  "costo": {
+    "auto": 4357,
+    "moto": 1867,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": "800 237 2233",
+    "email": "asistenciaspf@queretaro.gob.mx",
+    "horario": "Atención telefónica: Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas.",
+    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "Mismo día si documentación completa. Proceso 1-2 horas.",
+      "pasos": [
+        "1. Agendar Cita (RECOMENDADO): Usar https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o AppQro. NOTA: CAM Corregidora y oficinas municipales atienden sin cita L-V 08:00-15:00.",
+        "2. Calcular y Liquidar Adeudos: Consultar adeudos en https://tenencia.queretaro.gob.mx/ y pagar ANTES de la cita (tenencia, refrendo, infracciones). Calcular impuesto adquisición (1.25% valor depreciado).",
+        "3. Pagar Derechos (OPCIONAL pero recomendado): Pagar anticipadamente en RECAUDANET, AppQro, bancos o tiendas de conveniencia para agilizar.",
+        "4. Acudir a Oficina: Presentarse puntualmente, SOLO el solicitante, con comprobante de cita (si aplica) y toda la documentación en original y copia.",
+        "5. Validación y Entrega: Personal validará documentos y endoso. Entregar placas y tarjeta de circulación anteriores. Realizar pago si no se hizo previamente.",
+        "6. Recibir Nuevos Documentos: Obtener nuevas placas, nueva tarjeta de circulación a nombre del nuevo propietario, engomado vigente y recibo oficial."
+      ],
+      "requisitos": [
+        "Comprobante de Propiedad: Factura ORIGINAL con endoso CORRECTO (nombre vendedor, firma, fecha, nombre comprador). Alternativas: refactura, testimonial notarial, resolución judicial.",
+        "Identificación Oficial Vigente: INE/IFE, Licencia Querétaro, Pasaporte, Cédula Profesional, INAPAM. Personas morales: acta constitutiva, poder notarial, identificación representante, constancia fiscal.",
+        "Comprobante de Domicilio Querétaro: Máx 3 meses (CFE, CEAQ, JAPAM, gas, teléfono, TV, estado cuenta, CFDI arrendamiento, predial 12 meses, constancia fiscal SAT, licencia funcionamiento). Si INE tiene domicilio Querétaro puede servir como comprobante.",
+        "Entregar Placas y Tarjeta de Circulación ANTERIORES: Ambas placas metálicas y tarjeta vigente. Si robo/extravío: constancia no infracción O denuncia para eximir multa 15 UMA.",
+        "CURP.",
+        "Estar AL CORRIENTE: Sin adeudos tenencia, refrendo, infracciones estatales/federales. El sistema bloquea si hay pagos pendientes."
+      ],
+      "ubicaciones": [
+        {
+          "nombre": "Auditorio Josefa Ortiz de Domínguez",
+          "direccion": "Av. Constituyentes esquina Sierra de Zimapán s/n Colonia Villas del Sol, Querétaro",
+          "horario": "Lunes a Viernes: 8 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "Plaza Citadina",
+          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "CAM El Marqués",
+          "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+        },
+        {
+          "nombre": "Oficinas Regionales en 18 Municipios",
+          "direccion": "Consultar directorio oficial para ubicaciones específicas",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        }
+      ],
+      "enlaces": [
+        {
+          "titulo": "Agendar Cita Cambio Propietario",
+          "url": "https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/"
+        },
+        {
+          "titulo": "Información General del Trámites",
+          "url": "https://asistenciaspf.queretaro.gob.mx/pdf/Tramite_Cambio.pdf"
+        },
+        {
+          "titulo": "Consulta de Adeudos",
+          "url": "https://tenencia.queretaro.gob.mx/"
+        },
+        {
+          "titulo": "Portal de Pagos RECAUDANET",
+          "url": "https://www.recaudanet.gob.mx/"
+        },
+        {
+          "titulo": "Ficha detallada del trámite",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Tramite_CambioPropietario.html"
+        },
+        {
+          "titulo": "FAQ Cambio Propietario",
+          "url": "https://asistenciaspf.queretaro.gob.mx/PF_Cambio_Propietario.html"
+        }
+      ],
+      "observaciones": "El costo es variable y se calcula sumando el Impuesto de Adquisición (1.25% del valor depreciado del vehículo) más los Derechos de Control Vehicular. El ENDOSO CORRECTO es CRÍTICO y la causa #1 de rechazo. El vendedor es RESPONSABLE SOLIDARIO de adeudos futuros si el cambio no se completa en 15 días (Art. 13 LHEQ)."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "El trámite NO se completa en línea. En la web se puede: 1) Agendar cita, 2) Consultar adeudos, 3) Pagar derechos en RECAUDANET. La validación de documentos y el intercambio de placas es SIEMPRE presencial."
+    },
+    "app": {
+      "disponible": true,
+      "tiempo_resolucion": "Solo para pasos preparatorios. Trámite completo presencial.",
+      "pasos": [
+        "Para agendar cita: Servicios Digitales → Cita Vehicular → Cambio Propietario → Llenar datos → Confirmar",
+        "Para consultar adeudos: Mis Vehículos → Seleccionar vehículo → Ver adeudos",
+        "Para pagar: Mis Vehículos → Seleccionar vehículo → Pagar tenencia/refrendo"
+      ],
+      "requisitos": [
+        "App instalada (Google Play / App Store)",
+        "Cuenta registrada en AppQro",
+        "Conexión a internet",
+        "Para vincular vehículo post-cambio: placas nuevas, RFC"
+      ],
+      "enlaces": [
+        {
+          "titulo": "Descargar AppQro Android",
+          "url": "https://play.google.com/store/apps/details?id=appqro.queretaro.gob.mx"
+        },
+        {
+          "titulo": "Descargar AppQro iOS",
+          "url": "Buscar 'APP QRO' en App Store"
+        },
+        {
+          "titulo": "Soporte AppQro",
+          "url": "appqro@queretaro.gob.mx"
+        }
+      ],
+      "observaciones": "AppQro facilita pasos preparatorios (citas, pagos) y gestión post-cambio (vincular vehículo para descuentos). Es OBLIGATORIO acudir presencialmente para la entrega/validación de documentos físicos y recibir las nuevas placas y tarjeta de circulación."
+    }
+  },
+  "casos_especiales": {
+    "persona_moral": {
+      "requisitos_adicionales": "Presentar escritura constitutiva Y poder notarial RATIFICADO que faculte al representante legal para realizar el trámite. Identificación oficial vigente del representante. Constancia de situación fiscal actualizada (RFC).",
+      "observaciones": "El poder debe especificar facultades para trámites vehiculares si no es poder general."
+    },
+    "tramite_por_terceros": {
+      "requisitos_adicionales": "Personas físicas: carta poder SIMPLE vigencia 15 días. Si es cónyuge o pariente hasta 4to grado: documento que acredite parentesco (acta nacimiento/matrimonio). Personas morales: poder notarial ratificado.",
+      "observaciones": "Carta poder debe incluir: datos vehículo (placas, VIN), nombres completos, firmas otorgante/receptor, copias identificaciones."
+    },
+    "vehiculo_importado": {
+      "requisitos_adicionales": "Documento que acredite legal estancia en México (pedimento importación ORIGINAL). El vehículo debe presentarse físicamente para revisión en Auditorio Josefa Ortiz o oficinas regionales designadas.",
+      "observaciones": "Verificar cumplimiento de regulaciones de importación vigentes y restricciones por año modelo."
+    }
+  }
+}

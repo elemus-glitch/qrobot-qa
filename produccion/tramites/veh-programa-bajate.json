@@ -1,0 +1,77 @@
+{
+  "tramite_id": "veh-programa-bajate",
+  "titulo_tramite": "Programa Bájate - Incentivos Baja Vehicular",
+  "info_general": {
+    "descripcion": "Programa de incentivos para la baja de vehículos en desuso, chatarra u obsoletos, con descuentos y condonaciones de adeudos para promover el retiro de unidades contaminantes.",
+    "plazo": "Se debe verificar la vigencia del programa en el año actual, ya que se activa en periodos específicos.",
+    "fundamento_legal": "Programas estatales de gestión ambiental y regularización fiscal."
+  },
+  "costo": {
+    "auto": 0,
+    "moto": 0,
+    "moneda": "MXN"
+  },
+  "contacto": {
+    "telefono": "442 211 7070",
+    "telefono_alternativo": null,
+    "email": "asistenciaspf@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8 - 20 horas",
+    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/tramite-baja-vehicular.html"
+  },
+  "modalidades": {
+    "presencial": {
+      "disponible": true,
+      "tiempo_resolucion": "El mismo día que se acude a la oficina.",
+      "pasos": [
+        "Verificar que el programa esté vigente en el año actual.",
+        "Acudir a una oficina recaudadora con la documentación del vehículo.",
+        "Solicitar la baja bajo el programa de incentivos.",
+        "El personal validará la elegibilidad y calculará las condonaciones.",
+        "Entregar las placas y la tarjeta de circulación.",
+        "Realizar el pago (si aplica) del monto reducido.",
+        "Recibir la constancia oficial de baja."
+      ],
+      "requisitos": [
+        "Que el programa esté vigente.",
+        "Ser el propietario registrado del vehículo.",
+        "Que el vehículo cumpla los criterios del programa (antigüedad, desuso, etc.).",
+        "Placas y tarjeta de circulación O constancia de no infracción.",
+        "Identificación oficial."
+      ],
+      "ubicaciones": [],
+      "enlaces": [
+        {
+          "titulo": "Directorio de Oficinas",
+          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+        },
+        {
+          "titulo": "Citas Programa Bájate",
+          "url": "http://servicios.queretaro.gob.mx:8081/CitasVehicular/"
+        }
+      ],
+      "observaciones": "El costo es variable y puede incluir la condonación total o parcial de adeudos. Este programa es periódico, no permanente. Se recomienda confirmar su vigencia al 442 211 7070 antes de acudir."
+    },
+    "web": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "La baja de un vehículo requiere un proceso presencial para la entrega física de las placas. El portal web solo se puede usar para consultar adeudos previamente."
+    },
+    "app": {
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "La AppQro no procesa trámites de baja vehicular. Solo se puede usar para realizar la cita del trámite. El trámite es 100% presencial."
+    }
+  },
+  "casos_especiales": {
+    "adeudos_anteriores": {
+      "requisitos_adicionales": null,
+      "observaciones": "El programa típicamente condona tenencias atrasadas, refrendos y recargos asociados a la baja. El estatus de las infracciones de tránsito se revisa caso por caso."
+    }
+  }
+}
