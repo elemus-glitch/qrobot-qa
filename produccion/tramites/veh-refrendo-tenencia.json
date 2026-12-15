@@ -1,10 +1,11 @@
+
 {
   "tramite_id": "veh-refrendo-tenencia",
-  "titulo_tramite": "Refrendo Vehicular y Pago de Tenencia 2025",
+  "titulo_tramite": "Refrendo Vehicular y Pago de Tenencia 2026",
   "info_general": {
     "descripcion": "Pago anual de Derechos de Control Vehicular (refrendo) e Impuesto sobre Tenencia, requerido para circular legalmente y mantener vigente el registro en el padrón.",
-    "plazo": "Periodo de máximos beneficios (descuento + seguro): 1 de enero al 31 de marzo de 2025.",
-    "fundamento_legal": "Ley de Hacienda del Estado de Querétaro (LHEQ), Ley de Ingresos 2025, Programa de Apoyo a la Tenencia 'Querétaro Avanza Seguro 2025'."
+    "plazo": "Periodo de máximos beneficios (descuento + seguro): 1 de enero al 31 de marzo de 2026. Verificar que la convocatoria del programa se encuentre vigente antes de realizar el trámite.",
+    "fundamento_legal": "Ley de Hacienda del Estado de Querétaro (LHEQ), Ley de Ingresos 2026, Programa de Apoyo a la Tenencia 'Querétaro Avanza Seguro 2026'."
   },
   "costo": {
     "auto": 0,
@@ -35,7 +36,7 @@
         "Tarjeta de circulación vigente del vehículo.",
         "NO tener adeudos vehiculares de años anteriores (infracciones pendientes, refrendos atrasados, tenencias previas sin pagar). Si hay adeudos, se deben cubrir ANTES del pago del año en curso.",
         "Para el descuento máximo (99%): El vehículo debe estar previamente vinculado en AppQro ANTES de realizar el pago.",
-        "EXCEPCIÓN Adultos Mayores: Personas mayores de 50 años, jubilados o pensionados SIN acceso a medios digitales o tarjetas bancarias pueden realizar el pago presencial sin vinculación previa (aplica excepción 2025)."
+        "EXCEPCIÓN Acceso Digital: Personas físicas, así como jubilados, pensionados o personas con discapacidad registrados en el padrón SIN acceso a medios digitales pueden realizar el pago presencial sin vinculación previa (aplica excepción 2026)."
       ],
       "ubicaciones": [
         {
@@ -51,7 +52,7 @@
         {
           "nombre": "CAM El Marqués",
           "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
-          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+          "horario": "Lunes a Viernes: 08 30 - 15 30 horas"
         },
         {
           "nombre": "Oficinas Regionales en 18 Municipios",
@@ -69,32 +70,32 @@
           "url": "https://tenencia.queretaro.gob.mx/"
         },
         {
-          "titulo": "Información del Programa Apoyo Tenencia 2025",
-          "url": "https://www.queretaro.gob.mx/en/tenencia_2025"
+          "titulo": "Información del Programa Apoyo Tenencia 2026",
+          "url": "https://queretaro.gob.mx"
         },
         {
-          "titulo": "Información del Seguro Gratuito 2025",
-          "url": "https://www.queretaro.gob.mx/en/seguro_2025"
+          "titulo": "Información del Seguro Gratuito 2026",
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Consulta y Descarga de Póliza de Seguro",
           "url": "https://citasvehicular.queretaro.gob.mx/ConsultaPolizaSeguros/"
         }
       ],
-      "observaciones": "IMPORTANTE: El costo es variable, se calcula en el sistema. El pago debe realizarse en UNA SOLA EXHIBICIÓN, NO se aceptan pagos en parcialidades. Vehículos con valor >$800,000 MXN pagan la diferencia del impuesto causado menos el beneficio aplicado. Mayores de 50 años, jubilados, pensionados y personas con discapacidad SIN acceso digital pueden acogerse a la excepción de pago presencial 2025. Conservar el comprobante de pago y la póliza del seguro para cualquier trámite futuro. Contacto: 442 211 7070 / 800 237 2233."
+      "observaciones": "IMPORTANTE: El costo es variable, se calcula en el sistema. El pago debe realizarse en UNA SOLA EXHIBICIÓN, NO se aceptan pagos en parcialidades. Vehículos con valor >$800,000 MXN pagan la diferencia del impuesto causado menos el beneficio aplicado. Personas físicas, jubilados, pensionados y personas con discapacidad SIN acceso digital pueden acogerse a la excepción de pago presencial 2026. Conservar el comprobante de pago y la póliza del seguro para cualquier trámite futuro. Contacto: 442 211 7070 / 800 237 2233."
     },
     "web": {
       "disponible": true,
       "tiempo_resolucion": "Inmediato (24/7). El proceso completo toma 10-15 minutos.",
       "pasos": [
         "1. Vincular Vehículo en AppQro (OBLIGATORIO para descuento): ANTES de pagar, descargar AppQro y vincular el vehículo. Esto activa automáticamente el descuento de hasta 99% en tenencia. Sin vinculación previa, pagarás el impuesto completo SIN descuento.",
-        "2. Ingresar al Portal: Acceder a https://tenencia.queretaro.gob.mx/ desde cualquier navegador.",
-        "3. Capturar Datos del Vehículo: Ingresar número de placa, últimos 3 dígitos del folio de la tarjeta de circulación, correo electrónico y teléfono móvil.",
+        "2. Ingresar al Portal: Acceder a https://queretaro.gob.mx desde cualquier navegador e ingresar al portal tributario oficial con Usuario y Contraseña.",
+        "3. Capturar Datos del Vehículo: Iniciar sesión con Usuario y Contraseña en el portal oficial. Ingresar número de placa, últimos 3 dígitos del folio de la tarjeta de circulación, correo electrónico y teléfono móvil.",
         "4. Consultar Monto a Pagar: El sistema mostrará el importe total. Si el vehículo está vinculado a AppQro y cumple requisitos, el descuento de hasta 99% se aplicará AUTOMÁTICAMENTE.",
         "5. Generar Línea de Captura: El sistema generará una línea de captura de 18 dígitos. Esta línea sirve para pagar en bancos o tiendas de conveniencia.",
-        "6. Realizar el Pago: Elegir método de pago: A) Pago en línea con tarjeta de crédito/débito directamente en el portal, B) Pago en bancos autorizados (BBVA, Santander, Banorte, Scotiabank) con la línea de captura, C) Pago en tiendas de conveniencia (OXXO, 7-Eleven, Soriana, Walmart) en efectivo o tarjeta con la línea de captura.",
-        "7. Descargar Comprobante: Una vez procesado el pago (inmediato si es en línea, 24-48 horas si es en tienda/banco), descargar el comprobante oficial desde el portal en la sección 'Mis vehículos' o desde https://tenencia.queretaro.gob.mx/",
-        "8. Descargar Póliza de Seguro (opcional, solo si pagaste enero-marzo): 15 días hábiles después del pago, la póliza digital estará disponible para descarga. NO es obligatorio imprimirla, el comprobante de pago acredita la cobertura."
+        "6. Realizar el Pago: Elegir método de pago: A) Pago en línea con tarjeta de crédito/débito directamente en el portal, con la geolocalización del navegador activada obligatoriamente, B) Pago en bancos autorizados (Afirme, Santander, Banamex, Banregio, Banorte, Bajío, Scotiabank, HSBC) con la línea de captura, C) Pago en tiendas, farmacias y establecimientos participantes (OXXO, Matador, Super Q, Chedraui, Extra, La Comer, Soriana, Farmacias del Ahorro, Intercam, Elektra) en efectivo o tarjeta con la línea de captura.",
+        "7. Descargar Comprobante: Una vez procesado el pago, el recibo oficial estará disponible para descarga después de 72 horas hábiles en http://recaudanet.gob.mx.",
+        "8. Descargar Póliza de Seguro (opcional, solo si pagaste enero-marzo y cumples los requisitos): El seguro gratuito aplica únicamente a vehículos particulares propiedad de personas físicas con valor depreciado ≤$150,000 MXN. 15 días hábiles después del pago, la póliza digital estará disponible para descarga. NO es obligatorio imprimirla, el comprobante de pago acredita la cobertura para los vehículos beneficiarios."
       ],
       "requisitos": [
         "Vehículo inscrito en el Padrón Vehicular Estatal de Querétaro",
@@ -102,36 +103,39 @@
         "Últimos 3 dígitos del folio de la tarjeta de circulación",
         "Correo electrónico activo y teléfono móvil",
         "Conexión a internet estable",
+        "Usuario y Contraseña para acceder a los portales oficiales",
+        "Geolocalización del navegador activada obligatoriamente para realizar pagos en línea",
         "Medio de pago: tarjeta de crédito/débito para pago en línea, O efectivo/tarjeta para pago en tiendas/bancos",
-        "Para el descuento máximo: Vehículo previamente vinculado en AppQro, valor depreciado ≤$800,000 MXN, estar al corriente en obligaciones fiscales"
+        "Para el descuento máximo: Vehículo previamente vinculado en AppQro, valor depreciado ≤$800,000 MXN, estar al corriente en obligaciones fiscales",
+        "Para el seguro vehicular gratuito: Vehículo particular propiedad de una persona física con valor depreciado ≤$150,000 MXN y cumplir los requisitos del programa 2026"
       ],
       "enlaces": [
         {
           "titulo": "Portal Oficial de Pago de Tenencia y Refrendo",
-          "url": "https://tenencia.queretaro.gob.mx/"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Portal General RECAUDANET para Pagos",
-          "url": "http://www.recaudanet.gob.mx:81/refrendoPlaca/index.jsp"
+          "url": "http://recaudanet.gob.mx"
         },
         {
           "titulo": "Sistema para Imprimir Recibos Pagados",
-          "url": "http://www.recaudanet.gob.mx:82/imRecNet/"
+          "url": "http://recaudanet.gob.mx"
         },
         {
-          "titulo": "Información Programa Apoyo Tenencia 2025",
-          "url": "https://www.queretaro.gob.mx/en/tenencia_2025"
+          "titulo": "Información Programa Apoyo Tenencia 2026",
+          "url": "https://queretaro.gob.mx"
         },
         {
-          "titulo": "Información Seguro Vehicular Gratuito 2025",
-          "url": "https://www.queretaro.gob.mx/en/seguro_2025"
+          "titulo": "Información Seguro Vehicular Gratuito 2026",
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Preguntas Frecuentes (FAQ) Completo",
-          "url": "https://queretaro.gob.mx/en/web/appqro/faq"
+          "url": "https://queretaro.gob.mx"
         }
       ],
-      "observaciones": "VENTAJAS PAGO EN LÍNEA: Disponible 24/7, evita filas en oficinas, pago inmediato con tarjeta, descarga instantánea de comprobantes, acceso desde cualquier lugar, ahorra tiempo y combustible, seguro incluido automáticamente (enero-marzo). CRÍTICO: Vincular el vehículo en AppQro ANTES de realizar el pago para obtener el descuento de hasta 99%. Si pagas sin vincular, NO hay forma de aplicar el beneficio retroactivamente. Si el portal indica 'Deberá pasar a oficinas para realizar el trámite', significa que hay irregularidades en los datos o adeudos complejos que requieren atención presencial. El comprobante de pago es válido inmediatamente como recibo oficial y para acreditar el seguro (NO es obligatorio imprimir la póliza). El seguro cubre desde el momento del pago hasta el 31 de diciembre de 2025. Los pagos en tiendas/bancos se procesan en 24-48 horas en los sistemas."
+      "observaciones": "VENTAJAS PAGO EN LÍNEA: Disponible 24/7, evita filas en oficinas, pago inmediato con tarjeta, descarga de comprobantes después de 72 horas hábiles en http://recaudanet.gob.mx, acceso desde cualquier lugar, ahorra tiempo y combustible, seguro incluido para vehículos que cumplan los requisitos del programa (enero-marzo). CRÍTICO: Activar obligatoriamente la geolocalización del navegador para realizar pagos en línea. Vincular el vehículo en AppQro ANTES de realizar el pago para obtener el descuento de hasta 99%. El descuento máximo aplica a vehículos con valor depreciado ≤$800,000 MXN. El seguro gratuito aplica únicamente a vehículos particulares propiedad de personas físicas con valor depreciado ≤$150,000 MXN. Si pagas sin vincular, NO hay forma de aplicar el beneficio retroactivamente. Si el portal indica 'Deberá pasar a oficinas para realizar el trámite', significa que hay irregularidades en los datos o adeudos complejos que requieren atención presencial. El comprobante oficial de pago acredita el seguro para los vehículos beneficiarios (NO es obligatorio imprimir la póliza). El seguro cubre desde el momento del pago hasta el 31 de diciembre de 2026. Los pagos en tiendas/bancos se procesan en 24-48 horas en los sistemas. Verificar que la convocatoria del programa 2026 se encuentre vigente."
     },
     "app": {
       "disponible": true,
@@ -141,7 +145,7 @@
         "Paso 2 - Crear Cuenta y Validar Identidad: Registrarse en la app con correo electrónico y crear contraseña. Validar identidad digital (proceso puede tardar 24-48 horas la primera vez).",
         "Paso 3 - Vincular Vehículos: Ir a sección 'Vehículos' → 'Iniciar registro' → Agregar vehículo ingresando: número de placa, últimos 3 dígitos del folio de la tarjeta de circulación, datos del vehículo (marca, modelo, VIN). El sistema registrará y vinculará el vehículo automáticamente. IMPORTANTE: Este paso activa el descuento de hasta 99% en tenencia.",
         "Paso 4 - Consultar Adeudos: En 'Mis vehículos', seleccionar el vehículo deseado. Ver detalle de adeudos de refrendo y tenencia del año en curso. El sistema mostrará el monto con el descuento YA APLICADO si cumples los requisitos.",
-        "Paso 5 - Generar Pago: Presionar botón 'Pagar'. El sistema generará automáticamente la línea de captura o permitirá cargo directo. Seleccionar método de pago (tarjeta de crédito o débito).",
+        "Paso 5 - Generar Pago: Activar obligatoriamente la ubicación GPS del dispositivo móvil y permitir el acceso a la ubicación desde AppQro. Presionar botón 'Pagar'. El sistema generará automáticamente la línea de captura o permitirá cargo directo. Seleccionar método de pago (tarjeta de crédito o débito).",
         "Paso 6 - Confirmar Pago: Ingresar datos de la tarjeta (número, fecha vencimiento, CVV), confirmar la transacción. El sistema procesará el pago y mostrará confirmación inmediata.",
         "Paso 7 - Descargar Comprobante: Ir a 'Mis vehículos' → sección 'Pagos' o 'Historial'. Descargar o compartir el recibo oficial de pago en formato PDF. También se puede reenviar por correo electrónico desde la app.",
         "Paso 8 - Descargar Póliza de Seguro (opcional, solo enero-marzo): 15 días hábiles después del pago, ir a 'Mis vehículos' → sección 'Seguros' o 'Vehículos'. Visualizar, imprimir o compartir la póliza del seguro y las condiciones generales. Contacto siniestros: 800 911 9000."
@@ -153,20 +157,21 @@
         "Teléfono móvil para validaciones",
         "Identidad digital validada en AppQro (proceso inicial 24-48 horas)",
         "Tarjeta de crédito o débito válida para pago en línea",
-        "Datos del vehículo: placa y últimos 3 dígitos de la tarjeta de circulación"
+        "Datos del vehículo: placa y últimos 3 dígitos de la tarjeta de circulación",
+        "Ubicación GPS del dispositivo móvil activada obligatoriamente y permisos de acceso a la ubicación habilitados para AppQro al realizar pagos"
       ],
       "enlaces": [
         {
           "titulo": "Descargar AppQro para Android",
-          "url": "https://play.google.com/store/apps/details?id=appqro.queretaro.gob.mx"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Descargar AppQro para iOS",
-          "url": "Buscar 'APP QRO' en la App Store de Apple"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Descargar AppQro para Huawei",
-          "url": "Buscar 'APP QRO' en AppGallery de Huawei"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Sitio Web Oficial de AppQro",
@@ -178,19 +183,19 @@
         },
         {
           "titulo": "Soporte Técnico AppQro (email)",
-          "url": "appqro@queretaro.gob.mx"
+          "url": "mailto:appqro@queretaro.gob.mx"
         },
         {
           "titulo": "FAQ Completo de AppQro",
           "url": "https://queretaro.gob.mx/en/web/appqro/faq"
         }
       ],
-      "observaciones": "VENTAJAS DE AppQro: Acceso 24/7 desde cualquier lugar, interfaz amigable e intuitiva, notificaciones automáticas de vencimientos, pago rápido con tarjeta en 2-3 minutos, vinculación de múltiples vehículos, historial completo de pagos y trámites, descarga instantánea de comprobantes, integración con licencia digital, consulta de infracciones en tiempo real, servicio al cliente dentro de la app, actualizaciones constantes con mejoras. LIMITACIONES REPORTADAS: Inestabilidad ocasional especialmente en alta demanda (enero-marzo) - solución: reintentar o usar portal web. Algunos usuarios reportan que vehículos registrados desaparecen - solución: contactar soporte inmediatamente a appqro@queretaro.gob.mx para restaurar. La validación de identidad digital puede tardar 24-48 horas la primera vez. Pagos rechazados si datos de tarjeta son incorrectos - verificar número, CVV y fecha de vencimiento. La descarga de la póliza del seguro puede tardar hasta 15 días hábiles (el comprobante de pago es suficiente mientras tanto). RECOMENDACIONES DE USO: 1) Actualizar la app a la última versión antes de usar, 2) Vincular vehículos ANTES del periodo de pago (ej: en diciembre para pagos de enero), 3) Verificar que el beneficio del 99% esté aplicado antes de confirmar el pago, 4) Guardar capturas de pantalla durante todo el proceso como respaldo, 5) Descargar y guardar comprobantes inmediatamente después de pagar, 6) NO desinstalar la app después de pagar para mantener el historial accesible, 7) Si hay problemas, contactar soporte ANTES de que venza el plazo, 8) Mayores de 50 años sin celular o tarjeta pueden pagar presencialmente (excepción 2025). CRÍTICO PROGRAMA ESPECIAL 2025: La vinculación del vehículo en AppQro es REQUISITO OBLIGATORIO para acceder al descuento de hasta 99% en tenencia. Vehículos NO vinculados pagan la tenencia completa SIN descuento. El proceso de vinculación es GRATUITO y PERMANENTE (una vez vinculado, mantiene el beneficio para años siguientes si cumple requisitos). El beneficio NO es retroactivo (si pagas sin vincular, no se puede recuperar el descuento después)."
+      "observaciones": "VENTAJAS DE AppQro: Acceso 24/7 desde cualquier lugar, interfaz amigable e intuitiva, notificaciones automáticas de vencimientos, pago rápido con tarjeta en 2-3 minutos, vinculación de múltiples vehículos, historial completo de pagos y trámites, descarga instantánea de comprobantes, integración con licencia digital, consulta de infracciones en tiempo real, servicio al cliente dentro de la app, actualizaciones constantes con mejoras. LIMITACIONES REPORTADAS: Inestabilidad ocasional especialmente en alta demanda (enero-marzo) - solución: reintentar o usar portal web. Algunos usuarios reportan que vehículos registrados desaparecen - solución: contactar soporte inmediatamente a appqro@queretaro.gob.mx para restaurar. La validación de identidad digital puede tardar 24-48 horas la primera vez. Pagos rechazados si datos de tarjeta son incorrectos - verificar número, CVV y fecha de vencimiento. La descarga de la póliza del seguro puede tardar hasta 15 días hábiles (el comprobante de pago es suficiente mientras tanto). RECOMENDACIONES DE USO: 1) Actualizar la app a la última versión antes de usar, 2) Vincular vehículos ANTES del periodo de pago (ej: en diciembre para pagos de enero), 3) Verificar que el beneficio del 99% esté aplicado antes de confirmar el pago, 4) Guardar capturas de pantalla durante todo el proceso como respaldo, 5) Descargar y guardar comprobantes inmediatamente después de pagar, 6) NO desinstalar la app después de pagar para mantener el historial accesible, 7) Si hay problemas, contactar soporte ANTES de que venza el plazo, 8) Personas físicas, jubilados, pensionados y personas con discapacidad registrados en el padrón SIN acceso a medios digitales pueden pagar presencialmente sin vinculación previa (excepción 2026). CRÍTICO PROGRAMA ESPECIAL 2026: La vinculación del vehículo en AppQro es REQUISITO OBLIGATORIO para acceder al descuento de hasta 99% en tenencia. Vehículos NO vinculados pagan la tenencia completa SIN descuento, salvo los casos contemplados en la excepción de acceso digital 2026. El proceso de vinculación es GRATUITO y PERMANENTE (una vez vinculado, mantiene el beneficio para años siguientes si cumple requisitos). El beneficio NO es retroactivo (si pagas sin vincular, no se puede recuperar el descuento después). Es obligatorio activar la ubicación GPS del dispositivo móvil para procesar pagos. Verificar que la convocatoria del programa 2026 se encuentre vigente."
     }
   },
   "casos_especiales": {
     "vehiculo_arrendamiento": {
-      "requisitos_adicionales": "Vehículos en arrendamiento financiero (leasing) NO califican para el Programa Apoyo Tenencia 2025 ni para el seguro vehicular gratuito.",
+      "requisitos_adicionales": "Vehículos en arrendamiento financiero (leasing) NO califican para el Programa Apoyo Tenencia 2026 ni para el seguro vehicular gratuito.",
       "observaciones": "Solo aplica para vehículos propiedad de personas físicas o morales sin fines de lucro, no para esquemas de arrendamiento puro."
     },
     "adeudos_anteriores": {
@@ -198,7 +203,7 @@
       "observaciones": "Consultar adeudos históricos en https://tenencia.queretaro.gob.mx/ antes de intentar el pago. Si hay adeudos complejos o muy antiguos, puede ser necesario acudir presencialmente para regularizar la situación."
     },
     "vehiculos_mayor_800k": {
-      "requisitos_adicionales": "Vehículos con valor depreciado superior a $800,000 MXN NO califican para el descuento de 99%. Pagan el impuesto de tenencia completo según su valor depreciado más los derechos de control vehicular.",
+      "requisitos_adicionales": "Vehículos con valor depreciado superior a $800,000 MXN (sin IVA) pagan la diferencia entre el impuesto de tenencia causado y el beneficio aplicable, más los derechos de control vehicular (refrendo) completos.",
       "observaciones": "El descuento solo aplica al IMPUESTO de tenencia, no a los derechos de control vehicular que se pagan completos siempre."
     }
   }

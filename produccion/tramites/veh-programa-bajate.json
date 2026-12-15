@@ -1,14 +1,14 @@
 {
   "tramite_id": "veh-programa-bajate",
-  "titulo_tramite": "Programa Bájate - Incentivos Baja Vehicular",
+  "titulo_tramite": "Programa Bájate del Padrón Vehicular",
   "info_general": {
-    "descripcion": "Programa de incentivos para la baja de vehículos en desuso, chatarra u obsoletos, con descuentos y condonaciones de adeudos para promover el retiro de unidades contaminantes.",
-    "plazo": "Se debe verificar la vigencia del programa en el año actual, ya que se activa en periodos específicos.",
-    "fundamento_legal": "Programas estatales de gestión ambiental y regularización fiscal."
+    "descripcion": "Programa temporal de regularización fiscal para dar de baja del padrón vehicular unidades que el propietario ya no posee (por venta sin cambio de propietario, robo o pérdida total), sin necesidad de entregar placas ni tarjeta de circulación.",
+    "plazo": "Programa intermitente sujeto a periodos específicos publicados por acuerdo administrativo (actualmente cerrado; la última convocatoria 2026 operó del 1 al 31 de agosto). Se debe verificar su apertura vigente.",
+    "fundamento_legal": "Acuerdo administrativo vigente de la Secretaría de Finanzas del Estado de Querétaro."
   },
   "costo": {
-    "auto": 0,
-    "moto": 0,
+    "auto": 2815,
+    "moto": 2815,
     "moneda": "MXN"
   },
   "contacto": {
@@ -16,48 +16,68 @@
     "telefono_alternativo": null,
     "email": "asistenciaspf@queretaro.gob.mx",
     "horario": "Lunes a Viernes 8 - 20 horas",
-    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/tramite-baja-vehicular.html"
+    "portal_ayuda": "https://queretaro.gob.mx"
   },
   "modalidades": {
     "presencial": {
       "disponible": true,
       "tiempo_resolucion": "El mismo día que se acude a la oficina.",
       "pasos": [
-        "Verificar que el programa esté vigente en el año actual.",
-        "Acudir a una oficina recaudadora con la documentación del vehículo.",
-        "Solicitar la baja bajo el programa de incentivos.",
-        "El personal validará la elegibilidad y calculará las condonaciones.",
-        "Entregar las placas y la tarjeta de circulación.",
-        "Realizar el pago (si aplica) del monto reducido.",
+        "Verificar que el programa tenga una convocatoria vigente activa.",
+        "Agendar cita en línea en el portal de Citas Vehicular (capturando número de serie completo, marca y modelo) e imprimir el comprobante.",
+        "Acudir 10 minutos antes de la cita (sin acompañantes) a la oficina recaudadora con la documentación.",
+        "Firmar el formato de manifiesto bajo protesta de decir verdad de no posesión del vehículo.",
+        "Realizar el pago único correspondiente.",
         "Recibir la constancia oficial de baja."
       ],
       "requisitos": [
-        "Que el programa esté vigente.",
-        "Ser el propietario registrado del vehículo.",
-        "Que el vehículo cumpla los criterios del programa (antigüedad, desuso, etc.).",
-        "Placas y tarjeta de circulación O constancia de no infracción.",
-        "Identificación oficial."
+        "Que el programa tenga convocatoria vigente.",
+        "Comprobante de cita impreso.",
+        "Ser el propietario registrado en el Padrón Vehicular de Querétaro.",
+        "Identificación oficial vigente con fotografía (original y copia).",
+        "Formato de manifiesto bajo protesta de decir verdad (proporcionado en oficina)."
       ],
       "ubicaciones": [],
       "enlaces": [
         {
           "titulo": "Directorio de Oficinas",
-          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Citas Programa Bájate",
-          "url": "http://servicios.queretaro.gob.mx:8081/CitasVehicular/"
+          "url": "http://queretaro.gob.mx"
+        },
+        {
+          "titulo": "Información Trámite de Baja",
+          "url": "https://queretaro.gob.mx"
         }
       ],
-      "observaciones": "El costo es variable y puede incluir la condonación total o parcial de adeudos. Este programa es periódico, no permanente. Se recomienda confirmar su vigencia al 442 211 7070 antes de acudir."
+      "observaciones": "Programa temporal actualmente inactivo; confirmar apertura al 442 211 7070 antes de agendar. Exenta la entrega de placas metálicas, tarjeta de circulación y constancia de no infracción. El portal de citas indica no usar Google Chrome. El monto de referencia en 2026 es de 24 UMAs vigentes ($2,815 MXN)."
     },
     "web": {
-      "disponible": false,
+      "disponible": true,
       "tiempo_resolucion": null,
-      "pasos": [],
-      "requisitos": [],
-      "enlaces": [],
-      "observaciones": "La baja de un vehículo requiere un proceso presencial para la entrega física de las placas. El portal web solo se puede usar para consultar adeudos previamente."
+      "pasos": [
+        "Verificar que el programa tenga convocatoria vigente.",
+        "Ingresar al portal de Recaudanet Querétaro en el apartado de Refrendo / Baja Administrativa.",
+        "Capturar usuario, contraseña, placa y datos solicitados del propietario.",
+        "Validar el manifiesto digital y generar línea de captura.",
+        "Realizar el pago único en línea o ventanilla autorizada.",
+        "Descargar el comprobante de baja vehicular."
+      ],
+      "requisitos": [
+        "Que el programa tenga convocatoria vigente.",
+        "Vehículo inscrito en el Padrón Vehicular de Querétaro.",
+        "Placa y datos del propietario registrado.",
+        "Medio de pago."
+      ],
+      "enlaces": [
+        {
+          "titulo": "Portal Recaudanet",
+          "url": "https://recaudanet.gob.mx"
+        }
+      ],
+      "observaciones": "Disponible en línea únicamente durante los periodos oficiales en que el programa se encuentra activo."
     },
     "app": {
       "disponible": false,
@@ -65,13 +85,13 @@
       "pasos": [],
       "requisitos": [],
       "enlaces": [],
-      "observaciones": "La AppQro no procesa trámites de baja vehicular. Solo se puede usar para realizar la cita del trámite. El trámite es 100% presencial."
+      "observaciones": "La AppQro no procesa trámites de baja vehicular. El trámite se realiza en el portal web (cuando está activo) o de forma presencial con cita."
     }
   },
   "casos_especiales": {
     "adeudos_anteriores": {
       "requisitos_adicionales": null,
-      "observaciones": "El programa típicamente condona tenencias atrasadas, refrendos y recargos asociados a la baja. El estatus de las infracciones de tránsito se revisa caso por caso."
+      "observaciones": "Durante la vigencia del programa (referencia 2026) se aplica un pago único de 24 UMAs ($2,815 MXN), 50% de descuento en tenencias/refrendos y recargos, y 100% de condonación en multas. Permite dar de baja hasta 3 vehículos por persona."
     }
   }
 }

@@ -2,8 +2,8 @@
   "tramite_id": "veh-multas-infracciones",
   "titulo_tramite": "Consulta y Pago de Multas e Infracciones Vehiculares",
   "info_general": {
-    "descripcion": "Servicio para consultar y pagar multas/infracciones (tránsito, fotomultas, verificación, estacionamiento) disponible en web, app y presencial.",
-    "plazo": "Pago dentro 15 días: 50% descuento. Después: monto completo + recargos.",
+    "descripcion": "Servicio para consultar y pagar multas/infracciones estatales (tránsito, fotomultas Clicks de Vida, verificación vehicular) disponible en web, app y presencial.",
+    "plazo": "Pago dentro de los primeros 10 días hábiles: 50% descuento (no aplica en infracciones graves). Después: monto completo + recargos.",
     "fundamento_legal": "Reglamento Tránsito Querétaro, Ley Hacienda Estado"
   },
   "costo": {
@@ -16,7 +16,7 @@
     "telefono_alternativo": null,
     "email": "recaudanet@queretaro.gob.mx",
     "horario": "Lunes a Viernes 8 - 20 horas, Sábado 9 - 14 horas",
-    "portal_ayuda": "https://www.recaudanet.gob.mx/derechosGEQ/"
+    "portal_ayuda": "https://recaudanet.gob.mx"
   },
   "modalidades": {
     "presencial": {
@@ -38,22 +38,22 @@
       "enlaces": [
         {
           "titulo": "Directorio Oficinas",
-          "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
+          "url": "https://queretaro.gob.mx"
         },
         {
           "titulo": "Portal Pagos",
-          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
+          "url": "https://recaudanet.gob.mx"
         }
       ],
-      "observaciones": "Horario oficinas L-V 08:00-15:30. Pago presencial NO requiere cita."
+      "observaciones": "Horario oficinas: L-V 08:00-14:30 o 08:00-15:30 según sede (sábados 09:00-14:00 en sedes principales). Pago presencial NO requiere cita."
     },
     "web": {
       "disponible": true,
       "tiempo_resolucion": null,
       "pasos": [
-        "MULTAS TRÁNSITO: Ingresar https://www.recaudanet.gob.mx/derechosGEQ/ → Multas Tránsito",
-        "FOTOMULTAS: https://www.recaudanet.gob.mx/derechosGEQ/ → Fotomultas/Radar",
-        "VERIFICACIÓN: https://www.recaudanet.gob.mx/derechosGEQ/ → Multas VVQ",
+        "MULTAS TRÁNSITO: Ingresar https://recaudanet.gob.mx → Secretaría de Seguridad Ciudadana → Pago de Infracciones",
+        "FOTOMULTAS: https://recaudanet.gob.mx → Secretaría de Seguridad Ciudadana → Pago de Infracciones Clicks de Vida",
+        "VERIFICACIÓN: https://recaudanet.gob.mx → Secretaría de Desarrollo Sustentable → Dirección de Control Ambiental / Multas VVQ",
         "Ingresar placa vehículo",
         "Consultar detalle infracciones",
         "Generar línea captura pago",
@@ -68,14 +68,14 @@
       "enlaces": [
         {
           "titulo": "Portal RECAUDANET Multas",
-          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
+          "url": "https://recaudanet.gob.mx"
         },
         {
           "titulo": "Imprimir Recibos",
-          "url": "http://www.recaudanet.gob.mx:82/imRecNet/"
+          "url": "http://recaudanet.gob.mx"
         }
       ],
-      "observaciones": "Pago línea: inmediato. Tiendas/bancos: 24-48horas reflejar sistema. Conservar línea captura y comprobante."
+      "observaciones": "Pago línea: inmediato. Tiendas/bancos: 24-48horas reflejar sistema. El comprobante oficial en el portal de recibos estará disponible para impresión después de 72 horas (3 días) hábiles."
     },
     "app": {
       "disponible": true,
@@ -102,6 +102,10 @@
     "adeudos_anteriores": {
       "requisitos_adicionales": null,
       "observaciones": "Multas incumplimiento verificación: 20-30 UMAs. Descuentos adicionales enero-marzo vinculando AppQro."
+    },
+    "retencion_garantia": {
+      "requisitos_adicionales": "Boleta de infracción original, comprobante de pago oficial e identificación oficial vigente (si acude un tercero, carta poder simple e identificación de ambos).",
+      "observaciones": "Si se retuvo placa, tarjeta de circulación o licencia como garantía, tras pagar la multa se debe acudir presencialmente a las oficinas de Seguridad Vial de la SSC (Paseo 5 de Febrero No. 35 Norte) para recuperar el documento."
     }
   }
 }

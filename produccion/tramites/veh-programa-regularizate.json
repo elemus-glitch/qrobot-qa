@@ -2,9 +2,9 @@
   "tramite_id": "veh-programa-regularizate",
   "titulo_tramite": "Programa Regularízate - Descuentos Adeudos Vehiculares",
   "info_general": {
-    "descripcion": "Programa de descuentos y condonaciones en adeudos vehiculares atrasados (tenencias, refrendos, recargos) para permitir a los contribuyentes regularizar su situación fiscal.",
-    "plazo": "Se debe verificar la vigencia del programa en el año en curso, ya que generalmente se activa en periodos específicos.",
-    "fundamento_legal": "Decreto de descuentos/condonaciones fiscales en la Ley de Ingresos anual."
+    "descripcion": "Programa temporal de descuentos y condonaciones en adeudos vehiculares atrasados (tenencias, refrendos, recargos y multas fiscales) para permitir a los contribuyentes regularizar su situación fiscal.",
+    "plazo": "Programa intermitente sujeto a periodos específicos publicados por acuerdo administrativo (actualmente cerrado; la última convocatoria 2026 operó de agosto a octubre). Se debe verificar su apertura vigente.",
+    "fundamento_legal": "Acuerdo administrativo vigente de la Secretaría de Finanzas del Estado de Querétaro."
   },
   "costo": {
     "auto": 0,
@@ -13,10 +13,10 @@
   },
   "contacto": {
     "telefono": "442 211 7070",
-    "telefono_alternativo": null,
-    "email": "recaudanet@queretaro.gob.mx",
-    "horario": "Lunes a Viernes 8 - 16 horas",
-    "portal_ayuda": "https://www.queretaro.gob.mx/"
+    "telefono_alternativo": "800 237 2233",
+    "email": "asistenciaspf@queretaro.gob.mx",
+    "horario": "Lunes a Viernes 8:00 - 20:00 horas, Sábado 9:00 - 14:00 horas",
+    "portal_ayuda": "https://asistenciaspf.queretaro.gob.mx/"
   },
   "modalidades": {
     "presencial": {
@@ -24,81 +24,48 @@
       "tiempo_resolucion": "El mismo día.",
       "pasos": [
         "Consultar la vigencia del programa para el año actual.",
-        "Acudir a una oficina recaudadora.",
-        "Solicitar la aplicación del programa de regularización.",
+        "Acudir a una oficina recaudadora de la Secretaría de Finanzas.",
+        "Solicitar la aplicación del Programa Regularízate.",
         "El personal calculará los adeudos con los descuentos aplicados.",
         "Realizar el pago del monto total con los beneficios.",
         "Recibir el comprobante de regularización."
       ],
       "requisitos": [
-        "Verificar que el programa esté vigente en el año actual.",
+        "Verificar que el programa tenga convocatoria vigente.",
         "Tener adeudos vehiculares pendientes.",
-        "Identificación oficial del propietario.",
-        "Tarjeta de circulación."
+        "Identificación oficial vigente del propietario.",
+        "Opinión de cumplimiento de obligaciones fiscales (en caso de contar con ella)."
       ],
       "ubicaciones": [],
       "enlaces": [
         {
           "titulo": "Directorio de Oficinas",
           "url": "https://asistenciaspf.queretaro.gob.mx/Directorio.html"
-        },
-        {
-          "titulo": "Portal de Pagos",
-          "url": "https://www.recaudanet.gob.mx/derechosGEQ/"
         }
       ],
-      "observaciones": "El costo es variable según los adeudos y descuentos. El programa está sujeto a la vigencia anual. Se recomienda confirmar su disponibilidad al 442 211 7070."
+      "observaciones": "El costo es variable según los adeudos (en la edición 2026 otorgó 50% de descuento en tenencia, refrendo y recargos, y 100% en multas para personas físicas; 50% en recargos y 100% en multas para personas morales). Programa temporal actualmente inactivo; confirmar apertura al 442 211 7070."
     },
     "web": {
-      "disponible": true,
-      "tiempo_resolucion": "Inmediato, si el programa está activo.",
-      "pasos": [
-        "Verificar la vigencia del programa en el portal del gobierno.",
-        "Consultar adeudos en https://tenencia.queretaro.gob.mx/",
-        "El sistema mostrará los adeudos con los descuentos ya aplicados si el programa está activo.",
-        "Generar la línea de captura.",
-        "Pagar con tarjeta en línea o en bancos/tiendas.",
-        "Descargar el comprobante."
-      ],
-      "requisitos": [
-        "Que el programa esté vigente.",
-        "Número de placa del vehículo.",
-        "Medio de pago."
-      ],
-      "enlaces": [
-        {
-          "titulo": "Consulta de Adeudos",
-          "url": "https://tenencia.queretaro.gob.mx/"
-        },
-        {
-          "titulo": "Avisos del Gobierno",
-          "url": "https://www.queretaro.gob.mx/"
-        }
-      ],
-      "observaciones": "El portal aplica los descuentos automáticamente si el programa está vigente. Es importante verificar que el monto total incluya los beneficios antes de pagar."
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
+      "enlaces": [],
+      "observaciones": "Este programa se gestiona exclusivamente de manera presencial en oficinas recaudadoras y no aplica descuentos automáticos en el portal web."
     },
     "app": {
-      "disponible": true,
-      "tiempo_resolucion": "Inmediato, si el programa está activo.",
-      "pasos": [
-        "Vincular el vehículo en la AppQro.",
-        "Ir a 'Mis vehículos' y ver los adeudos históricos.",
-        "El sistema mostrará los descuentos si el programa está activo.",
-        "Pagar directamente desde la app.",
-        "Descargar el comprobante."
-      ],
-      "requisitos": [
-        "Vehículo vinculado en la AppQro.",
-        "Que el programa esté vigente."
-      ],
+      "disponible": false,
+      "tiempo_resolucion": null,
+      "pasos": [],
+      "requisitos": [],
       "enlaces": [],
-      "observaciones": "La AppQro notifica automáticamente cuando hay nuevos programas de descuento disponibles para los vehículos vinculados."
+      "observaciones": "La AppQro no procesa el Programa Regularízate. El trámite debe realizarse presencialmente en ventanilla cuando esté vigente."
     }
   },
   "casos_especiales": {
-    "adeudos_anteriores": {
-      "requisitos_adicionales": null,
-      "observaciones": "Adeudos con más de 10 años de antigüedad pueden requerir un trámite especial en una oficina presencial. Se recomienda consultar cada caso específico."
+    "placas_anteriores_2022": {
+      "requisitos_adicionales": "Presentar físicamente las placas metálicas anteriores y la tarjeta de circulación.",
+      "observaciones": "Aplica únicamente cuando el vehículo porta placas de emisiones anteriores al replaqueo de 2022."
     }
   }
 }

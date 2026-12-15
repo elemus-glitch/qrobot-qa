@@ -24,8 +24,8 @@
       "tiempo_resolucion": "El mismo día. Proceso toma 30-60 minutos si la documentación está completa.",
       "pasos": [
         "1. Agendar Cita (OPCIONAL): Usar https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o AppQro para agendar cita de baja vehicular.",
-        "2. Liquidar Adeudos: ANTES de la cita, pagar TODOS los adeudos pendientes (tenencia, refrendo, infracciones). Consultar en https://tenencia.queretaro.gob.mx/",
-        "3. Reunir Documentación: Preparar identificación oficial, comprobante de propiedad (factura/tarjeta circulación), PLACAS metálicas (2 piezas) y tarjeta de circulación. Si hay extravío: constancia de no infracción.",
+        "2. Liquidar Adeudos: Ponerse al corriente en las contribuciones vehiculares, incluido el ejercicio fiscal vigente. Consultar en https://tenencia.queretaro.gob.mx/",
+        "3. Reunir Documentación: Preparar la identificación oficial vigente en original, la CURP o un documento oficial que la incluya, las placas y la tarjeta de circulación. Consultar los requisitos adicionales según el caso.",
         "4. Presentarse con Cita: Acudir puntualmente a la oficina seleccionada solo el propietario o representante autorizado.",
         "5. Entregar Placas y Documentos: En ventanilla, entregar las placas físicas, tarjeta de circulación y documentación requerida para validación.",
         "6. Obtener Constancia: Recibir la constancia oficial de baja del vehículo. IMPORTANTE: Conservar este documento como comprobante de deslinde de responsabilidades."
@@ -38,26 +38,81 @@
         "Estar AL CORRIENTE en TODOS los pagos: tenencia, refrendo e infracciones estatales/federales. El sistema NO permite baja con adeudos pendientes.",
         "Casos especiales: Para robo presentar carpeta de investigación/REPUVE. Para servicio público federal: oficio SCT. Para concesión IQT: oficio IQT."
       ],
-      "ubicaciones": [
+"ubicaciones": [
         {
           "nombre": "Auditorio Josefa Ortiz de Domínguez",
           "direccion": "Av. Constituyentes esquina Sierra de Zimapán s/n Colonia Villas del Sol, Querétaro",
           "horario": "Lunes a Viernes: 8 - 15 30 horas, Sábados: 9 - 14 horas"
         },
         {
-          "nombre": "Plaza Citadina",
-          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
-          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
-        },
-        {
-          "nombre": "CAM El Marqués",
+          "nombre": "CAM, El Marqués",
           "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
           "horario": "Lunes a Viernes: 08 - 15 30 horas"
         },
         {
-          "nombre": "Oficinas Regionales en 18 Municipios",
-          "direccion": "Consultar directorio oficial para ubicaciones específicas",
+          "nombre": "Santa Rosa Jauregui",
+          "direccion": "Calle Agapito Pozo s/n esquina Independencia, Col. Centro, Santa Rosa Jáuregui, Municipio de Querétaro, C.P. 76950 (al interior de la Delegación Municipal)",
           "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Plaza Candiles, Corregidora",
+          "direccion": "Prolongación Av. Candiles No. 204 esq. Camino Real, Corregidora, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Cadereyta",
+          "direccion": "Guillermo Prieto No. 1 o No. 3, Col. Centro, C.P. 76500, Cadereyta, Qro.",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+        },
+        {
+          "nombre": "Ezequiel Montes",
+          "direccion": "Calle 5 de Mayo No. 110, Col. Centro, C.P. 76650, Ezequiel Montes, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Pedro Escobedo",
+          "direccion": "Niños Héroes SN-S, Centro, 76700 Pedro Escobedo, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Huimilpan",
+          "direccion": "Reforma Pte. 130, Col. Centro, C.P. 76950, Huimilpan, Qro",
+          "horario": "Lunes a Viernes: 08 - 15 00 horas"
+        },
+        {
+          "nombre": "Tequisquiapan",
+          "direccion": "Av. Palmas No. 5, Col. Los Sabinos, C.P. 76750, Tequisquiapan, Querétaro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Colón",
+          "direccion": "Calle Héroes de la Revolución No. 1, Col. Centro (Interior de la Presidencia Municipal), Colón, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Tolimán",
+          "direccion": "Revolución esquina Riva Palacio, Col. Centro, C.P. 76600, Tolimán, Qro",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Amealco",
+          "direccion": "Calle Niños Héroes / Benito Juárez #55, Interior 8, Col. Centro, C.P. 76850, Amealco de Bonfil, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Plaza Citadina, Qro",
+          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "San Juan del Río",
+          "direccion": "A Amealco 255, Centro, 76800 San Juan del Río, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Seguridad Ciudadana / POES",
+          "direccion": "Av. 5 de Febrero 99, Comision Estatal de Aguas, 76175 Santiago de Querétaro, Qro.",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
         }
       ],
       "enlaces": [
@@ -82,7 +137,7 @@
           "url": "https://www.recaudanet.gob.mx/"
         }
       ],
-      "observaciones": "La baja es 100% PRESENCIAL porque requiere entrega física de placas y tarjeta de circulación. CRÍTICO: Liquidar TODOS los adeudos ANTES de la cita, el sistema bloquea la baja si hay pagos pendientes. Conservar la constancia de baja como respaldo legal de deslinde de responsabilidades fiscales futuras."
+      "observaciones": "La baja se realiza de forma presencial. Presentar la documentación en original, salvo las copias previstas para casos específicos. Para completar la baja, estar al corriente en las contribuciones vehiculares, incluido el ejercicio fiscal vigente. Conservar la constancia de baja como comprobante."
     },
     "web": {
       "disponible": false,
@@ -103,12 +158,18 @@
   },
   "casos_especiales": {
     "tramite_por_terceros": {
-      "requisitos_adicionales": "Carta poder SIMPLE vigencia máx 15 días, dirigida a la Dirección de Ingresos, especificando datos del vehículo (placas, VIN), firmada por otorgante, receptor y dos testigos, con copias de identificaciones de todos.",
-      "observaciones": "Para personas morales se requiere poder notarial ratificado del representante legal."
+      "requisitos_adicionales": "Acreditar la representación mediante escritura pública o carta poder ratificada ante notario público. Para la carta poder, se requieren dos testigos, las identificaciones originales del contribuyente y su representante, y copias de las identificaciones de los testigos. Si el propietario es una persona física, su cónyuge o familiar consanguíneo hasta cuarto grado puede presentar carta poder simple en original, con dos testigos, copia del documento que acredite el vínculo y copias de las identificaciones oficiales con fotografía de quienes intervienen.",
+      "observaciones": "La carta poder debe dirigirse a la Dirección de Ingresos y tener una vigencia máxima de 15 días hábiles. Debe indicar fecha y lugar de emisión, el trámite de baja, la placa o número de serie y año modelo del vehículo, y los nombres y firmas de quienes intervienen."
     },
     "robo_vehiculo": {
-      "requisitos_adicionales": "Presentar copia certificada de la carpeta de investigación de la Fiscalía O reporte de robo vigente en REPUVE (Registro Público Vehicular). El trámite debe ser realizado por el propietario en el mismo año del robo.",
-      "observaciones": "Es fundamental reportar el robo ante autoridades para evitar responsabilidades por uso indebido del vehículo."
+      "requisitos_adicionales": "Presentar copia de la averiguación previa o carpeta de investigación correspondiente al robo del vehículo.",
+      "observaciones": "El propietario debe realizar el trámite en el mismo año en que ocurrió el robo. Las preguntas frecuentes oficiales también mencionan como alternativas el reporte de robo vigente en REPUVE o el bloqueo por robo en el Padrón Vehicular Estatal."
+    },
+    "servicio_publico_federal": {
+      "requisitos_adicionales": "Presentar la baja ante la autoridad federal de transporte, además de cumplir los requisitos del artículo 162 de la Ley de Hacienda del Estado de Querétaro."
+    },
+    "concesion_o_permiso_estatal": {
+      "requisitos_adicionales": "Presentar el oficio emitido por funcionarios autorizados del Instituto Queretano del Transporte que indique el motivo de la baja."
     }
   }
 }

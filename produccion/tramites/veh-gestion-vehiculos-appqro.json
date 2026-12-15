@@ -3,13 +3,8 @@
   "titulo_tramite": "Gestión de Vehículos en AppQro: Vincular y Desvincular",
   "info_general": {
     "descripcion": "Proceso para vincular vehículos en AppQro para obtener beneficios (descuentos, seguro) o desvincularlos al venderlos o darlos de baja.",
-    "plazo": "Vincular: antes pagar tenencia/refrendo obtener descuento 99%. Desvincular: inmediatamente después venta/traspaso.",
-    "fundamento_legal": "Programa Apoyo Tenencia 2025 Querétaro Avanza Seguro"
-  },
-  "costo": {
-    "auto": 0,
-    "moto": 0,
-    "moneda": "MXN"
+    "plazo": "Vincular: antes pagar tenencia/refrendo obtener descuentos de hasta el 99%. Desvincular: inmediatamente después venta/traspaso.",
+    "fundamento_legal": "Programa Apoyo Tenencia 2027 Querétaro Avanza Seguro"
   },
   "contacto": {
     "telefono": "442 211 7070",
@@ -48,7 +43,7 @@
         "DESVINCULAR: Vehículo previamente vinculado, acceso cuenta AppQro"
       ],
       "enlaces": [],
-      "observaciones": "CRÍTICO: Se debe vincular ANTES de pagar la tenencia para obtener el descuento del 99%. Una vez pagado SIN vincular, es imposible aplicar el beneficio retroactivamente. La desvinculación en la app NO elimina las responsabilidades fiscales del padrón vehicular. Si el sistema no valida los datos: 1)Verificar que placa/tarjeta sean correctos, 2)Confirmar que los datos coinciden con el padrón, 3)Contactar soporte appqro@queretaro.gob.mx con fotos de los documentos."
+      "observaciones": "CRÍTICO: Se debe vincular ANTES de pagar la tenencia para obtener el descuentos de hasta el 99%. Una vez pagado SIN vincular, es imposible aplicar el beneficio retroactivamente. La desvinculación en la app NO elimina las responsabilidades fiscales del padrón vehicular. Si el sistema no valida los datos: 1)Verificar que placa/tarjeta sean correctos, 2)Confirmar que los datos coinciden con el padrón, 3)Contactar soporte appqro@queretaro.gob.mx con fotos de los documentos."
     }
   },
   "casos_especiales": {

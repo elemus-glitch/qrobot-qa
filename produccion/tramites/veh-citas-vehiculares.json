@@ -6,11 +6,6 @@
     "plazo": "Agendar mínimo 24horas anticipación, máximo 30 días adelante",
     "fundamento_legal": "Lineamientos operativos Secretaría de Finanzas"
   },
-  "costo": {
-    "auto": 0,
-    "moto": 0,
-    "moneda": "MXN"
-  },
   "contacto": {
     "telefono": "442 211 7070",
     "telefono_alternativo": "800 237 2233",
@@ -34,16 +29,16 @@
       "pasos": [
         "Acceder https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/",
         "Seleccionar trámite: Alta Nuevo/Usado, Baja o Cambio Propietario",
-        "Ingresar datos personales: nombre, CURP, correo, teléfono",
-        "Ingresar datos vehículo: VIN 17 dígitos, marca, modelo, año",
+        "Ingresar datos personales: nombre, correo, teléfono",
+        "Ingresar datos vehículo: VIN 17 dígitos, marca, modelo",
         "Seleccionar oficina preferencia",
         "Elegir fecha/horario calendario",
         "Confirmar y guardar/imprimir comprobante folio",
         "Presentarse puntualmente con documentación"
       ],
       "requisitos": [
-        "Datos solicitante: nombre, CURP, correo, teléfono",
-        "Datos vehículo: VIN 17 dígitos, marca, modelo, año",
+        "Datos solicitante: nombre, correo, teléfono",
+        "Datos vehículo: VIN 17 dígitos, marca, modelo",
         "Conexión internet",
         "Navegador actualizado"
       ],

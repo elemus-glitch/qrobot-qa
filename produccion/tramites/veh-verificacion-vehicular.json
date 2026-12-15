@@ -3,20 +3,15 @@
   "titulo_tramite": "Verificación Vehicular: Calendario, Citas, Tarifas y Pagos",
   "info_general": {
     "descripcion": "Programa obligatorio de verificación vehicular anticontaminante para vehículos en Querétaro, incluye calendario, citas, tarifas y pago de multas.",
-    "plazo": "Nuevos/usados: 30 días desde alta. Resto: según calendario (Ene-Dic 2025).",
+    "plazo": "Nuevos/usados: 30 días desde alta. Resto: según calendario (Ene-Dic 2027).",
     "fundamento_legal": "Ley Ambiental Estado Querétaro, NOM-041-SEMARNAT"
-  },
-  "costo": {
-    "auto": 0,
-    "moto": 0,
-    "moneda": "MXN"
   },
   "contacto": {
     "telefono": "442 211 7070",
     "telefono_alternativo": null,
     "email": "sedesu@queretaro.gob.mx",
     "horario": "Lunes a Viernes 8 - 16",
-    "portal_ayuda": "https://sedesu.queretaro.gob.mx/verificacion/"
+    "portal_ayuda": "https://queretaro.gob.mx/en/web/sedesu/inicio"
   },
   "modalidades": {
     "presencial": {

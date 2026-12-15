@@ -1,15 +1,10 @@
 {
   "tramite_id": "veh-seguro-gratuito",
-  "titulo_tramite": "Seguro Vehicular Gratuito 2025",
+  "titulo_tramite": "Seguro Vehicular Gratuito 2027",
   "info_general": {
-    "descripcion": "Seguro de responsabilidad civil automático y gratuito que se otorga al pagar el refrendo/tenencia entre enero y marzo de 2025, operado por Seguros Inbursa.",
-    "plazo": "Pagar el refrendo entre el 1 de enero y el 31 de marzo de 2025.",
-    "fundamento_legal": "Programa Querétaro Avanza Seguro 2025"
-  },
-  "costo": {
-    "auto": 0,
-    "moto": 0,
-    "moneda": "MXN"
+    "descripcion": "Seguro de responsabilidad civil automático y gratuito que se otorga al pagar el refrendo/tenencia entre enero y marzo de 2027, operado por Seguros Inbursa.",
+    "plazo": "Pagar el refrendo entre el 1 de enero y el 31 de marzo de 2027.",
+    "fundamento_legal": "Programa Querétaro Avanza Seguro 2027"
   },
   "contacto": {
     "telefono": "442 211 7070",
@@ -23,12 +18,12 @@
       "disponible": true,
       "tiempo_resolucion": "La póliza digital está disponible 15 días hábiles después del pago.",
       "pasos": [
-        "Pagar refrendo/tenencia de enero a marzo de 2025 en cualquier oficina recaudadora.",
+        "Pagar refrendo/tenencia de enero a marzo de 2027 en cualquier oficina recaudadora.",
         "Recibir el comprobante de pago, que acredita la cobertura del seguro inmediatamente.",
         "15 días hábiles después, descargar la póliza digital desde el portal oficial o AppQro."
       ],
       "requisitos": [
-        "Pagar refrendo/tenencia dentro del periodo del 1 de enero al 31 de marzo de 2025.",
+        "Pagar refrendo/tenencia dentro del periodo del 1 de enero al 31 de marzo de 2027.",
         "Vehículo de uso particular (NO aplica leasing, servicio público, Uber/taxi)."
       ],
       "ubicaciones": [],
@@ -38,17 +33,17 @@
           "url": "https://citasvehicular.queretaro.gob.mx/ConsultaPolizaSeguros/"
         },
         {
-          "titulo": "Info Seguro 2025",
+          "titulo": "Info Seguro 2027",
           "url": "https://www.queretaro.gob.mx/en/seguro_2025"
         }
       ],
-      "observaciones": "El comprobante de pago es suficiente para acreditar la cobertura mientras se libera la póliza digital. No es obligatorio imprimir la póliza. La vigencia del seguro es desde el momento del pago hasta el 31 de diciembre de 2025."
+      "observaciones": "El comprobante de pago es suficiente para acreditar la cobertura mientras se libera la póliza digital. No es obligatorio imprimir la póliza. La vigencia del seguro es desde el momento del pago hasta el 31 de diciembre de 2027."
     },
     "web": {
       "disponible": true,
       "tiempo_resolucion": "La póliza digital está disponible 15 días hábiles después del pago.",
       "pasos": [
-        "Pagar refrendo/tenencia de enero a marzo de 2025 desde https://tenencia.queretaro.gob.mx/",
+        "Pagar refrendo/tenencia de enero a marzo de 2027 desde https://tenencia.queretaro.gob.mx/",
         "Descargar el comprobante de pago inmediatamente.",
         "15 días hábiles después, acceder a https://citasvehicular.queretaro.gob.mx/ConsultaPolizaSeguros/",
         "Ingresar el número de placa del vehículo.",
@@ -56,7 +51,7 @@
         "Guardar o imprimir la póliza y las condiciones generales."
       ],
       "requisitos": [
-        "Haber pagado el refrendo entre enero y marzo de 2025.",
+        "Haber pagado el refrendo entre enero y marzo de 2027.",
         "Placa del vehículo.",
         "Correo electrónico para recibir la póliza."
       ],

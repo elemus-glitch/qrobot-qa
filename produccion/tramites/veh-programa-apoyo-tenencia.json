@@ -1,22 +1,17 @@
 {
   "tramite_id": "veh-programa-apoyo-tenencia",
-  "titulo_tramite": "Programa Apoyo Tenencia 2025 - Querétaro Avanza Seguro",
+  "titulo_tramite": "Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro",
   "info_general": {
-    "descripcion": "Programa estatal de descuento de hasta 99% en el Impuesto sobre Tenencia 2025 para vehículos con valor depreciado menor a $800,000 MXN. Requiere vinculación previa en AppQro.",
-    "plazo": "Enero-marzo 2025 (máximo beneficio). Resto del año: descuento menor o nulo.",
-    "fundamento_legal": "Programa Querétaro Avanza Seguro 2025, Ley Ingresos Estado 2025"
-  },
-  "costo": {
-    "auto": 0,
-    "moto": 0,
-    "moneda": "MXN"
+    "descripcion": "Programa estatal de descuento de hasta 99% en el Impuesto sobre Tenencia 2027 para vehículos con valor depreciado menor a $800,000 MXN. Requiere vinculación previa en AppQro.",
+    "plazo": "Enero-marzo 2027 (máximo beneficio). Resto del año: descuento menor o nulo.",
+    "fundamento_legal": "Programa Querétaro Avanza Seguro 2027, Ley Ingresos Estado 2027"
   },
   "contacto": {
     "telefono": "442 211 7070",
     "telefono_alternativo": null,
     "email": "appqro@queretaro.gob.mx",
     "horario": "Lunes a Viernes 8 - 20 horas",
-    "portal_ayuda": "https://www.queretaro.gob.mx/en/tenencia_2025"
+    "portal_ayuda": "https://www.queretaro.gob.mx/en/tenencia_2026"
   },
   "modalidades": {
     "presencial": {
@@ -65,7 +60,7 @@
         },
         {
           "titulo": "Info Programa",
-          "url": "https://www.queretaro.gob.mx/en/tenencia_2025"
+          "url": "https://www.queretaro.gob.mx/en/tenencia_2026"
         }
       ],
       "observaciones": "Si el portal muestra el monto completo SIN descuento, significa que el vehículo NO está vinculado o NO cumple los requisitos. Se debe verificar la vinculación en AppQro ANTES de pagar."

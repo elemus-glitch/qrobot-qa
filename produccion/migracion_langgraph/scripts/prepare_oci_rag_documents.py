@@ -27,13 +27,35 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 
+def _safe_text(value, default: str = "") -> str:
+    if value is None:
+        return default
+    if isinstance(value, (dict, list, tuple)):
+        return json.dumps(value, ensure_ascii=False, default=str) or default
+    text = str(value).strip()
+    return text if text else default
+
+
+def _safe_filename(value: str) -> str:
+    safe = value.replace("/", "_").replace("\\", "_").strip()
+    if not safe or safe in {".", ".."}:
+        return "tramite"
+    return safe
+
+
 def build_markdown(data: dict) -> str:
-    titulo = data.get("titulo_tramite") or data.get("tramite_id") or "Trámite"
+    data_dict = data if isinstance(data, dict) else {"contenido": data}
+    titulo = _safe_text(
+        data_dict.get("titulo_tramite")
+        or data_dict.get("tramite_id")
+        or data_dict.get("id"),
+        "Trámite",
+    )
     lines = [f"# {titulo}", ""]
-    for chunk in generate_chunks(data):
-        lines.append(f"## {chunk['aspecto']}")
+    for chunk in generate_chunks(data_dict):
+        lines.append(f"## {chunk.get('aspecto', 'detalle')}")
         lines.append("")
-        lines.append(chunk["descripcion"])
+        lines.append(_safe_text(chunk.get("descripcion")))
         lines.append("")
     return "\n".join(lines).strip() + "\n"
 
@@ -41,18 +63,29 @@ def build_markdown(data: dict) -> str:
 def generate_documents(tramites_dir: Path, output_dir: Path) -> list[dict]:
     output_dir.mkdir(parents=True, exist_ok=True)
     manifest = []
+    used_filenames: set[str] = set()
     for data in load_tramite_documents(tramites_dir):
-        tid = data.get("tramite_id") or "tramite"
-        filename = f"{tid}.md"
+        data_dict = data if isinstance(data, dict) else {"contenido": data}
+        tid = _safe_text(data_dict.get("tramite_id") or data_dict.get("id"), "tramite")
+        base_filename = _safe_filename(tid)
+        filename = f"{base_filename}.md"
+        suffix = 2
+        while filename in used_filenames:
+            filename = f"{base_filename}-{suffix}.md"
+            suffix += 1
+        used_filenames.add(filename)
         path = output_dir / filename
-        path.write_text(build_markdown(data), encoding="utf-8")
-        chunks = generate_chunks(data)
+        path.write_text(build_markdown(data_dict), encoding="utf-8")
+        chunks = generate_chunks(data_dict)
         manifest.append({
             "file": filename,
             "tramite_id": tid,
-            "titulo_tramite": data.get("titulo_tramite"),
+            "titulo_tramite": data_dict.get("titulo_tramite"),
             "chunks": [
-                {"aspecto": c["aspecto"], "descripcion": c["descripcion"]}
+                {
+                    "aspecto": c.get("aspecto", "detalle"),
+                    "descripcion": c.get("descripcion", ""),
+                }
                 for c in chunks
             ],
         })

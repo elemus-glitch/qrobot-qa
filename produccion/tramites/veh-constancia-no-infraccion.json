@@ -7,13 +7,13 @@
     "fundamento_legal": "Reglamento Tránsito, normativa control vehicular"
   },
   "costo": {
-    "auto": 0,
-    "moto": 0,
+    "auto": 469,
+    "moto": 469,
     "moneda": "MXN"
   },
   "contacto": {
-    "telefono": "442 211 7070",
-    "telefono_alternativo": null,
+    "telefono": "442 309 1400",
+    "telefono_alternativo": "442 309 1413",
     "email": "Consultar directamente con la Secretaría de Seguridad Ciudadana.",
     "horario": "Lunes a Viernes en horario de oficina de la SSC.",
     "portal_ayuda": null
@@ -23,49 +23,59 @@
       "disponible": true,
       "tiempo_resolucion": "El mismo día.",
       "pasos": [
-        "Acudir a las oficinas de la Secretaría de Seguridad Ciudadana (SSC).",
-        "Solicitar la constancia de no infracción.",
-        "Proporcionar: placa del vehículo, identificación oficial y tarjeta de circulación.",
-        "El personal verificará en el sistema que no existan infracciones.",
-        "Realizar el pago de la tarifa vigente.",
+        "Agendar una cita en línea en el portal oficial de la Secretaría de Seguridad Ciudadana (SSC).",
+        "Acudir el día y hora de la cita a las oficinas de la SSC con los documentos en original y copia.",
+        "Entregar la documentación en ventanilla para que el personal verifique en el sistema que no existan infracciones estatales pendientes.",
         "Recibir la constancia oficial impresa."
       ],
       "requisitos": [
-        "Identificación oficial del propietario.",
-        "Tarjeta de circulación vigente.",
-        "Placa del vehículo.",
-        "Medio de pago."
+        "Comprobante de cita agendada.",
+        "Identificación oficial vigente del propietario (original y copia).",
+        "Factura del vehículo (original y copia).",
+        "Tarjeta de circulación o último recibo oficial de pago de tenencia/alta (original y copia).",
+        "En caso de acudir un tercero: carta poder simple e identificación oficial de ambos (original y copia)."
       ],
-      "ubicaciones": [],
-      "enlaces": [
-        {
-          "titulo": "Directorio SSC",
-          "url": "Consultar al 442 211 7070"
-        }
-      ],
-      "observaciones": "El costo es variable, consultar tarifa vigente en la SSC. La constancia tiene una vigencia de 30 días naturales y debe usarse dentro de ese plazo. Si existen infracciones pendientes, NO se emitirá la constancia hasta que sean pagadas."
+    "ubicaciones": [
+          "Paseo 5 de Febrero No. 35 Norte, Col. San Antonio de la Punta, Qro., C.P. 76010",
+          "Anillo Vial III Oriente No. 23, Saldarriaga, El Marqués, Qro."
+        ],
+        "enlaces": [
+          {
+            "titulo": "Sistema de Citas SSC",
+            "url": "https://sscqro.gob.mx"
+          }
+        ],
+        "observaciones": "El trámite ante la SSC es gratuito. La constancia tiene una vigencia de 30 días naturales y debe usarse dentro de ese plazo. Si existen infracciones pendientes, NO se emitirá la constancia hasta que sean pagadas."
+      },
+      "web": {
+        "disponible": false,
+        "tiempo_resolucion": null,
+        "pasos": [],
+        "requisitos": [],
+        "enlaces": [],
+        "observaciones": "Este trámite es exclusivamente presencial y no está disponible en línea."
+      },
+      "app": {
+        "disponible": false,
+        "tiempo_resolucion": null,
+        "pasos": [],
+        "requisitos": [],
+        "enlaces": [],
+        "observaciones": "La AppQro no emite constancias oficiales. Solo permite la consulta informativa de infracciones."
+      }
     },
-    "web": {
-      "disponible": false,
-      "tiempo_resolucion": null,
-      "pasos": [],
-      "requisitos": [],
-      "enlaces": [],
-      "observaciones": "Este trámite es exclusivamente presencial y no está disponible en línea."
-    },
-    "app": {
-      "disponible": false,
-      "tiempo_resolucion": null,
-      "pasos": [],
-      "requisitos": [],
-      "enlaces": [],
-      "observaciones": "La AppQro no emite constancias oficiales. Solo permite la consulta informativa de infracciones."
+    "casos_especiales": {
+      "robo_vehiculo": {
+        "requisitos_adicionales": "Para la reposición de placas por robo o extravío, presentar esta constancia exime del pago de la multa de 15 UMAs vigentes. La alternativa es presentar la denuncia ante la autoridad competente.",
+        "observaciones": "Dado que la constancia tiene una vigencia de 30 días, se recomienda tramitarla cerca de la fecha en que se realizará el trámite de reposición de placas."
+      },
+      "tramite_por_tercero": {
+        "requisitos_adicionales": "Carta poder simple original e identificación oficial vigente (original y copia) tanto del propietario como de quien realiza el trámite.",
+        "observaciones": "Aplica únicamente cuando el vehículo está a nombre de una persona física y no acude directamente el propietario."
+      },
+      "persona_moral": {
+        "requisitos_adicionales": "Acta constitutiva, poder notarial del representante legal e identificación oficial vigente del representante (original y copia).",
+        "observaciones": "Aplica cuando el vehículo está registrado a nombre de una empresa o institución."
+      }
     }
-  },
-  "casos_especiales": {
-    "robo_vehiculo": {
-      "requisitos_adicionales": "Para la reposición de placas por robo o extravío, presentar esta constancia exime del pago de la multa de 15 UMAs ($1,698). La alternativa es presentar la denuncia ante la autoridad competente.",
-      "observaciones": "Dado que la constancia tiene una vigencia de 30 días, se recomienda tramitarla cerca de la fecha en que se realizará el trámite de reposición de placas."
-    }
-  }
 }

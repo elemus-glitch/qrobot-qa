@@ -6,7 +6,7 @@
     "plazo": "15 días hábiles",
     "fundamento_legal": "Ley de Hacienda del Estado de Querétaro vigente, Arts. 11-42 y 156-161. Código Fiscal del Estado de Querétaro."
   },
-  "costo": {
+    "costo": {
     "auto": 3508,
     "moto": 978,
     "moneda": "MXN"
@@ -23,7 +23,7 @@
       "disponible": true,
       "tiempo_resolucion": "El mismo día de la cita. El trámite completo toma aproximadamente 1-2 horas en oficina.",
       "pasos": [
-        "1. Agendar Cita (OPCIONAL): Acceder al portal https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o usar la AppQro. Ingresar datos personales completos, CURP, datos del vehículo (VIN, marca, modelo, año). Seleccionar oficina y horario disponible. Imprimir o guardar el comprobante de cita.",
+        "1. Agendar Cita (OBLIGATORIO): Acceder al portal https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o usar la AppQro. Ingresar datos personales completos, CURP, datos del vehículo (VIN, marca, modelo, año). Seleccionar oficina y horario disponible. Imprimir o guardar el comprobante de cita.",
         "2. Reunir Documentación: Reunir todos los documentos requeridos en original y copia. Verificar que la factura esté vigente y correcta, identificación oficial vigente, comprobante de domicilio reciente (máximo 3 meses), CURP.",
         "3. Presentarse Puntualmente: Llegar a la oficina seleccionada con 10-15 minutos de anticipación. Llevar el comprobante de cita impreso. Preferiblemente acudir sin acompañantes por cuestiones de espacio.",
         "4. Entrega de Documentos: En la ventanilla asignada, entregar todos los documentos para validación. El personal revisará que cumplan con los requisitos establecidos.",
@@ -31,9 +31,10 @@
         "6. Recepción de Placas: Recibir el juego de placas metálicas (2 piezas), la tarjeta de circulación, el engomado del año vigente y el recibo oficial de pago. Verificar que todos los datos sean correctos antes de retirarse."
       ],
       "requisitos": [
-        "Comprobante fiscal digital (Factura electrónica CFDI original). Si es vehículo importado, presentar pedimento aduanal. Si fue adquirido a crédito, presentar factura original más carta factura vigente emitida por la agencia automotriz.",
+        "Representación impresa de la factura electrónica (CFDI). Si es vehículo importado, la representación impresa debe indicar el número y la fecha del pedimento aduanal. Si es un vehículo nuevo a crédito, presentar además la carta factura original.",
         "Identificación oficial vigente: Para Personas Físicas: Credencial para Votar INE/IFE, Licencia de Conducir de Querétaro, Pasaporte mexicano vigente, Cédula Profesional, o tarjeta INAPAM. Para Personas Morales: Acta constitutiva, poder notarial del representante legal, identificación oficial del representante y constancia de situación fiscal (RFC).",
-        "Comprobante de domicilio en Querétaro con antigüedad máxima de 3 meses: Recibo de luz CFE, agua CEAQ, gas natural, teléfono fijo, televisión de paga, estado de cuenta bancario, CFDI de arrendamiento, recibo predial (válido hasta 12 meses), constancia de situación fiscal del SAT con domicilio, o licencia de funcionamiento. EXCEPCIÓN: Si el vehículo ya está registrado en el Padrón Vehicular y no hay cambio de domicilio, NO es requerido.",
+        "Comprobante de domicilio en Querétaro en original, a nombre del propietario y con antigüedad máxima de 3 meses: Recibo de luz CFE, agua CEAQ, gas natural, teléfono fijo, televisión de paga, estado de cuenta bancario, CFDI de arrendamiento, recibo predial (válido hasta 12 meses), constancia de situación fiscal del SAT con domicilio, o licencia de funcionamiento. Si está a nombre de un tercero, presentar un comprobante adicional con el mismo domicilio. EXCEPCIÓN: Si el contribuyente ya tiene vehículos activos en el Padrón Vehicular Estatal y conserva el domicilio registrado, no requiere comprobante.",
+        "Constancia de Situación Fiscal expedida por el SAT, con antigüedad máxima de 30 días.",
         "CURP (Clave Única de Registro de Población). Puede estar contenida en la identificación oficial presentada.",
         "Estar al corriente en todas las obligaciones fiscales estatales. No tener adeudos de infracciones, refrendos previos pendientes o tenencias atrasadas en el estado."
       ],
@@ -44,19 +45,74 @@
           "horario": "Lunes a Viernes: 8 - 15 30 horas, Sábados: 9 - 14 horas"
         },
         {
-          "nombre": "Plaza Citadina",
-          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
-          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
-        },
-        {
-          "nombre": "CAM El Marqués",
+          "nombre": "CAM, El Marqués",
           "direccion": "Carretera Estatal 210 No. 6301 esquina Av. de las Flores, Hacienda Jesús María, El Marqués",
           "horario": "Lunes a Viernes: 08 - 15 30 horas"
         },
         {
-          "nombre": "Oficinas Regionales en 18 Municipios",
-          "direccion": "Consultar directorio oficial para ubicaciones específicas",
+          "nombre": "Santa Rosa Jauregui",
+          "direccion": "Calle Agapito Pozo s/n esquina Independencia, Col. Centro, Santa Rosa Jáuregui, Municipio de Querétaro, C.P. 76950 (al interior de la Delegación Municipal)",
           "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Plaza Candiles, Corregidora",
+          "direccion": "Prolongación Av. Candiles No. 204 esq. Camino Real, Corregidora, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Cadereyta",
+          "direccion": "Guillermo Prieto No. 1 o No. 3, Col. Centro, C.P. 76500, Cadereyta, Qro.",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
+        },
+        {
+          "nombre": "Ezequiel Montes",
+          "direccion": "Calle 5 de Mayo No. 110, Col. Centro, C.P. 76650, Ezequiel Montes, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Pedro Escobedo",
+          "direccion": "Niños Héroes SN-S, Centro, 76700 Pedro Escobedo, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Huimilpan",
+          "direccion": "Reforma Pte. 130, Col. Centro, C.P. 76950, Huimilpan, Qro",
+          "horario": "Lunes a Viernes: 08 - 15 00 horas"
+        },
+        {
+          "nombre": "Tequisquiapan",
+          "direccion": "Av. Palmas No. 5, Col. Los Sabinos, C.P. 76750, Tequisquiapan, Querétaro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Colón",
+          "direccion": "Calle Héroes de la Revolución No. 1, Col. Centro (Interior de la Presidencia Municipal), Colón, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Tolimán",
+          "direccion": "Revolución esquina Riva Palacio, Col. Centro, C.P. 76600, Tolimán, Qro",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Amealco",
+          "direccion": "Calle Niños Héroes / Benito Juárez #55, Interior 8, Col. Centro, C.P. 76850, Amealco de Bonfil, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Plaza Citadina, Qro",
+          "direccion": "Av. Constituyentes esquina Callejón de los Mendoza s/n Local 40 Plaza Citadina, Corregidora",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas, Sábados: 9 - 14 horas"
+        },
+        {
+          "nombre": "San Juan del Río",
+          "direccion": "A Amealco 255, Centro, 76800 San Juan del Río, Qro.",
+          "horario": "Lunes a Viernes: 08 - 14 30 horas"
+        },
+        {
+          "nombre": "Seguridad Ciudadana / POES",
+          "direccion": "Av. 5 de Febrero 99, Comision Estatal de Aguas, 76175 Santiago de Querétaro, Qro.",
+          "horario": "Lunes a Viernes: 08 - 15 30 horas"
         }
       ],
       "enlaces": [
@@ -130,24 +186,24 @@
   },
   "casos_especiales": {
     "persona_moral": {
-      "requisitos_adicionales": "Acta constitutiva de la empresa, poder notarial vigente del representante legal, identificación oficial vigente del representante (INE/Pasaporte), y constancia de situación fiscal actualizada del SAT que incluya el RFC de la persona moral.",
+      "requisitos_adicionales": "Acta constitutiva de la persona moral, poder notarial del representante legal, identificación oficial vigente del representante y Constancia de Situación Fiscal del SAT con una antigüedad máxima de 30 días.",
       "observaciones": "El representante legal debe acreditar su personalidad jurídica mediante el poder notarial. Si el poder no es general, debe especificar facultades para realizar trámites vehiculares."
     },
     "tramite_por_terceros": {
-      "requisitos_adicionales": "Carta poder SIMPLE con vigencia NO MAYOR a 15 días naturales contados desde su elaboración. Debe incluir: copia de la identificación oficial de quien otorga el poder (propietario), copia de la identificación oficial de quien recibe el poder (tercero), firmas de ambas partes.",
-      "observaciones": "La carta poder debe especificar claramente que se otorgan facultades para realizar el alta del vehículo específico (incluir VIN). No requiere certificación notarial, basta con carta simple."
+      "requisitos_adicionales": "Acreditar la representación mediante escritura pública o carta poder ratificada ante notario público. Para la carta poder, se requieren dos testigos, las identificaciones oficiales originales del contribuyente y de su representante, y copias de las identificaciones de los testigos. Si el propietario es una persona física, su cónyuge o un familiar consanguíneo hasta cuarto grado puede presentar carta poder simple en original, con dos testigos, copia del documento que acredite el vínculo y copias de las identificaciones oficiales con fotografía de quienes intervienen.",
+      "observaciones": "La carta poder debe dirigirse a la Dirección de Ingresos y tener una vigencia máxima de 15 días hábiles. Debe indicar fecha y lugar de emisión, el trámite específico, la placa o número de serie y año modelo del vehículo, y los nombres y firmas de quienes intervienen."
     },
     "vehiculo_importado": {
-      "requisitos_adicionales": "Pedimento aduanal ORIGINAL que acredite la legal estancia del vehículo en el país. Factura de importación o documento equivalente emitido por la aduana correspondiente.",
-      "observaciones": "El vehículo debe cumplir con todas las regulaciones de importación vigentes en México. Verificar que el año modelo del vehículo cumpla con las restricciones de importación establecidas."
+      "requisitos_adicionales": "Presentar la representación impresa del CFDI con el número y la fecha del pedimento aduanal y acreditar la legal estancia del vehículo en México.",
+      "observaciones": "La documentación que acredita la legal estancia del vehículo está sujeta a validación."
     },
     "vehiculo_arrendamiento": {
-      "requisitos_adicionales": "Contrato de arrendamiento original y vigente, debidamente firmado por ambas partes (arrendador y arrendatario). El contrato debe especificar claramente los datos del vehículo (marca, modelo, VIN).",
-      "observaciones": "El alta se realiza a nombre del arrendatario. El contrato debe tener vigencia al momento del trámite."
+      "requisitos_adicionales": "Presentar el original del contrato vigente de arrendamiento financiero o puro. El contrato debe especificar los nombres y domicilios de las partes y su objeto.",
+      "observaciones": "El alta se realiza a nombre del arrendatario, quien debe acreditar su domicilio en Querétaro."
     },
     "placas_discapacidad": {
-      "requisitos_adicionales": "Constancia de discapacidad PERMANENTE emitida por el Sistema DIF Estatal de Querétaro. La constancia debe estar vigente y especificar que la discapacidad es de carácter permanente.",
-      "observaciones": "Se autoriza un MÁXIMO de DOS juegos de placas por persona con discapacidad permanente. Además del beneficio de placas especiales, aplica 50% de descuento en impuestos sobre adquisición de vehículos."
+      "requisitos_adicionales": "Para personas físicas, presentar la constancia de discapacidad permanente emitida por el DIF Estatal de Querétaro. Si el propietario es otra persona, debe acreditar que es cónyuge o familiar hasta cuarto grado. Quienes soliciten placas por su actividad de transporte o atención a personas con discapacidad deben acreditar dicha actividad mediante acta constitutiva, instrumento de creación o Constancia de Situación Fiscal, según corresponda.",
+      "observaciones": "Se otorgan hasta dos juegos de placas por persona con discapacidad permanente. La autoridad fiscal puede autorizar juegos adicionales. El artículo 164 de la Ley de Hacienda prevé una reducción del 50% de los derechos del artículo 157 cuando se acreditan los requisitos aplicables, incluido el uso particular del vehículo. Según las preguntas frecuentes oficiales, el descuento por discapacidad no se otorga cuando el propietario es una persona moral."
     }
   }
 }
