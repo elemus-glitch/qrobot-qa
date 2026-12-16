@@ -23,7 +23,7 @@ logs/
 delProyecto.txt
 LEVANTAMIENTO_CHATBOT.md
 RAG_OCI_VECTOR_STORE_BUCKET.md
-produccion/migracion_langgraph/GUIA_OCI_RAG_CONSOLA.md
+# produccion/migracion_langgraph/GUIA_OCI_RAG_CONSOLA.md
 
 # Variables de entorno y secretos (por seguridad para Postgres/APIs)
 .env
