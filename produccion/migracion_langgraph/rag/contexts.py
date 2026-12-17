@@ -90,3 +90,54 @@ def extract_oci_item_text(item: Dict[str, Any]) -> str:
     if isinstance(content, dict):
         return str(content.get("text") or content.get("content") or "").strip()
     return str(item.get("text") or "").strip()
+
+
+_OCI_CHUNK_HEADER_RE = re.compile(
+    r"^(?P<file>[^\n:]+\.(?:md|markdown|txt|html?|json|pdf)):\s*(?P<rest>.*?)\s*$",
+    re.IGNORECASE,
+)
+_OCI_ASPECT_RE = re.compile(r"^[a-z][a-z0-9_]{1,40}$")
+
+
+def parse_oci_chunk_text(text: str, source: Optional[str] = None) -> tuple[str, Optional[str], Optional[str]]:
+    """Separa el encabezado que OCI antepone a cada chunk (archivo: título: aspecto).
+
+    Los documentos Markdown generados por ``prepare_oci_rag_documents.py`` se
+    indexan con encabezados como
+    ``tramites/veh-alta-nuevo.md: Alta de Vehículo Nuevo...: requisitos_presencial``.
+    Devuelve ``(cuerpo, titulo, aspecto)``; si no hay encabezado reconocible
+    devuelve el texto original sin modificar.
+    """
+    raw = (text or "").strip()
+    if not raw:
+        return "", None, None
+
+    first, sep, rest = raw.partition("\n")
+    match = _OCI_CHUNK_HEADER_RE.match(first)
+    if not match:
+        return raw, None, None
+
+    if source:
+        header_file = match.group("file").strip().replace("\\", "/")
+        expected = str(source).strip().replace("\\", "/")
+        if header_file != expected and PurePosixPath(header_file).name != PurePosixPath(expected).name:
+            return raw, None, None
+
+    remainder = match.group("rest").strip()
+    title: Optional[str] = None
+    aspect: Optional[str] = None
+    if ":" in remainder:
+        maybe_title, maybe_aspect = remainder.rsplit(":", 1)
+        candidate_aspect = maybe_aspect.strip()
+        if _OCI_ASPECT_RE.match(candidate_aspect):
+            title = maybe_title.strip() or None
+            aspect = candidate_aspect
+        else:
+            title = remainder or None
+    elif remainder:
+        title = remainder
+
+    body = rest.strip() if sep else ""
+    if not body:
+        return raw, title, aspect
+    return body, title, aspect

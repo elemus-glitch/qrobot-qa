@@ -51,17 +51,17 @@ class Settings:
     TRAMITES_DIR: str = os.getenv("TRAMITES_DIR", _DEFAULT_TRAMITES_DIR)
 
     # === RAG backend (OCI Vector Store / Object Storage / local / legacy) ===
-    # legacy: sin contexto (comportamiento histórico)
-    # local: retrieval TF-IDF sobre produccion/tramites (fallback inmediato)
-    # oci_vector_store: búsqueda semántica contra OCI Generative AI Vector Store
+    # oci_vector_store: búsqueda semántica contra OCI Generative AI Vector Store (default)
+    # local: retrieval TF-IDF sobre produccion/tramites (solo opt-in)
     # oci_object_storage: descarga/ranking de documentos desde bucket OCI
-    RAG_BACKEND: str = os.getenv("RAG_BACKEND", "local").lower()
+    # legacy: sin contexto (comportamiento histórico)
+    RAG_BACKEND: str = os.getenv("RAG_BACKEND", "oci_vector_store").lower()
     RAG_TOP_K: int = int(os.getenv("RAG_TOP_K", "5"))
     RAG_MAX_CONTEXT_CHARS: int = int(os.getenv("RAG_MAX_CONTEXT_CHARS", "6000"))
-    RAG_FALLBACK_LOCAL: bool = os.getenv("RAG_FALLBACK_LOCAL", "true").lower() in ("1", "true", "yes")
+    RAG_FALLBACK_LOCAL: bool = os.getenv("RAG_FALLBACK_LOCAL", "false").lower() in ("1", "true", "yes")
 
     # === OCI Generative AI Vector Store ===
-    OCI_VECTOR_STORE_ENABLED: bool = os.getenv("OCI_VECTOR_STORE_ENABLED", "false").lower() in ("1", "true", "yes")
+    OCI_VECTOR_STORE_ENABLED: bool = os.getenv("OCI_VECTOR_STORE_ENABLED", "true").lower() in ("1", "true", "yes")
     OCI_VECTOR_STORE_ID: str = os.getenv("OCI_VECTOR_STORE_ID", "")
     OCI_VECTOR_STORE_ENDPOINT: str = os.getenv(
         "OCI_VECTOR_STORE_ENDPOINT",

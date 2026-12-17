@@ -6,7 +6,7 @@ Refrendo Vehicular y Pago de Tenencia 2026. Pago anual de Derechos de Control Ve
 
 ## costo
 
-Costo de Refrendo Vehicular y Pago de Tenencia 2026: Auto $0 MXN, Moto $0 MXN. Moneda: MXN.
+Costo de Refrendo Vehicular y Pago de Tenencia 2026: Auto $Depende del vehículo MXN, Moto $Depende del vehículo MXN. Moneda: MXN.
 
 ## contacto
 

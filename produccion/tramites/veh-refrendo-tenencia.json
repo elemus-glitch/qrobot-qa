@@ -8,8 +8,8 @@
     "fundamento_legal": "Ley de Hacienda del Estado de Querétaro (LHEQ), Ley de Ingresos 2026, Programa de Apoyo a la Tenencia 'Querétaro Avanza Seguro 2026'."
   },
   "costo": {
-    "auto": 0,
-    "moto": 0,
+    "auto": "Depende del vehículo",
+    "moto": "Depende del vehículo",
     "moneda": "MXN"
   },
   "contacto": {

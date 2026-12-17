@@ -124,6 +124,30 @@ def test_normalize_oci_vector_store_item():
     assert ctx["backend"] == "oci_vector_store"
 
 
+def test_normalize_oci_vector_store_header_chunk_without_local_files():
+    item = {
+        "file_id": "file-phx-123",
+        "filename": "tramites/veh-alta-nuevo.md",
+        "score": 0.93,
+        "attributes": {},
+        "content": [{
+            "type": "text",
+            "text": (
+                "tramites/veh-alta-nuevo.md: Alta de Vehículo Nuevo en el "
+                "Padrón Vehicular Estatal: requisitos_presencial\n\n"
+                "Requisitos para Alta de Vehículo Nuevo (presencial):\n- Factura"
+            ),
+        }],
+    }
+    ctx = _normalize_oci_item(item, {})
+    assert ctx is not None
+    assert ctx["tramite_id"] == "veh-alta-nuevo"
+    assert ctx["nombre_tramite"] == "Alta de Vehículo Nuevo en el Padrón Vehicular Estatal"
+    assert ctx["aspecto"] == "requisitos_presencial"
+    assert ctx["descripcion"].startswith("Requisitos para Alta de Vehículo Nuevo")
+    assert "tramites/veh-alta-nuevo.md:" not in ctx["descripcion"]
+
+
 def test_parse_canonical_json_from_bucket():
     titles = get_tramite_titles(TRAMITES_DIR)
     raw = (TRAMITES_DIR / "veh-baja.json").read_bytes()

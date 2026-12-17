@@ -62,7 +62,7 @@ async def _dispatch(backend: str, state: PipelineState) -> Dict[str, Any]:
 
 async def qdrant_context_retrieval_node(state: PipelineState) -> Dict[str, Any]:
     start = time.time()
-    backend = (settings.RAG_BACKEND or "local").strip().lower()
+    backend = (settings.RAG_BACKEND or "oci_vector_store").strip().lower()
     if backend in ("", "none", "disabled"):
         backend = "legacy"
 

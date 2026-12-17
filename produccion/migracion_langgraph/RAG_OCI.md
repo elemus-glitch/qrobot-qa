@@ -8,8 +8,8 @@ solo cambia de dónde se obtiene el contexto documental.
 
 | Backend | Descripción | Requisitos |
 |---|---|---|
-| `local` | TF-IDF sobre los JSON canónicos de `produccion/tramites/` (18 trámites, 9 chunks c/u). Es el valor por defecto para que el RAG funcione sin esperar a OCI. | Nada externo |
-| `oci_vector_store` | Búsqueda semántica contra un Vector Store de OCI Generative AI (`POST .../vector_stores/{id}/search`). | `OCI_VECTOR_STORE_ENABLED=true`, `OCI_VECTOR_STORE_ID`, endpoint, policy IAM |
+| `oci_vector_store` | Búsqueda semántica contra un Vector Store de OCI Generative AI (`POST .../vector_stores/{id}/search`). **Backend por defecto.** No lee archivos locales. | `OCI_VECTOR_STORE_ENABLED=true`, `OCI_VECTOR_STORE_ID`, endpoint, policy IAM |
+| `local` | TF-IDF sobre los JSON canónicos de `produccion/tramites/` (18 trámites, 9 chunks c/u). Solo opt-in para pruebas/desarrollo. | Nada externo |
 | `oci_object_storage` | Lista/descarga documentos de un bucket de OCI Object Storage y hace ranking TF-IDF local. Soporta `.txt`, `.md`, `.json`, `.html`, `.pdf`. | `OCI_OBJECT_STORAGE_ENABLED=true`, namespace, bucket, policy IAM |
 | `legacy` | Sin contexto documental (comportamiento anterior). | — |
 
@@ -20,14 +20,14 @@ se usa automáticamente el índice local de trámites. El resultado incluye en
 ## Variables principales (`.env`)
 
 ```ini
-RAG_BACKEND=local
+RAG_BACKEND=oci_vector_store
 RAG_TOP_K=5
 RAG_MAX_CONTEXT_CHARS=6000
-RAG_FALLBACK_LOCAL=true
+RAG_FALLBACK_LOCAL=false
 
 # OCI Vector Store
-OCI_VECTOR_STORE_ENABLED=false
-OCI_VECTOR_STORE_ID=
+OCI_VECTOR_STORE_ENABLED=true
+OCI_VECTOR_STORE_ID=<vector-store-id>
 OCI_VECTOR_STORE_ENDPOINT=https://inference.generativeai.us-phoenix-1.oci.oraclecloud.com/20231130/openai/v1
 OCI_VECTOR_STORE_TOP_K=10
 OCI_VECTOR_STORE_TIMEOUT=30
@@ -43,8 +43,9 @@ OCI_OBJECT_STORAGE_REFRESH_SECONDS=300
 OCI_OBJECT_STORAGE_MAX_OBJECT_BYTES=20971520
 ```
 
-`TRAMITES_DIR` apunta por defecto a `produccion/tramites/` y se puede
-sobreescribir por entorno.
+`TRAMITES_DIR` apunta por defecto a `produccion/tramites/` y solo se usa con
+el backend `local` o en los scripts de preparación de documentos; el backend
+`oci_vector_store` no lee archivos locales.
 
 ## Preparar y subir documentos a OCI
 

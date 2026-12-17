@@ -16,10 +16,10 @@ from rag.contexts import (
     extract_oci_item_text,
     make_context,
     normalize_oci_attributes,
+    parse_oci_chunk_text,
     resolve_tramite_id,
 )
 from rag.scenarios import map_aspectos, select_contexts
-from rag.tramites import get_tramite_titles
 
 logger = logging.getLogger(__name__)
 
@@ -58,14 +58,27 @@ def _normalize_oci_item(
 ) -> Optional[Dict[str, Any]]:
     if not isinstance(item, dict):
         return None
-    text = extract_oci_item_text(item)
-    if not text:
+    raw_text = extract_oci_item_text(item)
+    if not raw_text:
         return None
     attrs = normalize_oci_attributes(item)
     source = item.get("filename") or item.get("file_name") or item.get("source") or item.get("file_id")
+    text, header_title, header_aspect = parse_oci_chunk_text(raw_text, source)
+    if not text:
+        return None
     tramite_id = attrs.get("tramite_id") or attrs.get("tramite") or source
-    nombre = attrs.get("nombre_tramite") or attrs.get("titulo") or attrs.get("title")
-    aspecto = attrs.get("aspecto") or attrs.get("section") or default_aspecto
+    nombre = (
+        attrs.get("nombre_tramite")
+        or attrs.get("titulo")
+        or attrs.get("title")
+        or header_title
+    )
+    aspecto = (
+        attrs.get("aspecto")
+        or attrs.get("section")
+        or header_aspect
+        or default_aspecto
+    )
     descripcion = attrs.get("descripcion") if isinstance(attrs.get("descripcion"), str) else text
     return make_context(
         text,
@@ -133,13 +146,12 @@ def retrieve_oci_vector_store(state: Dict[str, Any]) -> Dict[str, Any]:
             "qdrant_metadata": {"backend": "oci_vector_store", "error": "no_query"},
         }
 
-    titles = get_tramite_titles(settings.TRAMITES_DIR)
     raw_items = _search_sync(query, state)
     aspects = set(map_aspectos(state.get("aspectos_interes") or []))
 
     contexts: List[Dict[str, Any]] = []
     for item in raw_items:
-        ctx = _normalize_oci_item(item, titles)
+        ctx = _normalize_oci_item(item, {})
         if not ctx:
             continue
         if ctx.get("aspecto") in aspects or ctx.get("aspecto") == "completo":
