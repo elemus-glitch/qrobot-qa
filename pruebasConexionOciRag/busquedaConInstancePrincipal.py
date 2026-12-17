@@ -8,7 +8,7 @@ signer = oci.auth.signers.InstancePrincipalsSecurityTokenSigner()
 r = requests.post(
     f"{endpoint}/vector_stores/{store_id}/search",
     json={
-        "query": "¿Cuáles son los requisitos para dar de alta un vehículo nuevo?",
+        "query": "¿Cuáles son los requisitos para dar de alta un vehículo?",
         "max_num_results": 5,
     },
     headers={

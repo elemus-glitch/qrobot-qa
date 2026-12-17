@@ -24,11 +24,14 @@ delProyecto.txt
 LEVANTAMIENTO_CHATBOT.md
 RAG_OCI_VECTOR_STORE_BUCKET.md
 # produccion/migracion_langgraph/GUIA_OCI_RAG_CONSOLA.md
+pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG copy.md
+pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG.md
 
 # Variables de entorno y secretos (por seguridad para Postgres/APIs)
 .env
 .env.*
 !.env.example
+pruebasConexionOciRag/claves.txt
 
 # Entornos virtuales (en caso de crear uno local)
 venv/
