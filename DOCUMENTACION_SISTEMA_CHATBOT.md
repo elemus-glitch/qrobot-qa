@@ -187,7 +187,10 @@ Los saludos/triviales responden en milisegundos porque no llaman a GLiNER2 ni al
 | `nodes/retrieval_oci_vector_store.py` | Cliente del Vector Store OCI, normalización de chunks y escenarios. |
 | `nodes/retrieval_local_tramites.py` | Backend alterno local con TF-IDF sobre `produccion/tramites/`. |
 | `nodes/retrieval_oci_object_storage.py` | Backend alterno que descarga documentos de un bucket y rankea localmente con TF-IDF. |
-| `nodes/api_query_node.py` | Integración con APIs gubernamentales AppQro (implementada pero deshabilitada en el ruteo actual). |
+| `nodes/api_query_node.py` | Integración con APIs gubernamentales AppQro2 (AES; implementada pero deshabilitada en el ruteo actual). |
+| `nodes/pase_caja_node.py` | Flujo conversacional de pase de caja: recolección, confirmación, llamada API, idempotencia y respuesta directa con URL. |
+| `integrations/pase_caja_client.py` | Cliente HTTP async (httpx) para login Bearer + `generarPase` de AppQro VHI. |
+| `utils/pase_caja_extract.py` | Extracción determinista de placas, `3tc`, intención, confirmación/cancelación y enmascaramiento. |
 | `nodes/context_builder_node.py` | Convierte contextos/resultados API en secciones y ensambla el prompt final. |
 | `nodes/generator_node.py` | Cliente OCI Generative AI Phoenix con Instance Principal. |
 | `rag/contexts.py` | Helpers para normalizar contextos y parsear encabezados de chunks OCI. |
@@ -545,7 +548,37 @@ Responsabilidad única: construir `llm_prompt` a partir de las fuentes disponibl
 - Extrae texto de `choices[0].message.content`, tokens de `usage.completion_tokens` (o estima por palabras), y registra `opc-request-id`.
 - Errores del SDK se propagan y son capturados por `run_pipeline` (que devuelve error genérico al cliente).
 
----
+### 5.11 Flujo de Pase de Caja (`pase_caja_node.py`)
+
+Implementado en diciembre de 2026. Es una rama transaccional determinista que **no pasa por GLiNER2, RAG ni LLM** para responder; se activa con `PASE_CAJA_ENABLED=true` (en `.env` del servidor está activo contra el ambiente `-dev` de AppQro VHI; en `.env.example` el default es `false`).
+
+Flujo:
+
+```text
+unified_analyzer
+  ├─ detecta "pase de caja" por reglas (y pendiente de turnos previos)
+  └─ route_after_unified_analyzer -> "pase_caja"
+        └─ pase_caja_node
+             ├─ collecting: pide placas y luego 3tc (uno a la vez)
+             ├─ confirming: muestra resumen enmascarado (placas y 3tc) y espera "sí"/"cancelar"
+             ├─ processing: llama PaseCajaClient (login Bearer + generarPase) solo tras confirmación
+             ├─ completed: responde con la URL exacta (sin pasar por el LLM)
+             └─ failed/cancelled: mensaje controlado y limpieza de datos sensibles
+```
+
+Detalles:
+- `integrations/pase_caja_client.py`: usa `httpx.AsyncClient` con timeouts separados (`APPQRO_PASE_TIMEOUT`, `APPQRO_PASE_CONNECT_TIMEOUT`), valida configuración fail-closed, normaliza placas/`3tc`, envía `"3tc"` como clave JSON, valida URL `https://`, y clasifica errores (`PaseCajaConfigError`, `PaseCajaTimeoutError`, `PaseCajaAuthError`, `PaseCajaValidationError`, `PaseCajaError`). No registra credenciales, token ni `3tc`.
+- `utils/pase_caja_extract.py`: detección de intención (distingue consultas informativas —incluidas “¿dónde puedo pagar?”, “¿cómo generar?”, “¿cuánto cuesta?”— de solicitudes de generación), extracción de placas (con desambiguación por contexto y rechazo de años/falsos positivos), extracción de `3tc` (keywords, `3tc 099`, `termina en 099`, `0 9 9`, respuesta exacta de 3 dígitos cuando hay flujo pendiente, sin confundir dígitos de una placa), confirmación/cancelación y máscaras (`ABC***`, `**9`). También `mask_text_pii` redacta placas/`3tc` en logs e historial.
+- Estado en `state/schema.py`: `pase_caja_status`, `pase_caja_placas`, `pase_caja_tres_tc`, `pase_caja_id_usuario`, `pase_caja_missing`, `pase_caja_confirmed`, `pase_caja_url`, `pase_caja_error`, `pase_caja_request_id`, `pase_caja_updated_at`, `pase_caja_last_question`, `pending_action`.
+- Persistencia multi-turno: `run_pipeline()` **no resetea** los campos `pase_caja_*` en `initial_state`; el checkpointer PostgreSQL los conserva por `thread_id=user_id`. Al completar/cancelar/fallar o cambiar de tema se limpian; `pase_caja_tres_tc` se limpia siempre tras usarse. TTL de flujo: `APPQRO_PASE_FLOW_TTL_SECONDS=900`.
+- Confirmación obligatoria: no se llama a la API hasta recibir `"sí"`/confirmación explícita. Solo se piden placas y `3tc`; no hay opción de factura (siempre se envía `requiere_factura="N"` a la API).
+- Idempotencia: caché en memoria con TTL (`APPQRO_PASE_IDEMPOTENCY_TTL=300`) usando hash SHA-256 de `user_id|placas|3tc|id_usuario`, para evitar pases duplicados por doble confirmación/reintento. En múltiples workers habría que moverla a Redis/Postgres.
+- Respuesta: determinista, incluye la URL en su propia línea y metadatos `metadata.pase_caja = {status, url, error}` cuando `intent == "pase_caja"`. No se loguean placas completas, `3tc`, credenciales, token ni URL completa; en el historial `messages` se guardan textos redactados (sin URL ni `3tc`). `pase_caja_url` permanece en el estado solo para la respuesta de ese turno y se limpia al iniciar otra consulta.
+- Robustez de confirmación: en estado `confirming`, cambios de datos (nueva placa/`3tc`) actualizan datos y vuelven a pedir confirmación sin llamar a la API; “quiero cancelar”/“cancelar”/“no” cancelan. El nodo exige `status == "processing"` y `confirmed is True` para llamar a la API. Idempotencia incluye bloqueo `in_flight` en proceso para evitar llamadas concurrentes duplicadas.
+- Errores de API: se traducen a mensajes seguros para el usuario; el detalle sanitizado se registra en logs (`code`, `correlation_id`). Si falla configuración/feature flag, falla cerrado sin llamar a la API.
+- Pruebas: `tests/test_pase_caja_extraction.py`, `tests/test_pase_caja_client.py`, `tests/test_pase_caja_node.py`, `tests/test_pase_caja_router.py` (mocks de HTTP, sin llamadas reales en tests).
+
+--- 
 
 ## 6. Base de conocimiento y ciclo de actualización RAG
 
@@ -711,11 +744,18 @@ La configuración se carga en `config/settings.py` con `load_dotenv()`. El archi
 | `OCI_OBJECT_STORAGE_REFRESH_SECONDS` | `300` | TTL de caché del índice local |
 | `OCI_OBJECT_STORAGE_MAX_OBJECT_BYTES` | `20971520` | Tamaño máximo de objeto a descargar |
 | `TRAMITES_DIR` | `produccion/tramites` | Solo backend `local` y scripts de generación; no se usa con Vector Store |
-| `APPQRO_*` | ver `settings.py` | Integración APIs gubernamentales (pendiente/deshabilitada en ruteo) |
-| `BOTMAKER_*` / `WEBHOOK_TOKEN` / `BM_WEBHOOK_TOKEN` | ver `settings.py`/`.env` | Integración Botmaker |
+| `APPQRO_*` | ver `settings.py` | AppQro2 AES (implementada pero deshabilitada en ruteo; placeholders en `.env`) |
+| `PASE_CAJA_ENABLED` | `false` | Habilita el flujo conversacional de pase de caja (en `.env` del servidor: `true`) |
+| `APPQRO_PASE_TOKEN_URL` / `APPQRO_GENERAR_PASE_URL` | vacío | URLs del login Bearer y `generarPase` de AppQro VHI |
+| `APPQRO_PASE_USER` / `APPQRO_PASE_PASS` | vacío | Credenciales de AppQro VHI; deben vivir solo en `.env`/secretos (sin defaults) |
+| `APPQRO_ID_USUARIO` | `STI-CHAT-BOT-WS` | Identificador de consumidor enviado a `generarPase` |
+| `APPQRO_PASE_TIMEOUT` / `APPQRO_PASE_CONNECT_TIMEOUT` | `15` / `3.0` | Timeouts de lectura/escritura y conexión del cliente pase de caja |
+| `APPQRO_PASE_IDEMPOTENCY_TTL` | `300` | TTL de caché de idempotencia (segundos) |
+| `APPQRO_PASE_FLOW_TTL_SECONDS` | `900` | TTL de flujo pendiente multi-turno (segundos) |
+| `BOTMAKER_*` / `WEBHOOK_TOKEN` / `BM_WEBHOOK_TOKEN` | ver `settings.py`/`.env` | Integración Botmaker (secretos ahora sin defaults en settings) |
 | `QDRANT_URL` / `GENERATOR_URL` / `JINA_URL` / `CANARY_STT_URL` | valores legacy | Referencias históricas; no participan en el flujo actual (el generador es OCI Phoenix) |
 
-> **Seguridad:** en `settings.py` existen valores por defecto de credenciales de ejemplo/heredadas y en `.env` hay credenciales reales. No versionar `.env`, rotar credenciales si el repo se compartió y preferir variables de entorno/secretos gestionados en el futuro.
+> **Seguridad:** se eliminaron los defaults hardcodeados de credenciales sensibles en `config/settings.py` (`APPQRO_PASSWORD`, `APPQRO_AES_KEY`, `APPQRO_AES_IV`, `BM_WEBHOOK_TOKEN`); ahora deben venir de `.env`/secretos. El `.env` real fue actualizado con las variables de pase de caja y se cambió a permisos `600`. `.env.example` quedó con placeholders (sin el token real de Botmaker). No versionar `.env`, rotar credenciales si el repo se compartió y preferir gestor de secretos.
 
 ### 8.2 `.env` actual del servidor (resumen sin secretos)
 
@@ -727,8 +767,9 @@ La configuración se carga en `config/settings.py` con `load_dotenv()`. El archi
 - `OCI_OBJECT_STORAGE_ENABLED=false`, `OCI_OBJECT_STORAGE_NAMESPACE=axk1pncficnt` y `OCI_OBJECT_STORAGE_BUCKET` vacío.
 - `GLINER2_URL=http://localhost:8300`, `GLINER2_TIMEOUT` no está en `.env` (toma default 30 s de `settings.py`).
 - Variables de Phoenix que no están en `.env` y toman default: `OCI_PHOENIX_CONFIG_PATH=/etc/qrobot/phoenix.json`, `OCI_MAX_TOKENS=500`, `OCI_TEMPERATURE=0.2`.
-- **Placeholders pendientes para APIs/Botmaker:** en el `.env` actual `APPQRO_PASSWORD`, `APPQRO_AES_KEY`, `APPQRO_AES_IV`, `BOTMAKER_TOKEN` y `WEBHOOK_TOKEN` siguen como placeholders; en particular `APPQRO_AES_KEY`/`APPQRO_AES_IV` no son hexadecimales de 32 caracteres, por lo que `AESEncryptor` lanzaría `ValueError` si se intentara usar AppQro hoy. `BM_WEBHOOK_TOKEN` sí tiene valor real.
-- **Permisos de archivos:** los `.env` reales (chatbot y postgres) y `/etc/qrobot/phoenix.json` están con permisos `644` (legibles por cualquier usuario local); conviene endurecerlos a `600` y considerar rotación de secretos.
+- **Pase de caja:** `PASE_CAJA_ENABLED=true`, URLs `APPQRO_PASE_TOKEN_URL`/`APPQRO_GENERAR_PASE_URL` apuntando al ambiente `-dev` de AppQro VHI, credenciales `APPQRO_PASE_USER`/`APPQRO_PASE_PASS` tomadas del script de ejemplo (rotar), `APPQRO_ID_USUARIO=STI-CHAT-BOT-WS`, timeouts/TTL configurados. La API siempre recibe `requiere_factura="N"` (no se ofrece opción de factura al usuario). **Confirmar URLs/credenciales productivas antes de salir a producción.**
+- **Placeholders pendientes para AppQro2/Botmaker:** en el `.env` actual `APPQRO_PASSWORD`, `APPQRO_AES_KEY`, `APPQRO_AES_IV`, `BOTMAKER_TOKEN`, `WEBHOOK_TOKEN` siguen como placeholders; en particular `APPQRO_AES_KEY`/`APPQRO_AES_IV` no son hexadecimales de 32 caracteres, por lo que `AESEncryptor` lanzaría `ValueError` si se intentara usar AppQro2 hoy. `BM_WEBHOOK_TOKEN` sí tiene valor real.
+- **Permisos de archivos:** el `.env` del chatbot se ajustó a `600`; el `.env` de postgres y `/etc/qrobot/phoenix.json` siguen en `644` (conviene endurecerlos y considerar rotación de secretos).
 - **`settings.py` se evalúa al importar:** cualquier cambio en `.env` requiere reiniciar el proceso de uvicorn (no hay recarga automática).
 - **`init.sql` no se re-ejecuta** si el volumen de PostgreSQL ya existe; los cambios de esquema requieren migración manual y respaldo previo.
 
@@ -757,7 +798,11 @@ Notas para mantenimiento:
 
 ## 10. Integración con APIs gubernamentales (AppQro)
 
-El archivo `nodes/api_query_node.py` (1100 líneas) contiene una integración bastante completa con las APIs externas de AppQro, **pero está deshabilitada en el ruteo actual**. Está migrada de un backend anterior (`assistant/api_service.py`).
+> **Estado actual:** hay dos integraciones distintas:
+> - **Pase de caja (AppQro VHI, JWT/Bearer):** implementado y activo vía `pase_caja_node` (ver sección 5.11).
+> - **AppQro2 (AES, vehículos/adeudos/recibos/fotomultas):** el cliente `api_query_node.py` existe, pero sigue deshabilitado en el ruteo (sección 10.1–10.5).
+
+El archivo `nodes/api_query_node.py` (1100 líneas) contiene una integración bastante completa con las APIs externas de AppQro2, **pero está deshabilitada en el ruteo actual**. Está migrada de un backend anterior (`assistant/api_service.py`).
 
 ### 10.1 Cifrado AES
 
@@ -1191,7 +1236,7 @@ Posibles mejoras futuras (no implementadas): streaming real token a token, cach�
 
 ## 17. Limitaciones conocidas y deuda técnica (importante para el siguiente mantenedor)
 
-1. **Integración API AppQro deshabilitada en ruteo**: el nodo `api_query_node.py` existe y está implementado, pero `consulta_api` no se emite desde GLiNER2 y el router redirige a `tramite`. Además faltan: asignación de `api_query_type`, identidad AppQro real, alineación de `api_results` con `context_builder`, credenciales AES válidas, llamadas no bloqueantes y pruebas. Es el siguiente bloque natural de trabajo.
+1. **Integración API AppQro2 deshabilitada en ruteo**: el nodo `api_query_node.py` existe y está implementado, pero `consulta_api` no se emite desde GLiNER2 y el router redirige a `tramite`. Además faltan: asignación de `api_query_type`, identidad AppQro real, alineación de `api_results` con `context_builder`, credenciales AES válidas, llamadas no bloqueantes y pruebas. Es el siguiente bloque natural de trabajo (el pase de caja ya está implementado por separado en `pase_caja_node`).
 2. **Botmaker**: los endpoints activos son mínimos; `/webhook/botmaker` no envía respuesta al ciudadano y descarta el resultado, `/webhook/botmaker/sync` permite omitir el token, `/webhook/botmaker/action` es un stub sin auth, y no se soporta el payload nativo. La implementación de referencia está en `produccion-original`.
 3. **Memoria conversacional**: LangGraph guarda `messages` por `thread_id = user_id`, pero el `context_builder` no incluye el historial en el prompt (`_build_memory_section` deshabilitado). `session_loader` arma un resumen que tampoco se usa en el prompt. No hay `session_id` en la API; `thread_id=user_id`.
 4. **Sin autenticación en `/chat`**: la API queda abierta en `0.0.0.0:8090` con CORS `*` y `allow_credentials=True`; cualquier equipo con acceso de red puede invocarla. Considerar firewall/red privada/reverse proxy con auth antes de exponer a Internet.

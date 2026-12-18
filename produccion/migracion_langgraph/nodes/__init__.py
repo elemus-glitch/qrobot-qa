@@ -7,6 +7,7 @@ from .session_loader_node import session_loader_node
 from .generator_node import generator_node
 from .qdrant_context_retrieval_node import qdrant_context_retrieval_node
 from .api_query_node import api_query_node
+from .pase_caja_node import pase_caja_node
 from .context_builder_node import context_builder_node
 
 __all__ = [
@@ -18,5 +19,6 @@ __all__ = [
     "generator_node",
     "qdrant_context_retrieval_node",
     "api_query_node",
+    "pase_caja_node",
     "context_builder_node",
 ]

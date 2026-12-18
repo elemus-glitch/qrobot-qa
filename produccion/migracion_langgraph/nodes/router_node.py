@@ -10,10 +10,17 @@ Filosofía:
 import logging
 import re
 import httpx
+from datetime import datetime, timezone
 from typing import Dict, Any, List, Set, Optional
 from dataclasses import dataclass, field
 from state.schema import PipelineState
 from config.settings import settings
+from utils.pase_caja_extract import (
+    detect_pase_caja_intent,
+    extract_pase_caja_data,
+    mask_text_pii,
+    normalize_text,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -43,6 +50,10 @@ def get_unified_schema() -> Dict[str, Any]:
                         "costos, requisitos, ubicaciones, procedimientos, adeudos, multas, verificación"
                     ),
                     "saludo": "Saludos y despedidas",
+                    "pase_caja": (
+                        "Solicitudes para generar, sacar, obtener o pagar un pase de caja "
+                        "vehicular. No debe usarse para preguntas informativas sobre el trámite."
+                    ),
                     # "consulta_api": DESHABILITADO temporalmente
                     "off_topic": "Temas no relacionados"
                 },
@@ -82,6 +93,9 @@ def get_unified_schema() -> Dict[str, Any]:
             # Programas
             "programa_bajate": "Programa gubernamental de chatarrización Bájate",
             "programa_regularizate": "Programa gubernamental Regularízate",
+            
+            # Pase de caja
+            "tres_tc": "Últimos 3 dígitos de la tarjeta de circulación (3tc)",
             
             # Keywords de aspectos
             "kw_costo": "Cuánto cuesta, precio, tarifa, costo, valor, descuento",
@@ -772,19 +786,196 @@ def get_categoria_from_entities(entities: Set[str]) -> str:
 
 
 # ============================================================================
+# PASE DE CAJA - HELPERS DE ESTADO
+# ============================================================================
+
+def _pase_now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _pase_flow_expired(updated_at: Optional[str]) -> bool:
+    if not updated_at:
+        return False
+    try:
+        dt = datetime.fromisoformat(str(updated_at).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        elapsed = (datetime.now(timezone.utc) - dt).total_seconds()
+        ttl_raw = getattr(settings, "APPQRO_PASE_FLOW_TTL_SECONDS", 900)
+        ttl = 900.0 if ttl_raw is None else float(ttl_raw)
+        return elapsed > ttl
+    except Exception:
+        return False
+
+
+def _clear_pase_caja_fields() -> Dict[str, Any]:
+    return {
+        "pase_caja_status": None,
+        "pase_caja_placas": None,
+        "pase_caja_tres_tc": None,
+        "pase_caja_id_usuario": None,
+        "pase_caja_missing": [],
+        "pase_caja_confirmed": None,
+        "pase_caja_url": None,
+        "pase_caja_error": None,
+        "pase_caja_request_id": None,
+        "pase_caja_updated_at": None,
+        "pase_caja_last_question": None,
+        "pending_action": None,
+    }
+
+
+def _initial_pase_caja_result(query: str, data) -> Dict[str, Any]:
+    return {
+        "intent": "pase_caja",
+        "categoria": "vehicular",
+        "aspectos_interes": [],
+        "extracted_entities": {"pase_caja": "solicitud_pase_caja"},
+        "target_json": None,
+        "confidence": 1.0,
+        "ambiguous": False,
+        "candidate_tramites": [],
+        "pase_caja_status": "collecting",
+        "pase_caja_placas": data.placas,
+        "pase_caja_tres_tc": data.tres_tc,
+        "pase_caja_id_usuario": str(getattr(settings, "APPQRO_ID_USUARIO", "") or ""),
+        "pase_caja_missing": [],
+        "pase_caja_confirmed": False,
+        "pase_caja_url": None,
+        "pase_caja_error": None,
+        "pase_caja_request_id": None,
+        "pase_caja_updated_at": _pase_now_iso(),
+        "pase_caja_last_question": None,
+        "pending_action": "pase_caja",
+    }
+
+
+def _looks_like_other_pase_query(query: str) -> bool:
+    norm = normalize_text(query)
+    if not norm:
+        return False
+    other_markers = (
+        "tenencia", "licencia", "baja", "alta", "multa", "verificacion",
+        "tarjeta de circulacion", "requisito", "cuanto cuesta", "donde",
+        "como ", "que ",
+    )
+    if any(marker in norm for marker in other_markers):
+        return True
+    return len(norm.split()) >= 5 and ("?" in str(query) or norm.startswith("que "))
+
+
+def _handle_pending_pase_caja(state: PipelineState, query: str) -> Optional[Dict[str, Any]]:
+    status = state.get("pase_caja_status")
+    if status not in ("collecting", "confirming"):
+        return None
+
+    expect_3tc = (
+        status == "collecting"
+        and bool(state.get("pase_caja_placas"))
+        and not state.get("pase_caja_tres_tc")
+    ) or state.get("pase_caja_last_question") == "3tc"
+    data = extract_pase_caja_data(query, expect_3tc=expect_3tc)
+    now = _pase_now_iso()
+
+    if status == "confirming":
+        # Primero procesar cambios de datos (p. ej. "cambia la placa a...").
+        # Si hubo cambios, se vuelve a pedir confirmación sin llamar a la API.
+        updates: Dict[str, Any] = {
+            "intent": "pase_caja",
+            "pase_caja_status": "confirming",
+            "pase_caja_confirmed": False,
+            "pase_caja_updated_at": now,
+            "pending_action": "pase_caja",
+        }
+        changed = False
+        if data.placas and not data.ambiguous_placas:
+            updates["pase_caja_placas"] = data.placas
+            changed = True
+        if data.tres_tc:
+            updates["pase_caja_tres_tc"] = data.tres_tc
+            changed = True
+        if changed:
+            return updates
+
+        if data.is_cancel or data.is_negative:
+            return {
+                "intent": "pase_caja",
+                "pase_caja_status": "cancelled",
+                "pase_caja_confirmed": False,
+                "pase_caja_updated_at": now,
+                "pending_action": "pase_caja",
+            }
+        if data.is_affirmative:
+            return {
+                "intent": "pase_caja",
+                "pase_caja_status": "processing",
+                "pase_caja_confirmed": True,
+                "pase_caja_updated_at": now,
+                "pending_action": "pase_caja",
+            }
+        if _looks_like_other_pase_query(query):
+            return None
+        return {
+            "intent": "pase_caja",
+            "pase_caja_status": "confirming",
+            "pase_caja_confirmed": False,
+            "pase_caja_updated_at": now,
+            "pending_action": "pase_caja",
+        }
+
+    if data.is_cancel:
+        return {
+            "intent": "pase_caja",
+            "pase_caja_status": "cancelled",
+            "pase_caja_confirmed": False,
+            "pase_caja_updated_at": now,
+            "pending_action": "pase_caja",
+        }
+
+    # status == "collecting"
+    updates = {
+        "intent": "pase_caja",
+        "pase_caja_status": "collecting",
+        "pase_caja_confirmed": False,
+        "pase_caja_updated_at": now,
+        "pending_action": "pase_caja",
+    }
+    changed = False
+    if data.placas and not data.ambiguous_placas:
+        updates["pase_caja_placas"] = data.placas
+        changed = True
+    if data.tres_tc:
+        updates["pase_caja_tres_tc"] = data.tres_tc
+        changed = True
+    if changed:
+        return updates
+    if _looks_like_other_pase_query(query):
+        return None
+    return {
+        "intent": "pase_caja",
+        "pase_caja_status": "collecting",
+        "pase_caja_confirmed": False,
+        "pase_caja_updated_at": now,
+        "pending_action": "pase_caja",
+    }
+
+
+# ============================================================================
 # NODO PRINCIPAL
 # ============================================================================
 
 async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
     """
-    Análisis unificado con GLiNER2
+    Análisis unificado con GLiNER2 + detectores deterministas (p. ej. pase de caja)
     
     Pipeline:
-    1. Extraer con GLiNER2
-    2. Post-procesar entidades
-    3. Enhance con regex fallback
-    4. Mapear a trámite
-    5. Retornar resultado
+    1. Revisar flujo pendiente de pase de caja (sin llamar GLiNER2)
+    2. Detectar solicitud directa de pase de caja por reglas
+    3. Extraer con GLiNER2
+    4. Post-procesar entidades
+    5. Enhance con regex fallback
+    6. Mapear a trámite
+    7. Retornar resultado
     """
     logger.info("[UNIFIED_ANALYZER] Iniciando")
     
@@ -795,8 +986,39 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
     
     if not query:
         return {"intent": "off_topic", "categoria": "incierto", "error": "Query vacía"}
+
+    pending_fields_clear: Dict[str, Any] = {}
+    pending_status = state.get("pase_caja_status")
+    if pending_status in ("collecting", "confirming"):
+        if _pase_flow_expired(state.get("pase_caja_updated_at")):
+            pending_status = None
+            pending_fields_clear = _clear_pase_caja_fields()
+        else:
+            handled = _handle_pending_pase_caja(state, query)
+            if handled is not None:
+                logger.info(
+                    "[UNIFIED_ANALYZER] Flujo pase de caja pendiente -> intent=pase_caja"
+                )
+                return handled
+            # El usuario cambió de tema: limpiar flujo pendiente y analizar normal.
+            pending_fields_clear = _clear_pase_caja_fields()
+            pending_status = None
+    elif state.get("pase_caja_status") is not None:
+        # Limpiar estado residual de un flujo terminado/cancelado al iniciar otra consulta.
+        pending_fields_clear = _clear_pase_caja_fields()
+
+    # Solicitud directa de pase de caja (sin llamar a GLiNER2, es transaccional).
+    if detect_pase_caja_intent(query):
+        data = extract_pase_caja_data(query)
+        logger.info("[UNIFIED_ANALYZER] Solicitud de pase de caja detectada por reglas")
+        result = _initial_pase_caja_result(query, data)
+        if pending_fields_clear:
+            result.update(pending_fields_clear)
+            # re-aplicar campos del flujo nuevo
+            result.update(_initial_pase_caja_result(query, data))
+        return result
     
-    logger.info(f"[UNIFIED_ANALYZER] Query: '{query[:100]}'")
+    logger.info(f"[UNIFIED_ANALYZER] Query: '{mask_text_pii(query)[:100]}'")
     
     try:
         # Llamada a GLiNER2
@@ -928,6 +1150,17 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
             confidence = 0.0
             ambiguous = True
         
+        # Pase de caja: solo si hay solicitud real; una consulta informativa sigue a RAG.
+        if intencion == "pase_caja":
+            if detect_pase_caja_intent(query):
+                logger.info("[UNIFIED_ANALYZER] Pase de caja detectado por GLiNER2")
+                result = _initial_pase_caja_result(query, extract_pase_caja_data(query))
+                if pending_fields_clear:
+                    result.update(pending_fields_clear)
+                    result.update(_initial_pase_caja_result(query, extract_pase_caja_data(query)))
+                return result
+            intencion = "tramite"
+
         logger.info(
             f"[UNIFIED_ANALYZER] Intent={intencion} ({intencion_conf:.2f}), "
             f"Categoria={categoria}, Target={target_json}, "
@@ -939,7 +1172,7 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
         if categoria == "vehicular" and mapping_result.get("candidates"):
             candidate_tramites = [c["tramite"] for c in mapping_result["candidates"]]
         
-        return {
+        result = {
             "intent": intencion,
             "categoria": categoria,
             "aspectos_interes": aspectos,
@@ -949,6 +1182,9 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
             "ambiguous": ambiguous,
             "candidate_tramites": candidate_tramites,
         }
+        if pending_fields_clear:
+            result.update(pending_fields_clear)
+        return result
         
     except Exception as e:
         logger.error(f"[UNIFIED_ANALYZER] Error GLiNER2, usando fallback heurístico: {e}")
@@ -961,7 +1197,7 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
         if categoria == "vehicular":
             mapping_result = map_entities_to_tramites(entities_map, query)
         target_json = mapping_result["top_tramite"]
-        return {
+        result = {
             "intent": "tramite",
             "categoria": categoria,
             "aspectos_interes": aspectos,
@@ -972,6 +1208,9 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
             "candidate_tramites": [c["tramite"] for c in mapping_result.get("candidates", [])],
             "error": None,
         }
+        if pending_fields_clear:
+            result.update(pending_fields_clear)
+        return result
 
 
 def route_after_unified_analyzer(state: PipelineState) -> str:
@@ -981,6 +1220,8 @@ def route_after_unified_analyzer(state: PipelineState) -> str:
     ambiguous = state.get("ambiguous", False)
     
     # Filtros
+    if intent == "pase_caja":
+        return "pase_caja"
     if intent in ("saludo", "saludo_simple", "despedida", "agradecimiento", "confirmacion"):
         return "trivial"
     if intent == "off_topic":

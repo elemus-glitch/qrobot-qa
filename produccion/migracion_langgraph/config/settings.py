@@ -94,16 +94,32 @@ class Settings:
     )
     
     # Credenciales de autenticación (encriptadas en headers)
+    # Los secretos deben venir de variables de entorno/gestor de secretos (sin defaults).
     APPQRO_USER: str = os.getenv("APPQRO_USER", "external_ia_user")
-    APPQRO_PASSWORD: str = os.getenv("APPQRO_PASSWORD", "Tg7!pQ2zL4m@e6RtXy#1Vb8$wR")
+    APPQRO_PASSWORD: str = os.getenv("APPQRO_PASSWORD", "")
     
     # AES-CBC 128 bits - Key e IV fijos compartidos por convenio gubernamental
     # IMPORTANTE: Estos valores son fijos y forman parte del protocolo de integración
-    APPQRO_AES_KEY: str = os.getenv("APPQRO_AES_KEY", "b3e1a7c2d4f8e9b6a1c5d2e7f3b4a8c9")
-    APPQRO_AES_IV: str = os.getenv("APPQRO_AES_IV", "c7f2e1b4a9d8c3e6f5b2a4d7e8c1f0b3")
+    APPQRO_AES_KEY: str = os.getenv("APPQRO_AES_KEY", "")
+    APPQRO_AES_IV: str = os.getenv("APPQRO_AES_IV", "")
     
     # Timeout específico para APIs gubernamentales (pueden ser lentas)
     APPQRO_TIMEOUT: int = int(os.getenv("APPQRO_TIMEOUT", "30"))
+
+    # === AppQro VHI - Pase de Caja (login usuario/password -> Bearer token) ===
+    PASE_CAJA_ENABLED: bool = os.getenv(
+        "PASE_CAJA_ENABLED",
+        os.getenv("APPQRO_PASE_ENABLED", "false"),
+    ).lower() in ("1", "true", "yes")
+    APPQRO_PASE_TOKEN_URL: str = os.getenv("APPQRO_PASE_TOKEN_URL", "")
+    APPQRO_GENERAR_PASE_URL: str = os.getenv("APPQRO_GENERAR_PASE_URL", "")
+    APPQRO_PASE_USER: str = os.getenv("APPQRO_PASE_USER", "")
+    APPQRO_PASE_PASS: str = os.getenv("APPQRO_PASE_PASS", "")
+    APPQRO_ID_USUARIO: str = os.getenv("APPQRO_ID_USUARIO", "STI-CHAT-BOT-WS")
+    APPQRO_PASE_TIMEOUT: int = int(os.getenv("APPQRO_PASE_TIMEOUT", "15"))
+    APPQRO_PASE_CONNECT_TIMEOUT: float = float(os.getenv("APPQRO_PASE_CONNECT_TIMEOUT", "3.0"))
+    APPQRO_PASE_IDEMPOTENCY_TTL: int = int(os.getenv("APPQRO_PASE_IDEMPOTENCY_TTL", "300"))
+    APPQRO_PASE_FLOW_TTL_SECONDS: int = int(os.getenv("APPQRO_PASE_FLOW_TTL_SECONDS", "900"))
     
     # === Timeouts ===
     LLM_TIMEOUT: int = 30  # segundos
@@ -113,7 +129,7 @@ class Settings:
     BOTMAKER_TOKEN: str = os.getenv("BOTMAKER_TOKEN", "")
     BOTMAKER_API_URL: str = os.getenv("BOTMAKER_API_URL", "https://api.botmaker.com/v2.0")
     WHATSAPP_CHANNEL: str = os.getenv("WHATSAPP_CHANNEL", "raasmex-whatsapp-5215596024655")
-    BM_WEBHOOK_TOKEN: str = os.getenv("BM_WEBHOOK_TOKEN", "F8C4ED44347A4CCA02549B65B25DE6C52F08DBEB")
+    BM_WEBHOOK_TOKEN: str = os.getenv("BM_WEBHOOK_TOKEN", "")
     WEBHOOK_TOKEN: str = os.getenv("WEBHOOK_TOKEN", "")
 
     # === OCI Generative AI (Phoenix - Instance Principal) ===

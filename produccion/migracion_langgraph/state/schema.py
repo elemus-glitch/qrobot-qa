@@ -70,6 +70,22 @@ class PipelineState(TypedDict, total=False):
     api_latency_ms: Optional[int]  # Latencia de la llamada API
     
     
+    # === PASE DE CAJA (AppQro VHI - JWT/Bearer) ===
+    pase_caja_status: Optional[Literal[
+        "collecting", "confirming", "processing", "completed", "failed", "cancelled"
+    ]]
+    pase_caja_placas: Optional[str]
+    pase_caja_tres_tc: Optional[str]
+    pase_caja_id_usuario: Optional[str]
+    pase_caja_missing: Optional[List[str]]
+    pase_caja_confirmed: Optional[bool]
+    pase_caja_url: Optional[str]
+    pase_caja_error: Optional[str]
+    pase_caja_request_id: Optional[str]
+    pase_caja_updated_at: Optional[str]
+    pase_caja_last_question: Optional[str]
+    pending_action: Optional[str]
+    
     # === QDRANT CONTEXT RETRIEVAL (REFACTORED) ===
     qdrant_contexts: Optional[List[Dict]]  # Contextos recuperados de Qdrant
     retrieval_scenario: Optional[str]  # escenario_1_directo, escenario_2_multitramite, escenario_3_global

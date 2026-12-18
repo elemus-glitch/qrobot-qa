@@ -11,6 +11,7 @@ from langgraph.graph import StateGraph, END
 
 from state.schema import PipelineState
 from config.settings import settings
+from utils.pase_caja_extract import mask_text_pii
 
     # Imports de nodos
 from nodes import (
@@ -21,6 +22,7 @@ from nodes import (
     off_topic_handler,
     qdrant_context_retrieval_node,
     api_query_node,  # <-- Nuevo nodo
+    pase_caja_node,
     context_builder_node,
     generator_node
 )
@@ -74,6 +76,7 @@ def _build_graph() -> StateGraph:
     graph.add_node("trivial_handler", trivial_handler)
     graph.add_node("off_topic_handler", off_topic_handler)
     graph.add_node("api_query", api_query_node)  # <-- Nuevo nodo
+    graph.add_node("pase_caja", pase_caja_node)
     graph.add_node("qdrant_retrieval", qdrant_context_retrieval_node)
     graph.add_node("context_builder", context_builder_node)
     graph.add_node("generator", generator_node)
@@ -96,13 +99,15 @@ def _build_graph() -> StateGraph:
             "trivial": "trivial_handler",
             "off_topic": "off_topic_handler",
             "tramite": "qdrant_retrieval",
-            "consulta_api": "api_query"  # <-- Nueva ruta
+            "consulta_api": "api_query",  # <-- Nueva ruta
+            "pase_caja": "pase_caja",
         }
     )
     
     # Trivial/Off-topic -> END (no necesitan RAG)
     graph.add_edge("trivial_handler", END)
     graph.add_edge("off_topic_handler", END)
+    graph.add_edge("pase_caja", END)
     
     # API Query -> Context Builder (para generar respuesta con datos)
     # Se une al flujo normal para que el generador redacte la respuesta final
@@ -182,7 +187,7 @@ async def run_pipeline(user_id: str, query: str) -> dict:
     Returns:
         dict con response, tokens, error
     """
-    logger.info(f"[PIPELINE] user_id={user_id}, query='{query[:50]}...'")
+    logger.info(f"[PIPELINE] user_id={user_id}, query='{mask_text_pii(query)[:50]}...'")
     
     app = await get_application()
     
@@ -223,18 +228,25 @@ async def run_pipeline(user_id: str, query: str) -> dict:
         
         logger.info("[PIPELINE] Ejecucion exitosa")
         
+        metadata = {
+            "scenario": final_state.get("retrieval_scenario"),
+            "intent": final_state.get("intent"),
+            "target_json": final_state.get("target_json"),
+            "num_contexts": len(final_state.get("qdrant_contexts", [])),
+            "rag_backend": (final_state.get("qdrant_metadata") or {}).get("backend_used", settings.RAG_BACKEND),
+            "retrieval": final_state.get("qdrant_metadata"),
+        }
+        if final_state.get("intent") == "pase_caja":
+            metadata["pase_caja"] = {
+                "status": final_state.get("pase_caja_status"),
+                "url": final_state.get("pase_caja_url"),
+                "error": final_state.get("pase_caja_error"),
+            }
         return {
             "response": final_state.get("response_final", ""),
             "tokens": final_state.get("tokens_generados", 0),
             "error": final_state.get("error"),
-            "metadata": {
-                "scenario": final_state.get("retrieval_scenario"),
-                "intent": final_state.get("intent"),
-                "target_json": final_state.get("target_json"),
-                "num_contexts": len(final_state.get("qdrant_contexts", [])),
-                "rag_backend": (final_state.get("qdrant_metadata") or {}).get("backend_used", settings.RAG_BACKEND),
-                "retrieval": final_state.get("qdrant_metadata"),
-            }
+            "metadata": metadata,
         }
         
     except Exception as e:
