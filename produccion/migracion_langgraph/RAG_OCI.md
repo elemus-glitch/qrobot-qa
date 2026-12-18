@@ -13,9 +13,10 @@ solo cambia de dónde se obtiene el contexto documental.
 | `oci_object_storage` | Lista/descarga documentos de un bucket de OCI Object Storage y hace ranking TF-IDF local. Soporta `.txt`, `.md`, `.json`, `.html`, `.pdf`. | `OCI_OBJECT_STORAGE_ENABLED=true`, namespace, bucket, policy IAM |
 | `legacy` | Sin contexto documental (comportamiento anterior). | — |
 
-Si el backend OCI falla o devuelve vacío y `RAG_FALLBACK_LOCAL=true` (default),
-se usa automáticamente el índice local de trámites. El resultado incluye en
-`metadata.retrieval` el backend usado, escenario de retrieval y posible fallback.
+Si el backend OCI falla o devuelve vacío y `RAG_FALLBACK_LOCAL=true`, se usa
+automáticamente el índice local de trámites. En producción está en `false`.
+El resultado incluye en `metadata.retrieval` el backend usado, escenario de
+retrieval y posible fallback.
 
 ## Variables principales (`.env`)
 
