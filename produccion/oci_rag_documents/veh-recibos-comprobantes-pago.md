@@ -6,7 +6,7 @@ Consulta y Descarga de Recibos/Comprobantes de Pago. Servicio para consultar, de
 
 ## costo
 
-Costo de Consulta y Descarga de Recibos/Comprobantes de Pago: no especificado.
+Costo de Consulta y Descarga de Recibos/Comprobantes de Pago: Gratuito en plataforma web.
 
 ## contacto
 
@@ -18,7 +18,7 @@ Requisitos para Consulta y Descarga de Recibos/Comprobantes de Pago (presencial)
 - Placa vehículo
 - Fecha aproximada pago
 - Identificación oficial (recomendada)
-Observaciones: Reimpresión gratuita. Horario oficinas L-V 08:00-15:30.
+Observaciones: Al momento de hacer el pago se entrega el recibo original en ventanilla, de solicitar otro se considera como copia y genera un costo. Horario oficinas L-V 08:00-15:30.
 Enlaces:
 -   Titulo: Directorio Oficinas
     Url: https://asistenciaspf.queretaro.gob.mx/Directorio.html
@@ -28,8 +28,8 @@ Enlaces:
 Pasos para Consulta y Descarga de Recibos/Comprobantes de Pago (presencial):
 - Acudir oficina recaudadora
 - Solicitar reimpresión recibo especificando: fecha pago, concepto (tenencia/multa), placa vehículo
-- Personal busca sistema
-- Reimprimir comprobante sin costo
+- El personal entrega el recibo o comprobante en ventanilla.
+- En caso de solicitar una reimpresión se considera como copia y genera un costo.
 
 Tiempo: El mismo día.
 
@@ -64,7 +64,9 @@ Enlaces:
 Modalidad App para Consulta y Descarga de Recibos/Comprobantes de Pago: Disponible. Historial incluye pagos realizados cualquier canal (app, web, presencial) siempre que vehículo esté vinculado. Pagos hechos antes de vincular el vehículo podrían NO aparecer en la app (consultar portal web).
 Tiempo resolucion: Inmediato (pagos en línea) o 24-48 horas (pagos en tiendas).
 Pasos:
+  - 
   - Ingresar AppQro
+  - Vincular vehículo AppQro (si no vinculado)
   - Ir Mis vehículos → Seleccionar vehículo
   - Buscar sección 'Pagos' O 'Historial'
   - Ver lista completa pagos realizados (tenencia, refrendo, multas)

@@ -6,7 +6,7 @@ Baja del Registro de Vehículo en el Padrón Vehicular Estatal. Cancelación del
 
 ## costo
 
-Costo de Baja del Registro de Vehículo en el Padrón Vehicular Estatal: Auto $0 MXN, Moto $0 MXN. Moneda: MXN.
+Costo de Baja del Registro de Vehículo en el Padrón Vehicular Estatal: 5 UMAS (Hasta el 31 de Enero de 2027 $587 MXN).
 
 ## contacto
 
@@ -16,11 +16,10 @@ Contacto Baja del Registro de Vehículo en el Padrón Vehicular Estatal: Tel 442
 
 Requisitos para Baja del Registro de Vehículo en el Padrón Vehicular Estatal (presencial):
 - Identificación oficial vigente del propietario (INE/IFE, Pasaporte, Licencia Querétaro, Cédula Profesional). Para personas morales: acta constitutiva, poder notarial y identificación representante.
-- Comprobante de propiedad: Factura original, tarjeta de circulación o documento que acredite la propiedad legal del vehículo.
-- PLACAS METÁLICAS (ambas piezas) y TARJETA DE CIRCULACIÓN. EXCEPCIÓN: Si hay robo/extravío, presentar constancia de no infracción vigencia 30 días O denuncia ante autoridad competente para eximir multa de 15 UMA.
+- Entregar PLACAS METÁLICAS (ambas piezas) y TARJETA DE CIRCULACIÓN. EXCEPCIÓN: Si hay robo/extravío, presentar constancia de no infracción vigencia 30 días O denuncia ante autoridad competente para eximir multa de 36 UMAS para automóvil, camiones y omnibus; 15 UMAS para motocicleta.
 - CURP.
 - Estar AL CORRIENTE en TODOS los pagos: tenencia, refrendo e infracciones estatales/federales. El sistema NO permite baja con adeudos pendientes.
-- Casos especiales: Para robo presentar carpeta de investigación/REPUVE. Para servicio público federal: oficio SCT. Para concesión IQT: oficio IQT.
+- Casos especiales: Para robo presentar carpeta de investigación/REPUVE. Para servicio público federal: oficio SCT. Para concesión AMEQ: oficio AMEQ.
 Observaciones: La baja se realiza de forma presencial. Presentar la documentación en original, salvo las copias previstas para casos específicos. Para completar la baja, estar al corriente en las contribuciones vehiculares, incluido el ejercicio fiscal vigente. Conservar la constancia de baja como comprobante.
 Enlaces:
 -   Titulo: Agendar Cita para Baja
@@ -83,4 +82,4 @@ Robo Vehiculo: Presentar copia de la averiguación previa o carpeta de investiga
 
 Servicio Publico Federal: Presentar la baja ante la autoridad federal de transporte, además de cumplir los requisitos del artículo 162 de la Ley de Hacienda del Estado de Querétaro.
 
-Concesion O Permiso Estatal: Presentar el oficio emitido por funcionarios autorizados del Instituto Queretano del Transporte que indique el motivo de la baja.
+Concesion O Permiso Estatal: Presentar el oficio emitido por funcionarios autorizados de la Agencia de Movilidad del Estado de Querétaro (AMEQ) que indique el motivo de la baja.

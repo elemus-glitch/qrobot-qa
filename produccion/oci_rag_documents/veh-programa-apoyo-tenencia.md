@@ -2,7 +2,7 @@
 
 ## descripcion
 
-Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro. Programa estatal de descuento de hasta 99% en el Impuesto sobre Tenencia 2027 para vehículos con valor depreciado menor a $800,000 MXN. Requiere vinculación previa en AppQro. Plazo: Enero-marzo 2027 (máximo beneficio). Resto del año: descuento menor o nulo.. Fundamento: Programa Querétaro Avanza Seguro 2027, Ley Ingresos Estado 2027
+Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro. Programa estatal de descuento de hasta 99% en el Impuesto sobre Tenencia 2027 para vehículos con valor depreciado menor a $800,000 MXN con IVA. Requiere vinculación previa en AppQro. Plazo: Enero-marzo 2027 (máximo beneficio). Resto del año: descuento menor o nulo.. Fundamento: Programa Querétaro Avanza Seguro 2027, Ley Ingresos Estado 2027
 
 ## costo
 
@@ -15,20 +15,20 @@ Contacto Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro: Tel 442 211 70
 ## requisitos_presencial
 
 Requisitos para Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro (presencial):
-- Vehículo vinculado AppQro ANTES pagar
-- Valor depreciado menor a $800,000 MXN
+- Vehículo vinculado AppQro ANTES pagar (Recomendación)
+- Valor depreciado menor a $800,000 MXN con IVA
 - Uso particular (NO leasing, NO servicio público)
 - Al corriente obligaciones fiscales
 - Pagar enero-marzo máximo beneficio
-Observaciones: Ahorro de hasta 99% en tenencia si el costo comercial del vehículo es menor a $800k.
+Observaciones: Ahorro de hasta 99% en tenencia si el costo comercial del vehículo es menor a $800k MXN con IVA.
 
 ## pasos_presencial
 
 Pasos para Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro (presencial):
-- Vincular vehículo AppQro ANTES acudir (CRÍTICO)
+- Vincular vehículo AppQro ANTES acudir (Recomendación)
 - Acudir oficina recaudadora
 - Solicitar pago tenencia/refrendo
-- Sistema aplica descuento 99% automáticamente si cumple requisitos
+- Sistema aplica descuento 99% automáticamente si cumple requisitos del programa
 - Realizar pago monto con descuento
 - Recibir comprobante
 
@@ -53,7 +53,7 @@ Pasos:
   - Descargar comprobante
 Requisitos:
   - Vehículo vinculado AppQro previo
-  - Valor menor a $800k
+  - Valor menor a $800k MXN con IVA
   - Uso particular
 Enlaces:
   -     Titulo: Portal Tenencia
@@ -66,7 +66,9 @@ Enlaces:
 Modalidad App para Programa Apoyo Tenencia 2027 - Querétaro Avanza Seguro: Disponible. Se puede vincular en el mismo momento de pagar si se olvidó, pero es RECOMENDABLE vincular con anticipación.
 Tiempo resolucion: Inmediato.
 Pasos:
-  - Vincular vehículo AppQro (si no vinculado)
+  - Descargar AppQro (Play Store/App Store)
+  - Registrarse/iniciar sesión
+  - Vincular vehículo AppQro (si no está vinculado)
   - Ir Mis vehículos → Seleccionar vehículo
   - Ver adeudos tenencia (descuento 99% ya aplicado)
   - Presionar Pagar

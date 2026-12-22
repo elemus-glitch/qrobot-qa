@@ -6,7 +6,7 @@ Agendamiento de Citas para Trámites Vehiculares. Agendamiento obligatorio vía 
 
 ## costo
 
-Costo de Agendamiento de Citas para Trámites Vehiculares: no especificado.
+Costo de Agendamiento de Citas para Trámites Vehiculares: Gratuito.
 
 ## contacto
 
@@ -67,7 +67,7 @@ Pasos:
   - Llenar formulario datos personales/vehículo
   - Seleccionar oficina, fecha, horario
   - Confirmar y guardar comprobante digital
-  - Presentarse fecha agendada
+  - Presentarse fecha agendada y puntualmente
 Requisitos:
   - App instalada
   - Cuenta AppQro

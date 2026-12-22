@@ -2,7 +2,7 @@
 
 ## descripcion
 
-Seguro Vehicular Gratuito 2027. Seguro de responsabilidad civil automático y gratuito que se otorga al pagar el refrendo/tenencia entre enero y marzo de 2027, operado por Seguros Inbursa. Plazo: Pagar el refrendo entre el 1 de enero y el 31 de marzo de 2027.. Fundamento: Programa Querétaro Avanza Seguro 2027
+Seguro Vehicular Gratuito 2027. Seguro de responsabilidad civil automático y gratuito que se otorga al pagar el refrendo/tenencia entre enero y marzo de 2027. Plazo: Pagar el refrendo entre el 1 de enero y el 31 de marzo de 2027.. Fundamento: Programa Querétaro Avanza Seguro 2027
 
 ## costo
 
@@ -16,8 +16,11 @@ Contacto Seguro Vehicular Gratuito 2027: Tel 442 211 7070 / 800 911 9000, Email 
 
 Requisitos para Seguro Vehicular Gratuito 2027 (presencial):
 - Pagar refrendo/tenencia dentro del periodo del 1 de enero al 31 de marzo de 2027.
-- Vehículo de uso particular (NO aplica leasing, servicio público, Uber/taxi).
+- Vehículo (Automóvil o motocicleta) de uso particular (NO aplica leasing, servicio público, Uber/taxi o cualquier uso diferente al indicado).
 Observaciones: El comprobante de pago es suficiente para acreditar la cobertura mientras se libera la póliza digital. No es obligatorio imprimir la póliza. La vigencia del seguro es desde el momento del pago hasta el 31 de diciembre de 2027.
+- Valor depreciado del vehículo menor a $150,000 MXN.
+- Estar al corriente en obligaciones vehiculares (tenencia, refrendo, infracciones)
+
 Enlaces:
 -   Titulo: Descarga Póliza Digital
     Url: https://citasvehicular.queretaro.gob.mx/ConsultaPolizaSeguros/
@@ -52,6 +55,7 @@ Pasos:
 Requisitos:
   - Haber pagado el refrendo entre enero y marzo de 2027.
   - Placa del vehículo.
+  - Vehículo (Automóvil o motocicleta) de uso particular (NO aplica leasing, servicio público, Uber/taxi o cualquier uso diferente al indicado).
   - Correo electrónico para recibir la póliza.
 Enlaces:
   -     Titulo: Portal Tenencia/Refrendo
@@ -72,12 +76,13 @@ Pasos:
   - Compartir la póliza por email o WhatsApp.
 Requisitos:
   - Vehículo vinculado en la AppQro.
+  - Vehículo (Automóvil o motocicleta) de uso particular (NO aplica leasing, servicio público, Uber/taxi o cualquier uso diferente al indicado).
   - Haber realizado el pago del refrendo entre enero y marzo del año en curso.
 
 ## casos_especiales
 
 Casos especiales para Seguro Vehicular Gratuito 2027:
 
-Vehiculo Arrendamiento: El seguro NO aplica para vehículos en leasing, de servicio público (taxis, autobuses, combis), de plataformas (Uber, Didi) o de carga federal. Este seguro es EXCLUSIVO para vehículos de uso particular.
+Vehiculo Arrendamiento: El seguro NO aplica para vehículos en leasing, de servicio público (taxis, autobuses, combis), de plataformas (Uber, Didi) o de carga federal. Este seguro es EXCLUSIVO para vehículos de uso particular (automóviles o motocicletas).
 
-Siniestros: Reportar el siniestro INMEDIATAMENTE al 800 911 9000 (Seguros Inbursa). Tener a la mano: póliza o comprobante de pago, identificación, tarjeta de circulación y datos de terceros afectados. COBERTURA: Responsabilidad civil por $100k en vías federales y $35k en estatales. Gastos médicos para ocupantes. NO CUBRE: daños al vehículo propio, robo, daños por lluvia/inundación o en estado de ebriedad.
+Siniestros: Reportar el siniestro INMEDIATAMENTE al 800 911 9000 (Seguros Inbursa). Tener a la mano: póliza o comprobante de pago, identificación, tarjeta de circulación y datos de terceros afectados. COBERTURA: Consultar uso, terminos y condiciones de la póliza. 

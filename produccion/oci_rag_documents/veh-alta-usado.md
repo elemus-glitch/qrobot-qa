@@ -16,10 +16,10 @@ Contacto Alta de Vehículo Usado en el Padrón Vehicular Estatal: Tel 442 211 70
 
 Requisitos para Alta de Vehículo Usado en el Padrón Vehicular Estatal (presencial):
 - Factura Original Debidamente ENDOSADA. El endoso debe incluir: nombre completo del vendedor, firma, fecha y nombre completo del comprador. Si es a crédito: carta factura vigente. Alternativas: acta testimonial notarial o resolución judicial.
-- Identificación oficial vigente del nuevo propietario (INE/IFE, Licencia Querétaro, Pasaporte, Cédula Profesional, INAPAM). Para personas morales: acta constitutiva, poder notarial, identificación representante y constancia fiscal.
-- Comprobante de domicilio en Querétaro máximo 3 meses (CFE, CEAQ, gas, teléfono, TV paga, estado cuenta bancario, CFDI arrendamiento, predial 12 meses, constancia fiscal SAT, licencia funcionamiento).
+- Identificación oficial vigente: Para Personas Físicas: Credencial para Votar INE/IFE, Licencia de Conducir de Querétaro, Pasaporte mexicano vigente, Cédula Profesional, o tarjeta INAPAM. Para Personas Morales: Acta constitutiva, poder notarial del representante legal, identificación oficial del representante y constancia de situación fiscal (RFC).
+- Comprobante de domicilio en Querétaro en original, a nombre del propietario y con antigüedad máxima de 3 meses: Recibo de luz CFE, agua CEAQ, gas natural, teléfono fijo, televisión de paga, estado de cuenta bancario, CFDI de arrendamiento, recibo predial (válido hasta 12 meses), constancia de situación fiscal del SAT con domicilio, o licencia de funcionamiento. Si está a nombre de un tercero, presentar un comprobante adicional con el mismo domicilio. EXCEPCIÓN: Si el contribuyente ya tiene vehículos activos en el Padrón Vehicular Estatal y conserva el domicilio registrado, no requiere comprobante.
 - Constancia de Situación Fiscal, no mayor a 30 días
-- PLACAS Y TARJETA DE CIRCULACIÓN del estado de origen. Si el propietario anterior ya dio de baja: presentar constancia de baja original. Si hay robo/extravío: constancia de no infracción o denuncia para eximir multa de 15 UMA.
+- PLACAS Y TARJETA DE CIRCULACIÓN del estado de origen. Si el propietario anterior ya dio de baja: presentar constancia de baja original. Si hay robo/extravío: constancia de no infracción o denuncia para eximir la multa correspondiente.
 - CURP.
 - Estar al corriente en obligaciones fiscales: sin adeudos de tenencia, refrendo ni infracciones.
 Observaciones: El ENDOSO CORRECTO es CRÍTICO. Es la causa #1 de rechazo. Verificar que esté completo, legible y firmado antes de la cita. No se registran vehículos declarados como siniestro o pérdida total.
@@ -98,10 +98,18 @@ Enlaces:
 
 Casos especiales para Alta de Vehículo Usado en el Padrón Vehicular Estatal:
 
-Tramite Por Terceros: Carta poder SIMPLE vigencia máx 15 días. Para familiares hasta 4to grado: documento que acredite parentesco. Para personas morales: poder notarial ratificado. La carta poder debe especificar: datos del vehículo (VIN), nombre completo de otorgante y receptor, firmas de ambos, copias de identificaciones.
+Tramite Por Terceros: Acreditar la representación mediante escritura pública o carta poder ratificada ante notario público. Para la carta poder, se requieren dos testigos, las identificaciones oficiales originales del contribuyente y de su representante, y copias de las identificaciones de los testigos. Si el propietario es una persona física, su cónyuge o un familiar consanguíneo hasta cuarto grado puede presentar carta poder simple en original, con dos testigos, copia del documento que acredite el vínculo y copias de las identificaciones oficiales con fotografía de quienes intervienen. La carta poder debe dirigirse a la Dirección de Ingresos y tener una vigencia máxima de 15 días hábiles. Debe indicar fecha y lugar de emisión, el trámite específico, la placa o número de serie y año modelo del vehículo, y los nombres y firmas de quienes intervienen.
 
-Vehiculo Importado: Pedimento aduanal ORIGINAL de legal estancia en México. Factura de importación o documento equivalente de la aduana. Verificar cumplimiento de regulaciones de importación vigentes y restricciones por año modelo.
+Vehiculo Importado: Presentar la representación impresa del CFDI con el número y la fecha del pedimento aduanal y acreditar la legal estancia del vehículo en México. La documentación que acredita la legal estancia del vehículo está sujeta a validación.
 
-Vehiculo Arrendamiento: Contrato de arrendamiento ORIGINAL y VIGENTE, firmado por ambas partes, especificando datos del vehículo (marca, modelo, VIN). El alta se realiza a nombre del arrendatario. Verificar vigencia del contrato al momento del trámite.
+Vehiculo Arrendamiento: Presentar el original del contrato vigente de arrendamiento financiero o puro. El contrato debe especificar los nombres y domicilios de las partes y su objeto. El alta se realiza a nombre del arrendatario, quien debe acreditar su domicilio en Querétaro.
 
-Placas Discapacidad: Constancia de discapacidad PERMANENTE del DIF Estatal Querétaro. Debe estar vigente y especificar carácter permanente. Máximo DOS juegos de placas especiales por persona. Aplica 50% descuento en impuestos sobre adquisición.
+Placas Discapacidad: Para personas físicas, presentar la constancia de discapacidad permanente emitida por el DIF Estatal de Querétaro. Si el propietario es otra persona, debe acreditar que es cónyuge o familiar hasta cuarto grado. Quienes soliciten placas por su actividad de transporte o atención a personas con discapacidad deben acreditar dicha actividad mediante acta constitutiva, instrumento de creación o Constancia de Situación Fiscal, según corresponda. Se otorgan hasta dos juegos de placas por persona con discapacidad permanente. La autoridad fiscal puede autorizar juegos adicionales. El artículo 164 de la Ley de Hacienda prevé una reducción del 50% de los derechos del artículo 157 cuando se acreditan los requisitos aplicables, incluido el uso particular del vehículo. Según las preguntas frecuentes oficiales, el descuento por discapacidad no se otorga cuando el propietario es una persona moral.
+
+Vehículos de servicio público local: Requiere presentar adicionalmente el oficio de concesión.
+
+Vehículos de servicio público federal: Presentar tarjeta de circulación de la SICT.
+
+Auto Antiguo: Carta o dictamen de originalidad ORIGINAL expedido por un club afiliado a la Federación Mexicana de Automóviles Antiguos y de Colección, A.C. (FMAAC). El vehículo debe contar con antigüedad mínima de 30 años (modelos 1996 o anteriores). Se agenda bajo el trámite base de Alta de Vehículo Usado solicitando la modalidad de placas especiales.
+
+Revisión Alfanumérica: Constancia ORIGINAL emitida por peritos de la Fiscalía General del Estado de Querétaro (módulo en Auditorio Josefa Ortiz de Domínguez). Se exige cuando el vehículo no cuenta con registro previo en Querétaro y presenta refacturación (sin factura original), testimonial notarial, factura no validable o inconsistencias en sus medios de identificación (VIN/motor). Requiere presentar físicamente el vehículo, identificación oficial y documentación de propiedad en original y copia.

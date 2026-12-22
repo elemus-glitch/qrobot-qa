@@ -2,11 +2,11 @@
 
 ## descripcion
 
-Consulta y Pago de Multas e Infracciones Vehiculares. Servicio para consultar y pagar multas/infracciones estatales (tránsito, fotomultas Clicks de Vida, verificación vehicular) disponible en web, app y presencial. Plazo: Pago dentro de los primeros 10 días hábiles: 50% descuento (no aplica en infracciones graves). Después: monto completo + recargos.. Fundamento: Reglamento Tránsito Querétaro, Ley Hacienda Estado
+Consulta y Pago de Multas e Infracciones Vehiculares. Servicio para consultar y pagar multas/infracciones estatales (tránsito, fotomultas Clicks de Vida, verificación vehicular) disponible en web, app y presencial.
 
 ## costo
 
-Costo de Consulta y Pago de Multas e Infracciones Vehiculares: Auto $0 MXN, Moto $0 MXN. Moneda: MXN.
+Costo de Consulta y Pago de Multas e Infracciones Vehiculares: Consulta gratuita.
 
 ## contacto
 
@@ -31,7 +31,7 @@ Pasos para Consulta y Pago de Multas e Infracciones Vehiculares (presencial):
 - Acudir oficina recaudadora
 - Solicitar consulta multas/infracciones
 - Proporcionar placa vehículo
-- Realizar pago efectivo/tarjeta
+- Realizar pago efectivo/tarjeta (es posible mediante línea de captura)
 - Recibir comprobante oficial
 
 Tiempo: N/A
@@ -67,7 +67,8 @@ Enlaces:
 
 Modalidad App para Consulta y Pago de Multas e Infracciones Vehiculares: Disponible. Vincular vehículo para acceso completo. Pago tarjeta procesado inmediatamente.
 Pasos:
-  - Ingresar AppQro
+  - Descargar AppQro (Play Store/App Store)
+  - Registrarse/iniciar sesión
   - Ir Mis vehículos → Multas
   - Seleccionar tipo: Tránsito / Fotomultas / Verificación
   - Ver detalle infracciones pendientes
@@ -82,7 +83,5 @@ Requisitos:
 ## casos_especiales
 
 Casos especiales para Consulta y Pago de Multas e Infracciones Vehiculares:
-
-Adeudos Anteriores: Multas incumplimiento verificación: 20-30 UMAs. Descuentos adicionales enero-marzo vinculando AppQro.
 
 Retencion Garantia: Boleta de infracción original, comprobante de pago oficial e identificación oficial vigente (si acude un tercero, carta poder simple e identificación de ambos). Si se retuvo placa, tarjeta de circulación o licencia como garantía, tras pagar la multa se debe acudir presencialmente a las oficinas de Seguridad Vial de la SSC (Paseo 5 de Febrero No. 35 Norte) para recuperar el documento.

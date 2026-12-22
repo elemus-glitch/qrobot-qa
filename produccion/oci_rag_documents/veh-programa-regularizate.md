@@ -2,7 +2,7 @@
 
 ## descripcion
 
-Programa Regularízate - Descuentos Adeudos Vehiculares. Programa temporal de descuentos y condonaciones en adeudos vehiculares atrasados (tenencias, refrendos, recargos y multas fiscales) para permitir a los contribuyentes regularizar su situación fiscal. Plazo: Programa intermitente sujeto a periodos específicos publicados por acuerdo administrativo (actualmente cerrado; la última convocatoria 2026 operó de agosto a octubre). Se debe verificar su apertura vigente.. Fundamento: Acuerdo administrativo vigente de la Secretaría de Finanzas del Estado de Querétaro.
+Programa Regularízate - Descuentos Adeudos Vehiculares. Programa de descuentos y condonaciones en adeudos vehiculares atrasados (tenencias, refrendos, recargos y multas fiscales) para permitir a los contribuyentes regularizar su situación fiscal. Plazo: Programa intermitente sujeto a periodos específicos publicados por acuerdo administrativo (actualmente cerrado; la última convocatoria 2026 operó de agosto a octubre). Se debe verificar su apertura vigente.. Fundamento: Acuerdo administrativo vigente de la Secretaría de Finanzas del Estado de Querétaro.
 
 ## costo
 
@@ -15,11 +15,12 @@ Contacto Programa Regularízate - Descuentos Adeudos Vehiculares: Tel 442 211 70
 ## requisitos_presencial
 
 Requisitos para Programa Regularízate - Descuentos Adeudos Vehiculares (presencial):
-- Verificar que el programa tenga convocatoria vigente.
+- LLenar formato de la solicitud del programa.
 - Tener adeudos vehiculares pendientes.
 - Identificación oficial vigente del propietario.
-- Opinión de cumplimiento de obligaciones fiscales (en caso de contar con ella).
-Observaciones: El costo es variable según los adeudos (en la edición 2026 otorgó 50% de descuento en tenencia, refrendo y recargos, y 100% en multas para personas físicas; 50% en recargos y 100% en multas para personas morales). Programa temporal actualmente inactivo; confirmar apertura al 442 211 7070.
+- Opinión de cumplimiento de obligaciones fiscales (OBLIGATORIA).
+- SOLO el propietario puede solicitar y asistir.
+Observaciones: El costo es variable según los adeudos (en la edición 2026 otorgó 50% de descuento en tenencia, refrendo y recargos, y 100% en multas para personas físicas; 50% en recargos para personas morales). Confirmar apertura al 442 211 7070.
 Enlaces:
 -   Titulo: Directorio de Oficinas
     Url: https://asistenciaspf.queretaro.gob.mx/Directorio.html

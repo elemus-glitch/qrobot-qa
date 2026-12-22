@@ -6,7 +6,7 @@ Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estat
 
 ## costo
 
-Costo de Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estatal: Auto $4357 MXN, Moto $1867 MXN. Moneda: MXN.
+Costo de Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estatal: Dependerá del tipo de vehículo y las características del mismo.
 
 ## contacto
 
@@ -16,14 +16,14 @@ Contacto Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicu
 
 Requisitos para Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estatal (presencial):
 - Comprobante de Propiedad: Factura ORIGINAL a nombre del comprador o con endoso CORRECTO (nombre vendedor, firma, fecha, nombre comprador). Alternativas: refactura, testimonial notarial, resolución judicial. Si hubo facturación posterior, adjuntar copia de la factura de origen. Para vehículos usados a crédito, presentar el comprobante fiscal de origen, el CFDI impreso y la carta factura. No se aceptan endosos de personas morales.
-- Identificación Oficial Vigente: INE/IFE, Licencia Querétaro, Pasaporte, Cédula Profesional, INAPAM. Personas morales: acta constitutiva, poder notarial, identificación representante, constancia fiscal.
+- Identificación oficial vigente: Para Personas Físicas: Credencial para Votar INE/IFE, Licencia de Conducir de Querétaro, Pasaporte mexicano vigente, Cédula Profesional, o tarjeta INAPAM. Para Personas Morales: Acta constitutiva, poder notarial del representante legal, identificación oficial del representante y constancia de situación fiscal (RFC).
 - Comprobante de Domicilio Querétaro: Máx 3 meses y a nombre del propietario (CFE, CEAQ, JAPAM, gas, teléfono, TV, estado cuenta, CFDI arrendamiento, predial 12 meses, constancia fiscal SAT, licencia funcionamiento). Si está a nombre de un tercero, presentar dos comprobantes. Si INE tiene domicilio Querétaro puede servir como comprobante.
 - Constancia de Situación Fiscal con antigüedad máxima de 30 días.
 - Entregar la tarjeta de circulación anterior y las placas cuando corresponda. Si faltan placas o tarjeta por robo, extravío o destrucción, presentar constancia de no infracción emitida en los últimos 30 días. Si se robaron o extraviaron placas, presentar también la denuncia para la exención de la multa de 15 UMA.
-- CURP.
+- CURP o documento oficial que lo incluya.
 - Presentar la constancia de revisión alfanumérica emitida por la Fiscalía General del Estado de Querétaro cuando la autoridad fiscal la solicite.
 - Estar AL CORRIENTE: Sin adeudos tenencia, refrendo, infracciones estatales/federales. El sistema bloquea si hay pagos pendientes.
-Observaciones: El costo es variable y se calcula sumando el Impuesto de Adquisición (1.25% del valor depreciado del vehículo) más los Derechos de Control Vehicular. El ENDOSO CORRECTO es CRÍTICO y la causa #1 de rechazo. El vendedor es RESPONSABLE SOLIDARIO de adeudos futuros si el cambio no se completa en 15 días (Art. 13 LHEQ).
+Observaciones: El costo es variable y se calcula sumando el Impuesto de Adquisición más los Derechos de Control Vehicular. El ENDOSO CORRECTO es CRÍTICO y la causa #1 de rechazo. El vendedor es RESPONSABLE SOLIDARIO de adeudos futuros si el cambio no se completa en 15 días (Art. 13 LHEQ).
 Enlaces:
 -   Titulo: Agendar Cita Cambio Propietario
     Url: https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/
@@ -42,13 +42,13 @@ Enlaces:
 
 Pasos para Cambio de Propietario del Registro de un Vehículo en el Padrón Vehicular Estatal (presencial):
 - 1. Agendar Cita (RECOMENDADO): Usar https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o AppQro. NOTA: CAM Corregidora y oficinas municipales atienden sin cita L-V 08:00-15:00.
-- 2. Calcular y Liquidar Adeudos: Consultar adeudos en https://tenencia.queretaro.gob.mx/ y pagar ANTES de la cita (tenencia, refrendo, infracciones). Calcular impuesto adquisición (1.25% valor depreciado).
-- 3. Pagar Derechos (OPCIONAL pero recomendado): Pagar anticipadamente en RECAUDANET, AppQro, bancos o tiendas de conveniencia para agilizar.
+- 2. Calcular y Liquidar Adeudos: Consultar adeudos en https://tenencia.queretaro.gob.mx/ y pagar ANTES de la cita (tenencia, refrendo, infracciones).
+- 3. Reunir Documentación: Preparar la identificación oficial vigente en original, la CURP o un documento oficial que la incluya, las placas y la tarjeta de circulación. Consultar los requisitos adicionales según el caso.
 - 4. Acudir a Oficina: Presentarse puntualmente, SOLO el solicitante, con comprobante de cita (si aplica) y toda la documentación en original y copia.
 - 5. Validación y Entrega: Personal validará documentos y endoso. Entregar la tarjeta de circulación anterior y las placas cuando corresponda. Realizar pago si no se hizo previamente.
-- 6. Recibir Nuevos Documentos: Obtener nueva tarjeta de circulación a nombre del nuevo propietario y recibo oficial. Recibir nuevas placas y engomado cuando corresponda.
+- 6. Recibir Nuevos Documentos: Obtener nueva tarjeta de circulación a nombre del nuevo propietario y recibo oficial. Recibir tarjeta de circulación y recibo, placas/engomado si corresponde.
 
-Tiempo: Mismo día si documentación completa. Proceso 1-2 horas.
+Tiempo: Mismo día si tiene documentación completa. Proceso 1-2 horas.
 
 ## ubicaciones
 
@@ -102,4 +102,8 @@ Persona Moral: Presentar escritura constitutiva Y poder notarial RATIFICADO que 
 
 Tramite Por Terceros: Personas físicas: carta poder SIMPLE vigencia 15 días. Si es cónyuge o pariente hasta 4to grado: documento que acredite parentesco (acta nacimiento/matrimonio). Personas morales: poder notarial ratificado. Carta poder debe incluir: datos vehículo (placas, VIN), nombres completos, firmas otorgante/receptor, copias identificaciones.
 
-Vehiculo Importado: Documento que acredite legal estancia en México (pedimento importación ORIGINAL). El comprobante fiscal debe indicar el número y la fecha del pedimento. Presentar el vehículo para verificación física. La acreditación de la legal estancia del vehículo está sujeta a validación. Verificar cumplimiento de regulaciones de importación vigentes y restricciones por año modelo.
+Vehiculo Importado: Presentar la representación impresa del CFDI con el número y la fecha del pedimento aduanal y acreditar la legal estancia del vehículo en México. La documentación que acredita la legal estancia del vehículo está sujeta a validación.
+
+Revisión Alfanumérica: Constancia ORIGINAL emitida por peritos de la Fiscalía General del Estado de Querétaro (módulo en Auditorio Josefa Ortiz de Domínguez). Se exige cuando el vehículo no cuenta con registro previo en Querétaro y presenta refacturación (sin factura original), testimonial notarial, factura no validable o inconsistencias en sus medios de identificación (VIN/motor). Requiere presentar físicamente el vehículo, identificación oficial y documentación de propiedad en original y copia.
+
+Revisión Física del Vehículo: Presentar físicamente la unidad en el módulo de verificación vehicular (REPUVE) de la oficina recaudadora correspondiente para cotejar los medios de identificación (número de serie/VIN, número de motor y calcomanías de seguridad). Es en caso de ser necesearia, podría solicitarse cuando el vehículo proviene de otra entidad federativa, es importado, presenta refacturación o testimonial notarial, o cuando la autoridad detecta inconsistencias documentales en el sistema antes de autorizar el alta.

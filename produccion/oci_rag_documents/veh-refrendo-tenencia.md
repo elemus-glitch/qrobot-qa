@@ -17,9 +17,10 @@ Contacto Refrendo Vehicular y Pago de Tenencia 2026: Tel 442 211 7070 / 800 237 
 Requisitos para Refrendo Vehicular y Pago de Tenencia 2026 (presencial):
 - Identificación oficial vigente del propietario (INE/IFE, Licencia Querétaro, Pasaporte, Cédula Profesional, INAPAM). Para personas morales: representante legal con identificación y poder notarial.
 - Tarjeta de circulación vigente del vehículo.
-- NO tener adeudos vehiculares de años anteriores (infracciones pendientes, refrendos atrasados, tenencias previas sin pagar). Si hay adeudos, se deben cubrir ANTES del pago del año en curso.
-- Para el descuento máximo (99%): El vehículo debe estar previamente vinculado en AppQro ANTES de realizar el pago.
+- NO tener adeudos vehiculares de años anteriores (infracciones pendientes, refrendos atrasados, tenencias previas sin pagar). Si hay adeudos, se deben cubrir ANTES o DURANTE el pago del año en curso.
+- Para el descuento máximo (99%): El vehículo debe estar previamente vinculado en AppQro ANTES de realizar el pago (RECOMENDACIÓN).
 - EXCEPCIÓN Acceso Digital: Personas físicas, así como jubilados, pensionados o personas con discapacidad registrados en el padrón SIN acceso a medios digitales pueden realizar el pago presencial sin vinculación previa (aplica excepción 2026).
+- Pagar en bancos o tiendas de convenencia dentro del estado de Querétaro (RECOMENDACIÓN)
 Observaciones: IMPORTANTE: El costo es variable, se calcula en el sistema. El pago debe realizarse en UNA SOLA EXHIBICIÓN, NO se aceptan pagos en parcialidades. Vehículos con valor >$800,000 MXN pagan la diferencia del impuesto causado menos el beneficio aplicado. Personas físicas, jubilados, pensionados y personas con discapacidad SIN acceso digital pueden acogerse a la excepción de pago presencial 2026. Conservar el comprobante de pago y la póliza del seguro para cualquier trámite futuro. Contacto: 442 211 7070 / 800 237 2233.
 Enlaces:
 -   Titulo: Directorio Completo de Oficinas Recaudadoras
@@ -41,7 +42,6 @@ Pasos para Refrendo Vehicular y Pago de Tenencia 2026 (presencial):
 - 3. Solicitar Pago en Ventanilla: Indicar al personal que deseas pagar el refrendo y tenencia del año en curso. El sistema aplicará automáticamente el descuento si el vehículo está vinculado a AppQro.
 - 4. Realizar Pago: Pagar el monto indicado en efectivo, tarjeta de débito o tarjeta de crédito en las cajas de la oficina.
 - 5. Recibir Comprobante: Obtener el recibo oficial de pago. Este comprobante es válido para circular y acredita la cobertura del seguro gratuito (si pagaste enero-marzo).
-- 6. Descargar Póliza de Seguro (opcional): 15 días hábiles después del pago, descargar la póliza digital del seguro desde https://citasvehicular.queretaro.gob.mx/ConsultaPolizaSeguros/ o desde AppQro. NO es obligatorio imprimirla, el comprobante de pago es suficiente.
 
 Tiempo: Mismo día. Proceso toma 15-30 minutos.
 

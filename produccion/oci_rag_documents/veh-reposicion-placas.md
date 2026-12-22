@@ -6,7 +6,7 @@ Reposición de Placas Vehiculares. Trámite para obtener un nuevo juego de placa
 
 ## costo
 
-Costo de Reposición de Placas Vehiculares: Auto $0 MXN, Moto $0 MXN. Moneda: MXN.
+Costo de Reposición de Placas Vehiculares: Dependerá del tipo de placa y vehículo.
 
 ## contacto
 
@@ -19,10 +19,10 @@ Requisitos para Reposición de Placas Vehiculares (presencial):
 - Identificación oficial vigente del propietario (original y copia)
 - Factura del vehículo y comprobante de domicilio vigente (original y copia)
 - Tarjeta de circulación vigente (original y copia)
-- ROBO/EXTRAVÍO: Denuncia ante Fiscalía General del Estado, constancia de no infracción vigente (30 días) y placa restante (si aplica)
-- DESGASTE/DAÑO: Presentar ambas placas dañadas físicamente
+- ROBO/EXTRAVÍO o CAMBIO DE TERMINACIÓN DE PLACA: Denuncia ante Fiscalía General del Estado, constancia de no infracción vigente (30 días) y placa restante (si aplica)
+- DESGASTE: Presentar ambas placas dañadas físicamente
 - Estar al corriente en obligaciones vehiculares (tenencia, refrendo, infracciones)
-Observaciones: El costo es variable (en robo/extravío aplica 50% de descuento sobre derechos presentando copia de la denuncia ante Fiscalía; si no se presenta denuncia ni constancia de no infracción, aplica multa de 15 UMAs vigentes). Requiere cita previa.
+Observaciones: El costo es variable (en robo/extravío aplica 50% de descuento sobre derechos presentando copia de la denuncia ante Fiscalía; si no se presenta denuncia ni constancia de no infracción, aplica multa según el vehículo). Requiere cita previa.
 Enlaces:
 -   Titulo: Directorio Oficinas
     Url: https://asistenciaspf.queretaro.gob.mx/Directorio.html
@@ -37,7 +37,7 @@ Pasos para Reposición de Placas Vehiculares (presencial):
 - Verificar documentación según caso (robo/extravío o daño/desgaste)
 - Agendar cita en línea en el Sistema de Citas Vehicular e imprimir comprobante
 - Acudir a la oficina recaudadora el día de la cita con documentos en original y copia
-- Realizar pago correspondiente en caja
+- Realizar pago correspondiente en caja (En caso de ser por DESGASTE no tiene costo)
 - Recibir nuevas placas y tarjeta de circulación
 
 Tiempo: El mismo día que se acude a la oficina con cita y documentación completa.

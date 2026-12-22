@@ -6,7 +6,7 @@ Alta de Vehículo Nuevo en el Padrón Vehicular Estatal. Inscripción de vehícu
 
 ## costo
 
-Costo de Alta de Vehículo Nuevo en el Padrón Vehicular Estatal: Auto $3508 MXN, Moto $978 MXN. Moneda: MXN.
+Costo de Alta de Vehículo Nuevo en el Padrón Vehicular Estatal: Según el vehículo.
 
 ## contacto
 
@@ -21,7 +21,7 @@ Requisitos para Alta de Vehículo Nuevo en el Padrón Vehicular Estatal (presenc
 - Constancia de Situación Fiscal expedida por el SAT, con antigüedad máxima de 30 días.
 - CURP (Clave Única de Registro de Población). Puede estar contenida en la identificación oficial presentada.
 - Estar al corriente en todas las obligaciones fiscales estatales. No tener adeudos de infracciones, refrendos previos pendientes o tenencias atrasadas en el estado.
-Observaciones: La cita solo es un paso opcional para no hacer fila. El trámite es estrictamente personal o puede realizarse a través de un tercero con carta poder simple vigente (máximo 15 días). Todos los documentos deben presentarse en ORIGINAL Y COPIA. El incremento de costos en 2025 fue del 19.23% respecto a 2024 debido al ajuste del valor UMA.
+Observaciones: La cita solo es un paso para no hacer fila. El trámite es estrictamente personal o puede realizarse a través de un tercero con carta poder simple vigente (máximo 15 días). Todos los documentos deben presentarse en ORIGINAL.
 Enlaces:
 -   Titulo: Portal Oficial para Agendar Cita
     Url: https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/
@@ -109,3 +109,7 @@ Vehiculo Importado: Presentar la representación impresa del CFDI con el número
 Vehiculo Arrendamiento: Presentar el original del contrato vigente de arrendamiento financiero o puro. El contrato debe especificar los nombres y domicilios de las partes y su objeto. El alta se realiza a nombre del arrendatario, quien debe acreditar su domicilio en Querétaro.
 
 Placas Discapacidad: Para personas físicas, presentar la constancia de discapacidad permanente emitida por el DIF Estatal de Querétaro. Si el propietario es otra persona, debe acreditar que es cónyuge o familiar hasta cuarto grado. Quienes soliciten placas por su actividad de transporte o atención a personas con discapacidad deben acreditar dicha actividad mediante acta constitutiva, instrumento de creación o Constancia de Situación Fiscal, según corresponda. Se otorgan hasta dos juegos de placas por persona con discapacidad permanente. La autoridad fiscal puede autorizar juegos adicionales. El artículo 164 de la Ley de Hacienda prevé una reducción del 50% de los derechos del artículo 157 cuando se acreditan los requisitos aplicables, incluido el uso particular del vehículo. Según las preguntas frecuentes oficiales, el descuento por discapacidad no se otorga cuando el propietario es una persona moral.
+
+Vehículos de servicio público local: Requiere presentar adicionalmente el oficio de concesión.
+
+Vehículos de servicio público federal: Presentar tarjeta de circulación de la SICT.
