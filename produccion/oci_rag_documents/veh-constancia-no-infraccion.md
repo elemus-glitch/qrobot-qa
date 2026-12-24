@@ -10,16 +10,17 @@ Costo de Constancia de No Infracción: Auto $469 MXN, Moto $469 MXN. Moneda: MXN
 
 ## contacto
 
-Contacto Constancia de No Infracción: Tel 442 309 1400 / 442 309 1413, Email Consultar directamente con la Secretaría de Seguridad Ciudadana., Horario Lunes a Viernes en horario de oficina de la SSC.. Portal: N/A
+Contacto Constancia de No Infracción: Tel 442 309 1400 / 442 309 1413, Email Consultar directamente con la Secretaría de Seguridad Ciudadana. Horario Lunes a Viernes en horario de oficina de la SSC.. Portal: N/A
 
 ## requisitos_presencial
 
 Requisitos para Constancia de No Infracción (presencial):
 - Comprobante de cita agendada.
 - Identificación oficial vigente del propietario (original y copia).
-- Factura del vehículo (original y copia).
-- Tarjeta de circulación o último recibo oficial de pago de tenencia/alta (original y copia).
-- En caso de acudir un tercero: carta poder simple e identificación oficial de ambos (original y copia).
+- Acreditar la propiedad: para acreditar la propiedad del vehículo, puede presentar en original: Factura, Refactura o Carta factura con fecha de expedición no mayor a 30 (treinta) días naturales con la copia sin valor de la factura original.
+- Tarjeta de circulación, último recibo de pago de tenencia o el documento de alta en el registro vehicular, en el que se advierta el número de placa de circulación y número de identificación vehicular. (presentar en original)
+- En caso de acudir un tercero: presentar carta poder simple dirigida a la Secretaría de Seguridad Ciudadana, con fecha de expedición no mayor a 7 (siete) días hábiles, previos a la fecha de presentación de la solicitud, con firmas autógrafas, e identificación oficial vigente con fotografía del poderdante y apoderado.
+- Cuando se trate de personas jurídicas, deberá exhibir: Instrumento notarial en el que se advierta que, el apoderado se encuentra facultado para realizar actos de administración, e identificación oficial vigente con fotografía.
 Observaciones: El trámite ante la SSC es gratuito. La constancia tiene una vigencia de 30 días naturales y debe usarse dentro de ese plazo. Si existen infracciones pendientes, NO se emitirá la constancia hasta que sean pagadas.
 Enlaces:
 -   Titulo: Sistema de Citas SSC
@@ -58,3 +59,6 @@ Robo Vehiculo: Para la reposición de placas por robo o extravío, presentar est
 Tramite Por Tercero: Carta poder simple original e identificación oficial vigente (original y copia) tanto del propietario como de quien realiza el trámite. Aplica únicamente cuando el vehículo está a nombre de una persona física y no acude directamente el propietario.
 
 Persona Moral: Acta constitutiva, poder notarial del representante legal e identificación oficial vigente del representante (original y copia). Aplica cuando el vehículo está registrado a nombre de una empresa o institución.
+
+Adultos mayores: Para descuento del 50% presentar cualquiera de los siguientes documentos:
+Credencial del INAPAM, Credencial de pensionado(a) o jubilado(a), Credencial de persona con discapacidad expedida por el DIF de la persona solicitante.

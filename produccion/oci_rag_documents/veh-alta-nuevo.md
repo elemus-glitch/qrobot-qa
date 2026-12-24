@@ -38,7 +38,7 @@ Enlaces:
 
 Pasos para Alta de Vehículo Nuevo en el Padrón Vehicular Estatal (presencial):
 - 1. Agendar Cita (OBLIGATORIO): Acceder al portal https://citasvehicular.queretaro.gob.mx/AgendaSolicitante/ o usar la AppQro. Ingresar datos personales completos, CURP, datos del vehículo (VIN, marca, modelo, año). Seleccionar oficina y horario disponible. Imprimir o guardar el comprobante de cita.
-- 2. Reunir Documentación: Reunir todos los documentos requeridos en original y copia. Verificar que la factura esté vigente y correcta, identificación oficial vigente, comprobante de domicilio reciente (máximo 3 meses), CURP.
+- 2. Reunir Documentación: Reunir todos los documentos requeridos en original. Verificar que la factura esté vigente y correcta, identificación oficial vigente, comprobante de domicilio reciente (máximo 3 meses), CURP.
 - 3. Presentarse Puntualmente: Llegar a la oficina seleccionada con 10-15 minutos de anticipación. Llevar el comprobante de cita impreso. Preferiblemente acudir sin acompañantes por cuestiones de espacio.
 - 4. Entrega de Documentos: En la ventanilla asignada, entregar todos los documentos para validación. El personal revisará que cumplan con los requisitos establecidos.
 - 5. Realizar Pago: Una vez validados los documentos, proceder a las cajas de pago para cubrir los derechos correspondientes. Aceptan efectivo, tarjeta de débito y tarjeta de crédito.

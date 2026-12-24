@@ -15,9 +15,24 @@ Contacto Verificación Vehicular: Calendario, Citas, Tarifas y Pagos: Tel 442 21
 ## requisitos_presencial
 
 Requisitos para Verificación Vehicular: Calendario, Citas, Tarifas y Pagos (presencial):
-- Tarjeta circulación vigente
-- Tenencia/refrendo pagado año curso
-- Vehículo condiciones mecánicas adecuadas
+- Copia de la factura o carta factura, la cual deberá estar emitida dentro de los 180 días naturales posteriores a la fecha de emisión de la factura, para los vehículos que deseen obtener el certificado y holograma DOBLE CERO “00”.
+
+- Original de la tarjeta de circulación vigente.
+
+- Original del documento de alta de placa, la cual deberá estar emitida dentro de los 180 días naturales posteriores a la fecha de emisión.
+
+Los Usuarios que presenten un vehículo con verificación anterior, deberán presentar en el Centro de Verificación, la siguiente documentación:
+
+- Original de la tarjeta de circulación 2013 o posterior.
+
+- Original del certificado de verificación del segundo semestre del ejercicio fiscal 2022, en caso de que aun cuando haya realizado la verificación y no se cuente con éste, deberá tramitar una Constancia de la Emisión del Certificado de Verificación ante los Módulos de Atención Ciudadana de la Secretaría o una reposición mediante los sistemas o medios que determine la Secretaría.
+
+- Copia del recibo oficial de pago de la multa correspondiente y/o Autorización de Verificación vehicular emitida por la Secretaría.
+
+- En caso de alta de placas en el Padrón Vehicular del Estado de Querétaro por primera vez, presentar copia del comprobante de alta de placa.
+
+- En caso de cambio de placas, presentar copia del comprobante de baja y alta de placa y último certificado de verificación.
+
 - Cita agendada (según verificentro)
 Observaciones: Calendario de verificacion por terminación de placa (1er/2º semestre): [5-6] ENE-FEB / JUL-AGO; [7-8] FEB-MAR / AGO-SEP; [3-4] MAR-ABR / SEP-OCT; [1-2] ABR-MAY / OCT-NOV; [9-0] MAY-JUN / NOV-DIC.
 Enlaces:

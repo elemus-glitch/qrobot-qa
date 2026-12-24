@@ -21,12 +21,12 @@ logs/
 
 # Archivos temporales y del árbol
 delProyecto.txt
-LEVANTAMIENTO_CHATBOT.md
-RAG_OCI_VECTOR_STORE_BUCKET.md
+# LEVANTAMIENTO_CHATBOT.md
+# RAG_OCI_VECTOR_STORE_BUCKET.md
 # produccion/migracion_langgraph/GUIA_OCI_RAG_CONSOLA.md
-pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG copy.md
-pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG.md
-PANORAMA_INTEGRACION_APIS_PASE_CAJA.md
+# pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG copy.md
+# pruebasConexionOciRag/REPORTE_PERMISOS_OCI_RAG.md
+# PANORAMA_INTEGRACION_APIS_PASE_CAJA.md
 
 # Variables de entorno y secretos (por seguridad para Postgres/APIs)
 .env
