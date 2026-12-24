@@ -7,8 +7,10 @@ Filosofía:
 - Scoring explícito y debuggeable
 - Defensivo ante limitaciones GLiNER2
 """
+import asyncio
 import logging
 import re
+import time
 import httpx
 from datetime import datetime, timezone
 from typing import Dict, Any, List, Set, Optional
@@ -32,6 +34,94 @@ THRESHOLD_SINGLE_LABEL = 0.5   # Clasificación de intención
 THRESHOLD_ENTITIES = 0.3        # Extracción de entidades
 CONFIDENCE_THRESHOLD = 0.7      # Mínimo para decidir sin ambigüedad
 AMBIGUITY_GAP = 0.2             # Gap mínimo entre top-1 y top-2
+
+# Regex precompilados para intenciones triviales (< 1 ms, sin LLM ni GLiNER2)
+_SALUDO_REGEX = re.compile(
+    r'^\s*(hola|holi|buenos?\s+d[ií]as?|buenas?\s+tardes?|buenas?\s+noches?|buenas|hey|qu[eé]\s+tal|saludos?|hi|hello)\s*[.!?]*\s*$',
+    re.IGNORECASE,
+)
+_DESPEDIDA_REGEX = re.compile(
+    r'^\s*(adi[oó]s|hasta\s+luego|nos\s+vemos|bye|chao)\s*[.!?]*\s*$',
+    re.IGNORECASE,
+)
+_AGRADECIMIENTO_REGEX = re.compile(
+    r'^\s*(gracias|muchas\s+gracias|mil\s+gracias|te\s+agradezco)\s*[.!?]*\s*$',
+    re.IGNORECASE,
+)
+_CONFIRMACION_REGEX = re.compile(
+    r'^\s*(ok|okay|s[ií]|no|entendido|perfecto|va|de\s+acuerdo)\s*[.!?]*\s*$',
+    re.IGNORECASE,
+)
+
+
+def _detect_trivial_intent(query: str) -> Optional[str]:
+    """Detecta saludos, despedidas, agradecimientos y confirmaciones en < 1 ms."""
+    q = query.strip()
+    if _SALUDO_REGEX.match(q):
+        return "saludo"
+    if _DESPEDIDA_REGEX.match(q):
+        return "despedida"
+    if _AGRADECIMIENTO_REGEX.match(q):
+        return "agradecimiento"
+    if _CONFIRMACION_REGEX.match(q):
+        return "confirmacion"
+    return None
+
+
+def _classify_intent_oci_sync(query: str) -> str:
+    """
+    Mini-clasificador de respaldo (~400-580 ms) usando el mismo endpoint dedicado
+    de OCI Generative AI Phoenix. Solo se invoca en ROUTER_MODE=fast_path_oci
+    cuando las reglas deterministas no detectan ningún marcador vehicular.
+    """
+    import oci
+    from nodes.generator_node import _get_oci_client, _load_oci_config
+
+    cfg = _load_oci_config()
+    client = _get_oci_client(cfg)
+    m = oci.generative_ai_inference.models
+
+    prompt = (
+        "Responde ÚNICAMENTE con una palabra: tramite, saludo u off_topic. "
+        "Si la consulta es sobre trámites, pagos, placas, multas, tenencia, refrendo, "
+        "verificación, licencias, tarjeta de circulación, citas, AppQro o vehículos en Querétaro, "
+        "responde tramite. Sin explicaciones.\n"
+        f"Consulta: {query}\nRespuesta:"
+    )
+
+    endpoint_id = cfg.get("endpoint_id") or cfg.get("endpoint_ocid")
+    model_id = cfg.get("model_id") or cfg.get("model_ocid")
+    if endpoint_id:
+        serving_mode = m.DedicatedServingMode(endpoint_id=endpoint_id)
+    elif model_id:
+        serving_mode = m.OnDemandServingMode(model_id=model_id)
+    else:
+        raise ValueError("No se encontró endpoint_id ni model_id para clasificar en OCI")
+
+    compartment_id = cfg.get("compartment_id") or cfg.get("compartment_ocid")
+    resp = client.chat(
+        m.ChatDetails(
+            compartment_id=compartment_id,
+            serving_mode=serving_mode,
+            chat_request=m.GenericChatRequest(
+                api_format=m.BaseChatRequest.API_FORMAT_GENERIC,
+                messages=[m.UserMessage(content=[m.TextContent(text=prompt)])],
+                max_tokens=getattr(settings, "OCI_ROUTER_MAX_TOKENS", 15),
+                temperature=0.0,
+                is_stream=False,
+            ),
+        )
+    )
+    choices = resp.data.chat_response.choices
+    raw = "".join(
+        getattr(item, "text", "") for item in choices[0].message.content
+    ).strip().lower()
+
+    if "off_topic" in raw or "off-topic" in raw:
+        return "off_topic"
+    if "saludo" in raw:
+        return "saludo"
+    return "tramite"
 
 
 # ============================================================================
@@ -386,6 +476,44 @@ def enhance_with_keywords(entities: Dict[str, str], query: str) -> Dict[str, str
             "ya no tener", "no quiero tener",
         ]):
             enhanced["accion_dar_baja"] = "baja_detected"
+
+    if "accion_dar_alta" not in enhanced:
+        if any(w in query_lower for w in [
+            "dar de alta", "doy de alta", "alta de", "alta vehicular",
+            "hacer el alta", "tramitar alta", "emplacar", "emplacamiento",
+            "sacar placas", "registrar vehiculo", "registrar vehículo",
+            "registrar carro", "registrar auto", "inscribir vehiculo",
+            "inscribir vehículo", "primer registro",
+        ]):
+            enhanced["accion_dar_alta"] = "alta_detected"
+
+    if "vehiculo_nuevo" not in enhanced:
+        if any(w in query_lower for w in [
+            "vehiculo nuevo", "vehículo nuevo", "auto nuevo", "carro nuevo",
+            "coche nuevo", "moto nueva", "camioneta nueva", "de agencia",
+            "en agencia", "0 km", "cero kilometros", "cero kilómetros",
+        ]):
+            enhanced["vehiculo_nuevo"] = "nuevo_detected"
+
+    if "vehiculo_usado" not in enhanced:
+        if any(w in query_lower for w in [
+            "vehiculo usado", "vehículo usado", "auto usado", "carro usado",
+            "coche usado", "moto usada", "camioneta usada", "seminuevo",
+            "segunda mano", "foraneo", "foráneo", "de otro estado",
+            "placas de otro estado",
+        ]):
+            enhanced["vehiculo_usado"] = "usado_detected"
+
+    if "placas_vehiculares" not in enhanced:
+        if any(w in query_lower for w in ["placas", "placa"]):
+            enhanced["placas_vehiculares"] = "placas_detected"
+
+    if "multa_infraccion" not in enhanced:
+        if any(w in query_lower for w in [
+            "multa", "multas", "infraccion", "infracción", "infracciones",
+            "fotomulta", "fotomultas", "no infraccion", "no infracción",
+        ]):
+            enhanced["multa_infraccion"] = "multa_detected"
     
     # Trámites específicos
     if "refrendo_tenencia" not in enhanced:
@@ -417,7 +545,8 @@ def enhance_with_keywords(entities: Dict[str, str], query: str) -> Dict[str, str
     # SINÓNIMOS - Términos coloquiales y de nicho
     if "cambio_propietario" not in enhanced:
         if any(w in query_lower for w in [
-            "transferencia", "transferir", "cambiar titular",
+            "cambio de propietario", "cambiar propietario", "cambiar de propietario",
+            "cambio propietario", "transferencia", "transferir", "cambiar titular",
             "endoso", "endosar", "traspaso", "traspasar",
             "heredé", "herencia",
             "a mi nombre", "poner a nombre", "ponerlo a mi nombre",
@@ -1019,99 +1148,82 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
         return result
     
     logger.info(f"[UNIFIED_ANALYZER] Query: '{mask_text_pii(query)[:100]}'")
-    
-    try:
-        # Llamada a GLiNER2
-        schema = get_unified_schema()
-        payload = {
-            "text": query,
-            "schema": schema,
-            "threshold": THRESHOLD_ENTITIES,
-            "include_confidence": True
+
+    # 0) Fast-path para saludos/despedidas/agradecimientos/confirmaciones (< 1 ms)
+    # Se evalúa ANTES de cualquier llamada a GLiNER2 u OCI.
+    trivial_intent = _detect_trivial_intent(query)
+    if trivial_intent is not None:
+        logger.info(f"[UNIFIED_ANALYZER] Trivial detectado en fast-path: intent={trivial_intent}")
+        result = {
+            "intent": trivial_intent,
+            "categoria": "incierto",
+            "aspectos_interes": [],
+            "extracted_entities": {},
+            "target_json": None,
+            "confidence": 1.0,
+            "ambiguous": False,
+            "candidate_tramites": [],
         }
-        
-        async with httpx.AsyncClient(timeout=settings.GLINER2_TIMEOUT) as client:
-            logger.info(f"[DEBUG_GLINER] Payload keys: {list(payload.keys())}")
-            logger.info(f"[DEBUG_GLINER] Schema intents: {list(payload['schema']['classifications'][0]['labels'].keys())}")
-            response = await client.post(
-                f"{settings.GLINER2_URL}/extract_combined",
-                json=payload
-            )
-            response.raise_for_status()
-        
-        result = response.json()
-        latency = result.get("latency_ms", 0)
-        api_result = result.get("result", {})
-        
-        logger.info(f"[DEBUG_GLINER] Raw API result: {api_result}")
-        
-        # Parsear intención
-        intencion_data = api_result.get("intencion", {})
-        intencion = intencion_data.get("label", "tramite")
-        intencion_conf = intencion_data.get("confidence", 0.0)
-        
-        # Regex fallback para saludos comunes (GLiNER los detecta con confianza baja)
-        _SALUDO_REGEX = re.compile(
-            r'^\s*(hola|buenos?\s+d[ií]as?|buenas?\s+tardes?|buenas?\s+noches?|hey|qu[eé]\s+tal|saludos?|hi)\s*[.!?]*\s*$',
-            re.IGNORECASE
-        )
-        if _SALUDO_REGEX.match(query.strip()):
-            intencion = "saludo"
-            intencion_conf = 1.0
-            logger.info(f"[UNIFIED_ANALYZER] Saludo detectado por regex fallback: '{query}'")
-        # Fallback por confianza baja (solo si no fue regex)
-        elif intencion_conf < THRESHOLD_SINGLE_LABEL:
-            intencion = "tramite"
-        
-        # Parsear entidades
-        entidades_raw = api_result.get("entities", {})
-        entities_map = {}
-        
-        if isinstance(entidades_raw, dict):
-            for entity_type, occurrences in entidades_raw.items():
-                if isinstance(occurrences, list) and occurrences:
-                    if isinstance(occurrences[0], dict):
-                        text = occurrences[0].get("text", "")
-                        if text:
-                            entities_map[entity_type] = text
-        
-        # Post-procesamiento
+        if pending_fields_clear:
+            result.update(pending_fields_clear)
+        return result
+
+    router_mode = getattr(settings, "ROUTER_MODE", "fast_path_oci").lower()
+
+    try:
+        t_start = time.perf_counter()
+        entities_map: Dict[str, str] = {}
+        intencion = "tramite"
+        intencion_conf = 0.0
+        latency = 0.0
+
+        # 1) Modo legado: llamar a GLiNER2 solo si ROUTER_MODE=gliner2
+        if router_mode == "gliner2":
+            schema = get_unified_schema()
+            payload = {
+                "text": query,
+                "schema": schema,
+                "threshold": THRESHOLD_ENTITIES,
+                "include_confidence": True
+            }
+
+            async with httpx.AsyncClient(timeout=settings.GLINER2_TIMEOUT) as client:
+                logger.info(f"[DEBUG_GLINER] Payload keys: {list(payload.keys())}")
+                logger.info(f"[DEBUG_GLINER] Schema intents: {list(payload['schema']['classifications'][0]['labels'].keys())}")
+                response = await client.post(
+                    f"{settings.GLINER2_URL}/extract_combined",
+                    json=payload
+                )
+                response.raise_for_status()
+
+            result = response.json()
+            latency = result.get("latency_ms", 0)
+            api_result = result.get("result", {})
+
+            logger.info(f"[DEBUG_GLINER] Raw API result: {api_result}")
+
+            # Parsear intención
+            intencion_data = api_result.get("intencion", {})
+            intencion = intencion_data.get("label", "tramite")
+            intencion_conf = intencion_data.get("confidence", 0.0)
+            if intencion_conf < THRESHOLD_SINGLE_LABEL:
+                intencion = "tramite"
+
+            # Parsear entidades
+            entidades_raw = api_result.get("entities", {})
+            if isinstance(entidades_raw, dict):
+                for entity_type, occurrences in entidades_raw.items():
+                    if isinstance(occurrences, list) and occurrences:
+                        if isinstance(occurrences[0], dict):
+                            text = occurrences[0].get("text", "")
+                            if text:
+                                entities_map[entity_type] = text
+
+        # 2) Post-procesamiento y capas deterministas (< 5 ms)
         entities_map = post_process_entities(entities_map)
         entities_map = enhance_with_regex_fallback(entities_map, query)
         entities_map = enhance_with_keywords(entities_map, query)
 
-        # Corrección de intención: GLiNER2 puede etiquetar consultas de trámite
-        # como "saludo" con confianza media. Las reglas/entidades mandan.
-        _DESPEDIDA_REGEX = re.compile(
-            r'^\s*(adi[oó]s|hasta\s+luego|nos\s+vemos|bye|chao)\s*[.!?]*\s*$',
-            re.IGNORECASE,
-        )
-        _AGRADECIMIENTO_REGEX = re.compile(
-            r'^\s*(gracias|muchas\s+gracias|mil\s+gracias|te\s+agradezco)\s*[.!?]*\s*$',
-            re.IGNORECASE,
-        )
-        _CONFIRMACION_REGEX = re.compile(
-            r'^\s*(ok|okay|s[ií]|no|entendido|perfecto|va|de\s+acuerdo)\s*[.!?]*\s*$',
-            re.IGNORECASE,
-        )
-        categoria_preliminar = get_categoria_from_entities(set(entities_map.keys()))
-        if _SALUDO_REGEX.match(query.strip()):
-            intencion = "saludo"
-            intencion_conf = 1.0
-        elif _DESPEDIDA_REGEX.match(query.strip()):
-            intencion = "despedida"
-            intencion_conf = 1.0
-        elif _AGRADECIMIENTO_REGEX.match(query.strip()):
-            intencion = "agradecimiento"
-            intencion_conf = 1.0
-        elif _CONFIRMACION_REGEX.match(query.strip()):
-            intencion = "confirmacion"
-            intencion_conf = 1.0
-        elif categoria_preliminar == "vehicular" or entities_map:
-            intencion = "tramite"
-        elif intencion_conf < THRESHOLD_SINGLE_LABEL:
-            intencion = "tramite"
-        
         # =========================================================================
         # SANITIZACION DE ENTIDADES (Corrección Lógica)
         # =========================================================================
@@ -1119,25 +1231,51 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
         #    Solo mantenemos baja_vehicular si se menciona explícitamente "placas" o "padrón"
         if "app_qro" in entities_map and "accion_dar_baja" in entities_map:
             if not any(w in query.lower() for w in ["placas", "placa", "padron", "padrón", "fiscal"]):
-                # Eliminar la entidad de baja fiscal para evitar confusión
-                # El usuario probablemente quiere "desvincular"
                 del entities_map["accion_dar_baja"]
                 entities_map["modalidad_digital"] = "implied_by_context"
 
         # =========================================================================
-        
-        # Mapear aspectos
+        # Mapear aspectos y categoría
         aspectos = map_entities_to_aspectos(entities_map)
-        
-        # Mapear a trámite
         categoria = get_categoria_from_entities(set(entities_map.keys()))
-        
+
+        # Determinar intención final según modo
+        if categoria == "vehicular" or entities_map:
+            intencion = "tramite"
+            intencion_conf = max(intencion_conf, 0.95)
+        elif router_mode == "fast_path_oci":
+            # Sin marcadores vehiculares -> mini-clasificación OCI (~400-580 ms) para filtrar off_topic
+            try:
+                t_oci = time.perf_counter()
+                intencion = await asyncio.to_thread(_classify_intent_oci_sync, query)
+                intencion_conf = 0.9
+                latency = (time.perf_counter() - t_oci) * 1000
+                logger.info(
+                    f"[UNIFIED_ANALYZER] Mini-clasificación OCI: intent={intencion} ({latency:.0f}ms)"
+                )
+            except Exception as oci_err:
+                logger.warning(
+                    f"[UNIFIED_ANALYZER] Mini-clasificación OCI falló, degradando a tramite: {oci_err}"
+                )
+                intencion = "tramite"
+                intencion_conf = 0.5
+        elif router_mode == "fast_path":
+            intencion = "tramite"
+            intencion_conf = 0.5
+            latency = (time.perf_counter() - t_start) * 1000
+        elif intencion_conf < THRESHOLD_SINGLE_LABEL:
+            intencion = "tramite"
+
+        if router_mode != "gliner2" and latency == 0.0:
+            latency = (time.perf_counter() - t_start) * 1000
+
+        mapping_result = {"top_tramite": None, "confidence": 0.0, "ambiguous": True, "candidates": []}
         if categoria == "vehicular":
             mapping_result = map_entities_to_tramites(entities_map, query)
             target_json = mapping_result["top_tramite"]
             confidence = mapping_result["confidence"]
             ambiguous = mapping_result["ambiguous"]
-            
+
             # Log detallado
             if mapping_result["candidates"]:
                 top_explanation = mapping_result["candidates"][0]["explanation"]
@@ -1149,11 +1287,11 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
             target_json = None
             confidence = 0.0
             ambiguous = True
-        
+
         # Pase de caja: solo si hay solicitud real; una consulta informativa sigue a RAG.
         if intencion == "pase_caja":
             if detect_pase_caja_intent(query):
-                logger.info("[UNIFIED_ANALYZER] Pase de caja detectado por GLiNER2")
+                logger.info("[UNIFIED_ANALYZER] Pase de caja detectado por clasificador")
                 result = _initial_pase_caja_result(query, extract_pase_caja_data(query))
                 if pending_fields_clear:
                     result.update(pending_fields_clear)
@@ -1162,7 +1300,7 @@ async def unified_analyzer_node(state: PipelineState) -> Dict[str, Any]:
             intencion = "tramite"
 
         logger.info(
-            f"[UNIFIED_ANALYZER] Intent={intencion} ({intencion_conf:.2f}), "
+            f"[UNIFIED_ANALYZER] Mode={router_mode}, Intent={intencion} ({intencion_conf:.2f}), "
             f"Categoria={categoria}, Target={target_json}, "
             f"Latency={latency:.0f}ms"
         )

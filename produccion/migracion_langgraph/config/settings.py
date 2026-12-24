@@ -34,6 +34,13 @@ class Settings:
     # GLiNER2 (Clasificación y Extracción de Entidades - FASE 0-3)
     GLINER2_URL: str = os.getenv("GLINER2_URL", "http://localhost:8300")
     GLINER2_TIMEOUT: int = int(os.getenv("GLINER2_TIMEOUT", "30"))  # segundos
+
+    # Modo del Router / Analizador de Intenciones:
+    # - fast_path_oci: reglas deterministas (<5ms) + mini-clasificador OCI (~400ms) solo si categoria=="incierto" (recomendado, sin GLiNER2)
+    # - fast_path: 100% reglas deterministas (<5ms) + OCI Vector Store global si hay duda (sin GLiNER2)
+    # - gliner2: modo anterior llamando al contenedor GLiNER2 en :8300 (rollback inmediato)
+    ROUTER_MODE: str = os.getenv("ROUTER_MODE", "fast_path_oci").lower()
+    OCI_ROUTER_MAX_TOKENS: int = int(os.getenv("OCI_ROUTER_MAX_TOKENS", "15"))
     
     # Mistral/Qwen 7B (Clasificación - FASE 2)
     CLASSIFIER_URL: str = os.getenv("CLASSIFIER_URL", "http://localhost:8580/v1")
